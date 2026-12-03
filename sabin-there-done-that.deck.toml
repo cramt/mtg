@@ -53,13 +53,13 @@ cards = [
   { printing = "one/142", in = ["Sac Outlet", "Removal"] },  # Nahiri's Sacrifice
   { printing = "mh3/246", in = ["Shares a Type with Sabin", "Recursion", "Land"] },  # Pinnacle Monk // Mystic Peak
   { printing = "khm/241", in = ["Sac Outlet", "Creature Cheat"] },  # Pyre of Heroes
-  { printing = "slp/2", in = ["Ramp", "Card Advantage"] },  # Ragavan, Nimble Pilferer
+  { printing = "mh2/138", in = ["Ramp", "Card Advantage"] },  # Ragavan, Nimble Pilferer
   { printing = "plst/OTJ-142", in = ["Redirect", "Spell Copy"] },  # Return the Favor
   { printing = "plst/MH3-295", in = ["Cost Reducer"] },  # Ruby Medallion
   { printing = "40k/166", in = ["Ramp"] },  # Sceptre of Eternal Glory
   { printing = "plst/C21-179", in = ["Ramp"] },  # Seething Song
   { printing = "mh3/136", in = ["Power Boost", "Artifact Removal"] },  # Siege Smash
-  { printing = "plst/MOC-379", in = ["Death Payoff", "Card Advantage"] },  # Skullclamp
+  { printing = "blc/283", in = ["Death Payoff", "Card Advantage"] },  # Skullclamp
   { printing = "c19/28", in = ["Commander Cast Payoff", "Recursion"] },  # Skyfire Phoenix
   { printing = "fdc/286", in = ["Ramp"] },  # Sol Ring
   { printing = "soc/254", in = ["Discard Payoff", "Recursion"] },  # Squee, Goblin Nabob
