@@ -65,18 +65,18 @@ cards = [
   { printing = "plst/WOC-28", in = ["Ramp", "Card Advantage"] },  # Throne of Eldraine
   { printing = "m19/163", in = ["Sac Outlet", "Fling Effect"] },  # Thud
   { printing = "plst/DSK-161", in = ["Redirect", "Artifact Removal"] },  # Untimely Malfunction
-    { name = "Monument to Endurance", in = ["Discard Payoff", "Card Advantage", "Ramp"] },
-  { name = "Tome of Legends", in = ["Commander Cast Payoff", "Card Advantage"] },
-  { name = "Cool but Rude", in = ["Discard Outlet", "Discard Payoff", "Card Advantage"] },
-  { name = "Glint-Horn Buccaneer", in = ["Discard Outlet", "Discard Payoff", "Card Advantage"] },
-  { name = "Key to the City", in = ["Discard Outlet", "Evasion", "Card Advantage"] },
-  { name = "Professional Face-Breaker", in = ["Card Advantage", "Ramp"] },
-  { name = "Big Score", in = ["Card Advantage", "Ramp"] },
-  { name = "Valakut Awakening // Valakut Stoneforge", in = ["Card Advantage", "Land"] },
-  { name = "Valakut, the Molten Pinnacle", in = ["Land"] },
-  { name = "Quark's Bar", in = ["Land"] },
-  { name = "Arena of Glory", in = ["Land", "Haste Enabler"] },
-  { name = "Rogue's Passage", in = ["Land", "Evasion"] },
+    { printing = "dft/237", in = ["Discard Payoff", "Card Advantage", "Ramp"] },  # Monument to Endurance
+  { printing = "fdc/293", in = ["Commander Cast Payoff", "Card Advantage"] },  # Tome of Legends
+  { printing = "tmt/89", in = ["Discard Outlet", "Discard Payoff", "Card Advantage"] },  # Cool but Rude
+  { printing = "j22/539", in = ["Discard Outlet", "Discard Payoff", "Card Advantage"] },  # Glint-Horn Buccaneer
+  { printing = "c21/248", in = ["Discard Outlet", "Evasion", "Card Advantage"] },  # Key to the City
+  { printing = "m3c/216", in = ["Card Advantage", "Ramp"] },  # Professional Face-Breaker
+  { printing = "soc/237", in = ["Card Advantage", "Ramp"] },  # Big Score
+  { printing = "plst/ZNR-174", in = ["Card Advantage", "Land"] },  # Valakut Awakening // Valakut Stoneforge
+  { printing = "slp/14", in = ["Land"] },  # Valakut, the Molten Pinnacle
+  { printing = "trk/292", in = ["Land"] },  # Quark's Bar
+  { printing = "plst/MH3-215", in = ["Land", "Haste Enabler"] },  # Arena of Glory
+  { printing = "plst/MIC-179", in = ["Land", "Evasion"] },  # Rogue's Passage
   { printing = "fra/391", qty = 31, in = ["Land"] },  # Mountain
 ]
 
