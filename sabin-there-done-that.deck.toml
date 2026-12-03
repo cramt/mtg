@@ -8,71 +8,71 @@ Sabin, Master Monk can be cast from the graveyard with blitz every turn: a hasty
 Each blitz from the graveyard is casting a commander and a card leaving the graveyard. Flamekin Herald cascades every time, Skyfire Phoenix comes back, Guild Artisan makes Treasure on the attack, and Gau, Feral Youth pings every opponent at end step. Blitz's discard cost feeds Inti, Squee, Blazing Rootwalla's madness and Anger. Heirloom Blade, Descendants' Fury and Pyre of Heroes dig for Humans and Monks off Sabin's death, and Éomer turns a dead attacking Sabin into an untap and an extra combat."""
 
 cards = [
-  { name = "Sabin, Master Monk", in = ["Commander"] },
-  { name = "Abrade", in = ["Removal", "Artifact Removal"] },
-  { name = "Alena, Kessig Trapper", in = ["Ramp"] },
-  { name = "Anax, Hardened in the Forge", in = ["Death Payoff", "Creates Creature Tokens"] },
-  { name = "Anger", in = ["Discard Payoff", "Haste Enabler"] },
-  { name = "Arcane Signet", in = ["Ramp"] },
-  { name = "Blasphemous Act", in = ["Board Wipe"] },
-  { name = "Blazing Rootwalla", in = ["Discard Payoff"] },
-  { name = "Bloodshot Cyclops", in = ["Sac Outlet", "Fling Effect"] },
-  { name = "Bolt Bend", in = ["Redirect"] },
-  { name = "Broadside Bombardiers", in = ["Sac Outlet", "Fling Effect"] },
-  { name = "Chaos Warp", in = ["Removal"] },
-  { name = "Clive, Ifrit's Dominant // Ifrit, Warden of Inferno", in = ["Shares a Type with Sabin", "Card Advantage", "Ramp"] },
-  { name = "Culling Dais", in = ["Sac Outlet", "Death Payoff", "Card Advantage"] },
-  { name = "Cursed Mirror", in = ["Ramp", "Copy Effect"] },
-  { name = "Descendants' Fury", in = ["Sac Outlet", "Creature Cheat"] },
-  { name = "Dreadmaw's Ire", in = ["Power Boost", "Artifact Removal"] },
-  { name = "Éomer, Marshal of Rohan", in = ["Shares a Type with Sabin", "Death Payoff", "Extra Combat"] },
-  { name = "Fear of Missing Out", in = ["Discard Outlet", "Extra Combat"] },
-  { name = "Feldon of the Third Path", in = ["Shares a Type with Sabin", "Copy Effect", "Recursion"] },
-  { name = "Flamekin Herald", in = ["Commander Cast Payoff"] },
-  { name = "Flamewake Phoenix", in = ["Recursion"] },
-  { name = "Flare of Duplication", in = ["Sac Outlet", "Spell Copy"] },
-  { name = "Fling", in = ["Sac Outlet", "Fling Effect"] },
-  { name = "Gau, Feral Youth", in = ["Shares a Type with Sabin", "Graveyard-Leave Payoff"] },
-  { name = "Ghostfire Slice", in = ["Removal"] },
-  { name = "Gimli of the Glittering Caves", in = ["Legendary Payoff", "Ramp"] },
-  { name = "Grafted Wargear", in = ["Power Boost", "Sac Outlet"] },
-  { name = "Guild Artisan", in = ["Commander Cast Payoff", "Ramp"] },
-  { name = "Hazoret's Monument", in = ["Cost Reducer", "Discard Outlet"] },
-  { name = "Heirloom Blade", in = ["Power Boost", "Death Payoff", "Card Advantage"] },
-  { name = "Hero's Blade", in = ["Power Boost", "Legendary Payoff"] },
-  { name = "Homura, Human Ascendant // Homura's Essence", in = ["Shares a Type with Sabin", "Power Boost"] },
-  { name = "Industrial Advancement", in = ["Sac Outlet", "Creature Cheat"] },
-  { name = "Infernal Plunge", in = ["Sac Outlet", "Ramp"] },
-  { name = "Inti, Seneschal of the Sun", in = ["Shares a Type with Sabin", "Discard Outlet", "Discard Payoff", "Card Advantage"] },
-  { name = "Kamahl, Pit Fighter", in = ["Shares a Type with Sabin", "Removal"] },
-  { name = "Kazuul's Fury // Kazuul's Cliffs", in = ["Sac Outlet", "Fling Effect", "Land"] },
-  { name = "Kediss, Emberclaw Familiar", in = ["Commander Damage Payoff"] },
-  { name = "Mana Geyser", in = ["Ramp"] },
-  { name = "Mind Stone", in = ["Ramp", "Card Advantage"] },
-  { name = "Mirage Phalanx", in = ["Shares a Type with Sabin", "Copy Effect"] },
-  { name = "Nahiri's Sacrifice", in = ["Sac Outlet", "Removal"] },
-  { name = "Pinnacle Monk // Mystic Peak", in = ["Shares a Type with Sabin", "Recursion", "Land"] },
-  { name = "Pyre of Heroes", in = ["Sac Outlet", "Creature Cheat"] },
-  { name = "Ragavan, Nimble Pilferer", in = ["Ramp", "Card Advantage"] },
-  { name = "Return the Favor", in = ["Redirect", "Spell Copy"] },
-  { name = "Ruby Medallion", in = ["Cost Reducer"] },
-  { name = "Sceptre of Eternal Glory", in = ["Ramp"] },
-  { name = "Seething Song", in = ["Ramp"] },
-  { name = "Siege Smash", in = ["Power Boost", "Artifact Removal"] },
-  { name = "Skullclamp", in = ["Death Payoff", "Card Advantage"] },
-  { name = "Skyfire Phoenix", in = ["Commander Cast Payoff", "Recursion"] },
-  { name = "Sol Ring", in = ["Ramp"] },
-  { name = "Squee, Goblin Nabob", in = ["Discard Payoff", "Recursion"] },
-  { name = "Sunset Strikemaster", in = ["Shares a Type with Sabin", "Ramp"] },
-  { name = "Suplex", in = ["Removal", "Artifact Removal"] },
-  { name = "Surtland Flinger", in = ["Sac Outlet", "Fling Effect"] },
-  { name = "Tenza, Godo's Maul", in = ["Power Boost", "Legendary Payoff"] },
-  { name = "The Golden Throne", in = ["Sac Outlet", "Ramp"] },
-  { name = "Throne of Eldraine", in = ["Ramp", "Card Advantage"] },
-  { name = "Thud", in = ["Sac Outlet", "Fling Effect"] },
-  { name = "Tibalt's Trickery", in = ["Counterspell"] },
-  { name = "Untimely Malfunction", in = ["Redirect", "Artifact Removal"] },
-  { name = "Mountain", qty = 36, in = ["Land"] },
+  { printing = "fic/57", in = ["Commander"] },  # Sabin, Master Monk
+  { printing = "fdc/136", in = ["Removal", "Artifact Removal"] },  # Abrade
+  { printing = "plst/CMR-160", in = ["Ramp"] },  # Alena, Kessig Trapper
+  { printing = "plst/THB-125", in = ["Death Payoff", "Creates Creature Tokens"] },  # Anax, Hardened in the Forge
+  { printing = "fdc/137", in = ["Discard Payoff", "Haste Enabler"] },  # Anger
+  { printing = "fdc/245", in = ["Ramp"] },  # Arcane Signet
+  { printing = "fdc/140", in = ["Board Wipe"] },  # Blasphemous Act
+  { printing = "mb2/54", in = ["Discard Payoff"] },  # Blazing Rootwalla
+  { printing = "8ed/179", in = ["Sac Outlet", "Fling Effect"] },  # Bloodshot Cyclops
+  { printing = "fdn/619", in = ["Redirect"] },  # Bolt Bend
+  { printing = "sld/2410", in = ["Sac Outlet", "Fling Effect"] },  # Broadside Bombardiers
+  { printing = "fdc/146", in = ["Removal"] },  # Chaos Warp
+  { printing = "fin/133", in = ["Shares a Type with Sabin", "Card Advantage", "Ramp"] },  # Clive, Ifrit's Dominant // Ifrit, Warden of Inferno
+  { printing = "2xm/246", in = ["Sac Outlet", "Death Payoff", "Card Advantage"] },  # Culling Dais
+  { printing = "fdc/149", in = ["Ramp", "Copy Effect"] },  # Cursed Mirror
+  { printing = "ecc/93", in = ["Sac Outlet", "Creature Cheat"] },  # Descendants' Fury
+  { printing = "lci/147", in = ["Power Boost", "Artifact Removal"] },  # Dreadmaw's Ire
+  { printing = "ltr/120", in = ["Shares a Type with Sabin", "Death Payoff", "Extra Combat"] },  # Éomer, Marshal of Rohan
+  { printing = "dsk/136", in = ["Discard Outlet", "Extra Combat"] },  # Fear of Missing Out
+  { printing = "moc/277", in = ["Shares a Type with Sabin", "Copy Effect", "Recursion"] },  # Feldon of the Third Path
+  { printing = "cmr/179", in = ["Commander Cast Payoff"] },  # Flamekin Herald
+  { printing = "fdn/198", in = ["Recursion"] },  # Flamewake Phoenix
+  { printing = "mh3/119", in = ["Sac Outlet", "Spell Copy"] },  # Flare of Duplication
+  { printing = "j25/553", in = ["Sac Outlet", "Fling Effect"] },  # Fling
+  { printing = "fic/55", in = ["Shares a Type with Sabin", "Graveyard-Leave Payoff"] },  # Gau, Feral Youth
+  { printing = "mh3/123", in = ["Removal"] },  # Ghostfire Slice
+  { printing = "ltc/32", in = ["Legendary Payoff", "Ramp"] },  # Gimli of the Glittering Caves
+  { printing = "cmr/312", in = ["Power Boost", "Sac Outlet"] },  # Grafted Wargear
+  { printing = "clb/179", in = ["Commander Cast Payoff", "Ramp"] },  # Guild Artisan
+  { printing = "fdc/261", in = ["Cost Reducer", "Discard Outlet"] },  # Hazoret's Monument
+  { printing = "lcc/303", in = ["Power Boost", "Death Payoff", "Card Advantage"] },  # Heirloom Blade
+  { printing = "plst/C17-214", in = ["Power Boost", "Legendary Payoff"] },  # Hero's Blade
+  { printing = "sok/103", in = ["Shares a Type with Sabin", "Power Boost"] },  # Homura, Human Ascendant // Homura's Essence
+  { printing = "ncc/47", in = ["Sac Outlet", "Creature Cheat"] },  # Industrial Advancement
+  { printing = "isd/148", in = ["Sac Outlet", "Ramp"] },  # Infernal Plunge
+  { printing = "lci/156", in = ["Shares a Type with Sabin", "Discard Outlet", "Discard Payoff", "Card Advantage"] },  # Inti, Seneschal of the Sun
+  { printing = "dds/39", in = ["Shares a Type with Sabin", "Removal"] },  # Kamahl, Pit Fighter
+  { printing = "znr/146", in = ["Sac Outlet", "Fling Effect", "Land"] },  # Kazuul's Fury // Kazuul's Cliffs
+  { printing = "plst/CMR-188", in = ["Commander Damage Payoff"] },  # Kediss, Emberclaw Familiar
+  { printing = "fdc/165", in = ["Ramp"] },  # Mana Geyser
+  { printing = "fdc/271", in = ["Ramp", "Card Advantage"] },  # Mind Stone
+  { printing = "voc/35", in = ["Shares a Type with Sabin", "Copy Effect"] },  # Mirage Phalanx
+  { printing = "one/142", in = ["Sac Outlet", "Removal"] },  # Nahiri's Sacrifice
+  { printing = "mh3/246", in = ["Shares a Type with Sabin", "Recursion", "Land"] },  # Pinnacle Monk // Mystic Peak
+  { printing = "khm/241", in = ["Sac Outlet", "Creature Cheat"] },  # Pyre of Heroes
+  { printing = "slp/2", in = ["Ramp", "Card Advantage"] },  # Ragavan, Nimble Pilferer
+  { printing = "plst/OTJ-142", in = ["Redirect", "Spell Copy"] },  # Return the Favor
+  { printing = "plst/MH3-295", in = ["Cost Reducer"] },  # Ruby Medallion
+  { printing = "40k/166", in = ["Ramp"] },  # Sceptre of Eternal Glory
+  { printing = "plst/C21-179", in = ["Ramp"] },  # Seething Song
+  { printing = "mh3/136", in = ["Power Boost", "Artifact Removal"] },  # Siege Smash
+  { printing = "plst/MOC-379", in = ["Death Payoff", "Card Advantage"] },  # Skullclamp
+  { printing = "c19/28", in = ["Commander Cast Payoff", "Recursion"] },  # Skyfire Phoenix
+  { printing = "fdc/286", in = ["Ramp"] },  # Sol Ring
+  { printing = "soc/254", in = ["Discard Payoff", "Recursion"] },  # Squee, Goblin Nabob
+  { printing = "plst/TDM-126", in = ["Shares a Type with Sabin", "Ramp"] },  # Sunset Strikemaster
+  { printing = "fin/164", in = ["Removal", "Artifact Removal"] },  # Suplex
+  { printing = "khm/377", in = ["Sac Outlet", "Fling Effect"] },  # Surtland Flinger
+  { printing = "dmc/193", in = ["Power Boost", "Legendary Payoff"] },  # Tenza, Godo's Maul
+  { printing = "40k/157", in = ["Sac Outlet", "Ramp"] },  # The Golden Throne
+  { printing = "plst/WOC-28", in = ["Ramp", "Card Advantage"] },  # Throne of Eldraine
+  { printing = "m19/163", in = ["Sac Outlet", "Fling Effect"] },  # Thud
+  { printing = "khm/153", in = ["Counterspell"] },  # Tibalt's Trickery
+  { printing = "plst/DSK-161", in = ["Redirect", "Artifact Removal"] },  # Untimely Malfunction
+  { printing = "fra/391", qty = 36, in = ["Land"] },  # Mountain
 ]
 
 [categories]
