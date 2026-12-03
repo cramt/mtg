@@ -1,0 +1,106 @@
+name = "Sabin There, Done That"
+format = "commander"
+description = """
+Imported from Moxfield (https://moxfield.com/decks/u53wfrgINUKqThOKKVzCUA, by DeckedOutTeam, last updated 2025-07-27), recategorized by what each card's oracle text does. The Moxfield list has 63 cards plus Sabin and no basics; the 36 Mountains filling it to 100 were added on import.
+
+Sabin, Master Monk can be cast from the graveyard with blitz every turn: a hasty double striker that draws a card when it dies and gets sacrificed at end step anyway. So the deck never lets the end step take him. It flings him first with Fling, Thud, Kazuul's Fury, Bloodshot Cyclops, Surtland Flinger or Broadside Bombardiers, or sacrifices him for value with Culling Dais, Infernal Plunge, The Golden Throne, Pyre of Heroes or Industrial Advancement. Every death is a blitz card, a Skullclamp two, an Anax Satyr, and back to the graveyard to do it again next turn.
+
+Each blitz from the graveyard is casting a commander and a card leaving the graveyard. Flamekin Herald cascades every time, Skyfire Phoenix comes back, Guild Artisan makes Treasure on the attack, and Gau, Feral Youth pings every opponent at end step. Blitz's discard cost feeds Inti, Squee, Blazing Rootwalla's madness and Anger. Heirloom Blade, Descendants' Fury and Pyre of Heroes dig for Humans and Monks off Sabin's death, and Éomer turns a dead attacking Sabin into an untap and an extra combat."""
+
+cards = [
+  { name = "Sabin, Master Monk", in = ["Commander"] },
+  { name = "Abrade", in = ["Removal", "Artifact Removal"] },
+  { name = "Alena, Kessig Trapper", in = ["Ramp"] },
+  { name = "Anax, Hardened in the Forge", in = ["Death Payoff", "Creates Creature Tokens"] },
+  { name = "Anger", in = ["Discard Payoff", "Haste Enabler"] },
+  { name = "Arcane Signet", in = ["Ramp"] },
+  { name = "Blasphemous Act", in = ["Board Wipe"] },
+  { name = "Blazing Rootwalla", in = ["Discard Payoff"] },
+  { name = "Bloodshot Cyclops", in = ["Sac Outlet", "Fling Effect"] },
+  { name = "Bolt Bend", in = ["Redirect"] },
+  { name = "Broadside Bombardiers", in = ["Sac Outlet", "Fling Effect"] },
+  { name = "Chaos Warp", in = ["Removal"] },
+  { name = "Clive, Ifrit's Dominant // Ifrit, Warden of Inferno", in = ["Shares a Type with Sabin", "Card Advantage", "Ramp"] },
+  { name = "Culling Dais", in = ["Sac Outlet", "Death Payoff", "Card Advantage"] },
+  { name = "Cursed Mirror", in = ["Ramp", "Copy Effect"] },
+  { name = "Descendants' Fury", in = ["Sac Outlet", "Creature Cheat"] },
+  { name = "Dreadmaw's Ire", in = ["Power Boost", "Artifact Removal"] },
+  { name = "Éomer, Marshal of Rohan", in = ["Shares a Type with Sabin", "Death Payoff", "Extra Combat"] },
+  { name = "Fear of Missing Out", in = ["Discard Outlet", "Extra Combat"] },
+  { name = "Feldon of the Third Path", in = ["Shares a Type with Sabin", "Copy Effect", "Recursion"] },
+  { name = "Flamekin Herald", in = ["Commander Cast Payoff"] },
+  { name = "Flamewake Phoenix", in = ["Recursion"] },
+  { name = "Flare of Duplication", in = ["Sac Outlet", "Spell Copy"] },
+  { name = "Fling", in = ["Sac Outlet", "Fling Effect"] },
+  { name = "Gau, Feral Youth", in = ["Shares a Type with Sabin", "Graveyard-Leave Payoff"] },
+  { name = "Ghostfire Slice", in = ["Removal"] },
+  { name = "Gimli of the Glittering Caves", in = ["Legendary Payoff", "Ramp"] },
+  { name = "Grafted Wargear", in = ["Power Boost", "Sac Outlet"] },
+  { name = "Guild Artisan", in = ["Commander Cast Payoff", "Ramp"] },
+  { name = "Hazoret's Monument", in = ["Cost Reducer", "Discard Outlet"] },
+  { name = "Heirloom Blade", in = ["Power Boost", "Death Payoff", "Card Advantage"] },
+  { name = "Hero's Blade", in = ["Power Boost", "Legendary Payoff"] },
+  { name = "Homura, Human Ascendant // Homura's Essence", in = ["Shares a Type with Sabin", "Power Boost"] },
+  { name = "Industrial Advancement", in = ["Sac Outlet", "Creature Cheat"] },
+  { name = "Infernal Plunge", in = ["Sac Outlet", "Ramp"] },
+  { name = "Inti, Seneschal of the Sun", in = ["Shares a Type with Sabin", "Discard Outlet", "Discard Payoff", "Card Advantage"] },
+  { name = "Kamahl, Pit Fighter", in = ["Shares a Type with Sabin", "Removal"] },
+  { name = "Kazuul's Fury // Kazuul's Cliffs", in = ["Sac Outlet", "Fling Effect", "Land"] },
+  { name = "Kediss, Emberclaw Familiar", in = ["Commander Damage Payoff"] },
+  { name = "Mana Geyser", in = ["Ramp"] },
+  { name = "Mind Stone", in = ["Ramp", "Card Advantage"] },
+  { name = "Mirage Phalanx", in = ["Shares a Type with Sabin", "Copy Effect"] },
+  { name = "Nahiri's Sacrifice", in = ["Sac Outlet", "Removal"] },
+  { name = "Pinnacle Monk // Mystic Peak", in = ["Shares a Type with Sabin", "Recursion", "Land"] },
+  { name = "Pyre of Heroes", in = ["Sac Outlet", "Creature Cheat"] },
+  { name = "Ragavan, Nimble Pilferer", in = ["Ramp", "Card Advantage"] },
+  { name = "Return the Favor", in = ["Redirect", "Spell Copy"] },
+  { name = "Ruby Medallion", in = ["Cost Reducer"] },
+  { name = "Sceptre of Eternal Glory", in = ["Ramp"] },
+  { name = "Seething Song", in = ["Ramp"] },
+  { name = "Siege Smash", in = ["Power Boost", "Artifact Removal"] },
+  { name = "Skullclamp", in = ["Death Payoff", "Card Advantage"] },
+  { name = "Skyfire Phoenix", in = ["Commander Cast Payoff", "Recursion"] },
+  { name = "Sol Ring", in = ["Ramp"] },
+  { name = "Squee, Goblin Nabob", in = ["Discard Payoff", "Recursion"] },
+  { name = "Sunset Strikemaster", in = ["Shares a Type with Sabin", "Ramp"] },
+  { name = "Suplex", in = ["Removal", "Artifact Removal"] },
+  { name = "Surtland Flinger", in = ["Sac Outlet", "Fling Effect"] },
+  { name = "Tenza, Godo's Maul", in = ["Power Boost", "Legendary Payoff"] },
+  { name = "The Golden Throne", in = ["Sac Outlet", "Ramp"] },
+  { name = "Throne of Eldraine", in = ["Ramp", "Card Advantage"] },
+  { name = "Thud", in = ["Sac Outlet", "Fling Effect"] },
+  { name = "Tibalt's Trickery", in = ["Counterspell"] },
+  { name = "Untimely Malfunction", in = ["Redirect", "Artifact Removal"] },
+  { name = "Mountain", qty = 36, in = ["Land"] },
+]
+
+[categories]
+"Artifact Removal" = {}
+"Board Wipe" = {}
+"Card Advantage" = {}
+Commander = { type = "commander" }
+"Commander Cast Payoff" = {}
+"Commander Damage Payoff" = {}
+"Copy Effect" = {}
+"Cost Reducer" = {}
+Counterspell = {}
+"Creates Creature Tokens" = {}
+"Creature Cheat" = {}
+"Death Payoff" = {}
+"Discard Outlet" = {}
+"Discard Payoff" = {}
+"Extra Combat" = {}
+"Fling Effect" = {}
+"Graveyard-Leave Payoff" = {}
+"Haste Enabler" = {}
+Land = {}
+"Legendary Payoff" = {}
+"Power Boost" = {}
+Ramp = {}
+Recursion = {}
+Redirect = {}
+Removal = {}
+"Sac Outlet" = {}
+"Shares a Type with Sabin" = {}
+"Spell Copy" = {}
