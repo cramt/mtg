@@ -1,8 +1,6 @@
 name = "Sabin There, Done That"
 format = "commander"
 description = """
-Imported from Moxfield (https://moxfield.com/decks/u53wfrgINUKqThOKKVzCUA, by DeckedOutTeam, last updated 2025-07-27), recategorized by what each card's oracle text does. The Moxfield list has 63 cards plus Sabin and no basics; the 36 Mountains filling it to 100 were added on import.
-
 Sabin, Master Monk can be cast from the graveyard with blitz every turn: a hasty double striker that draws a card when it dies and gets sacrificed at end step anyway. So the deck never lets the end step take him. It flings him first with Fling, Thud, Kazuul's Fury, Bloodshot Cyclops, Surtland Flinger or Broadside Bombardiers, or sacrifices him for value with Culling Dais, Infernal Plunge, The Golden Throne, Pyre of Heroes or Industrial Advancement. Every death is a blitz card, a Skullclamp two, an Anax Satyr, and back to the graveyard to do it again next turn.
 
 Each blitz from the graveyard is casting a commander and a card leaving the graveyard. Flamekin Herald cascades every time, Skyfire Phoenix comes back, Guild Artisan makes Treasure on the attack, and Gau, Feral Youth pings every opponent at end step. Blitz's discard cost feeds Inti, Squee, Blazing Rootwalla's madness and Anger. Heirloom Blade, Descendants' Fury and Pyre of Heroes dig for Humans and Monks off Sabin's death, and Éomer turns a dead attacking Sabin into an untap and an extra combat."""
