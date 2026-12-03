@@ -1,0 +1,32 @@
+[mulligan]
+keep = [{ query = "t:land", min = 2, max = 5 }]
+down_to = 6
+bottom = ['mv>=6', 't:land']
+
+[assume]
+# Quark's Bar and Arena of Glory are untapped from the third land / first Mountain on
+untapped = ['''name:"Quark's Bar" or name:"Arena of Glory"''']
+
+[casting]
+prefer = ['name:"Sabin, Master Monk"', 'cat:"Ramp"', 'cat:"Card Advantage"']
+
+[[criterion]]
+# gauntlet prices Sabin at {4}{R}; blitz from the command zone is {2}{R}{R}, so the real figure is higher
+name = "commander hard-cast by turn 4"
+at_least = 0.15
+require = [{ turn = 4, cast = 'name:"Sabin, Master Monk"', min = 1 }]
+
+[[criterion]]
+name = "a card-advantage source cast by turn 4"
+at_least = 0.65
+require = [{ turn = 4, cast = 'cat:"Card Advantage"', min = 1 }]
+
+[[criterion]]
+name = "two card-advantage sources cast by turn 6"
+at_least = 0.42
+require = [{ turn = 6, cast = 'cat:"Card Advantage"', min = 2 }]
+
+[[expect]]
+name = "lands in opener"
+turn = 0
+query = "t:land"

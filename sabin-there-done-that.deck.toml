@@ -3,7 +3,9 @@ format = "commander"
 description = """
 Sabin, Master Monk can be cast from the graveyard with blitz every turn: a hasty double striker that draws a card when it dies and gets sacrificed at end step anyway. So the deck never lets the end step take him. It flings him first with Fling, Thud, Kazuul's Fury, Bloodshot Cyclops, Surtland Flinger or Broadside Bombardiers, or sacrifices him for value with Culling Dais, Infernal Plunge, The Golden Throne, Pyre of Heroes or Industrial Advancement. Every death is a blitz card, a Skullclamp two, an Anax Satyr, and back to the graveyard to do it again next turn.
 
-Each blitz from the graveyard is casting a commander and a card leaving the graveyard. Flamekin Herald cascades every time, Skyfire Phoenix comes back, Guild Artisan makes Treasure on the attack, and Gau, Feral Youth pings every opponent at end step. Blitz's discard cost feeds Inti, Squee, Blazing Rootwalla's madness and Anger. Heirloom Blade, Descendants' Fury and Pyre of Heroes dig for Humans and Monks off Sabin's death, and Éomer turns a dead attacking Sabin into an untap and an extra combat."""
+Each blitz from the graveyard is casting a commander and a card leaving the graveyard. Flamekin Herald cascades every time, Skyfire Phoenix comes back, Guild Artisan makes Treasure on the attack, and Gau, Feral Youth pings every opponent at end step. Blitz's discard cost feeds Inti, Squee, Blazing Rootwalla's madness and Anger. Heirloom Blade, Descendants' Fury and Pyre of Heroes dig for Humans and Monks off Sabin's death, and Éomer turns a dead attacking Sabin into an untap and an extra combat.
+
+The discard in the blitz cost is a draw engine too. Monument to Endurance turns it into a card, a Treasure or 3 to each opponent, Cool but Rude and Glint-Horn Buccaneer rummage on the attack and burn the table on every discard, and Key to the City discards to make Sabin unblockable and draws when it untaps. Tome of Legends gets a page every time Sabin enters or attacks, which is every turn. Valakut, the Molten Pinnacle, Quark's Bar, Arena of Glory and Rogue's Passage stand in for Mountains, and Valakut Awakening refills the hand in a land slot."""
 
 cards = [
   { printing = "fic/57", in = ["Commander"] },  # Sabin, Master Monk
@@ -42,24 +44,18 @@ cards = [
   { printing = "ncc/47", in = ["Sac Outlet", "Creature Cheat"] },  # Industrial Advancement
   { printing = "isd/148", in = ["Sac Outlet", "Ramp"] },  # Infernal Plunge
   { printing = "lci/156", in = ["Shares a Type with Sabin", "Discard Outlet", "Discard Payoff", "Card Advantage"] },  # Inti, Seneschal of the Sun
-  { printing = "dds/39", in = ["Shares a Type with Sabin", "Removal"] },  # Kamahl, Pit Fighter
   { printing = "znr/146", in = ["Sac Outlet", "Fling Effect", "Land"] },  # Kazuul's Fury // Kazuul's Cliffs
   { printing = "plst/CMR-188", in = ["Commander Damage Payoff"] },  # Kediss, Emberclaw Familiar
-  { printing = "fdc/165", in = ["Ramp"] },  # Mana Geyser
   { printing = "fdc/271", in = ["Ramp", "Card Advantage"] },  # Mind Stone
-  { printing = "voc/35", in = ["Shares a Type with Sabin", "Copy Effect"] },  # Mirage Phalanx
   { printing = "one/142", in = ["Sac Outlet", "Removal"] },  # Nahiri's Sacrifice
   { printing = "mh3/246", in = ["Shares a Type with Sabin", "Recursion", "Land"] },  # Pinnacle Monk // Mystic Peak
   { printing = "khm/241", in = ["Sac Outlet", "Creature Cheat"] },  # Pyre of Heroes
   { printing = "mh2/138", in = ["Ramp", "Card Advantage"] },  # Ragavan, Nimble Pilferer
-  { printing = "plst/OTJ-142", in = ["Redirect", "Spell Copy"] },  # Return the Favor
   { printing = "plst/MH3-295", in = ["Cost Reducer"] },  # Ruby Medallion
   { printing = "40k/166", in = ["Ramp"] },  # Sceptre of Eternal Glory
-  { printing = "plst/C21-179", in = ["Ramp"] },  # Seething Song
   { printing = "mh3/136", in = ["Power Boost", "Artifact Removal"] },  # Siege Smash
   { printing = "blc/283", in = ["Death Payoff", "Card Advantage"] },  # Skullclamp
   { printing = "c19/28", in = ["Commander Cast Payoff", "Recursion"] },  # Skyfire Phoenix
-  { printing = "fdc/286", in = ["Ramp"] },  # Sol Ring
   { printing = "soc/254", in = ["Discard Payoff", "Recursion"] },  # Squee, Goblin Nabob
   { printing = "plst/TDM-126", in = ["Shares a Type with Sabin", "Ramp"] },  # Sunset Strikemaster
   { printing = "fin/164", in = ["Removal", "Artifact Removal"] },  # Suplex
@@ -68,9 +64,20 @@ cards = [
   { printing = "40k/157", in = ["Sac Outlet", "Ramp"] },  # The Golden Throne
   { printing = "plst/WOC-28", in = ["Ramp", "Card Advantage"] },  # Throne of Eldraine
   { printing = "m19/163", in = ["Sac Outlet", "Fling Effect"] },  # Thud
-  { printing = "khm/153", in = ["Counterspell"] },  # Tibalt's Trickery
   { printing = "plst/DSK-161", in = ["Redirect", "Artifact Removal"] },  # Untimely Malfunction
-  { printing = "fra/391", qty = 36, in = ["Land"] },  # Mountain
+    { name = "Monument to Endurance", in = ["Discard Payoff", "Card Advantage", "Ramp"] },
+  { name = "Tome of Legends", in = ["Commander Cast Payoff", "Card Advantage"] },
+  { name = "Cool but Rude", in = ["Discard Outlet", "Discard Payoff", "Card Advantage"] },
+  { name = "Glint-Horn Buccaneer", in = ["Discard Outlet", "Discard Payoff", "Card Advantage"] },
+  { name = "Key to the City", in = ["Discard Outlet", "Evasion", "Card Advantage"] },
+  { name = "Professional Face-Breaker", in = ["Card Advantage", "Ramp"] },
+  { name = "Big Score", in = ["Card Advantage", "Ramp"] },
+  { name = "Valakut Awakening // Valakut Stoneforge", in = ["Card Advantage", "Land"] },
+  { name = "Valakut, the Molten Pinnacle", in = ["Land"] },
+  { name = "Quark's Bar", in = ["Land"] },
+  { name = "Arena of Glory", in = ["Land", "Haste Enabler"] },
+  { name = "Rogue's Passage", in = ["Land", "Evasion"] },
+  { printing = "fra/391", qty = 31, in = ["Land"] },  # Mountain
 ]
 
 [categories]
@@ -82,12 +89,12 @@ Commander = { type = "commander" }
 "Commander Damage Payoff" = {}
 "Copy Effect" = {}
 "Cost Reducer" = {}
-Counterspell = {}
 "Creates Creature Tokens" = {}
 "Creature Cheat" = {}
 "Death Payoff" = {}
 "Discard Outlet" = {}
 "Discard Payoff" = {}
+"Evasion" = {}
 "Extra Combat" = {}
 "Fling Effect" = {}
 "Graveyard-Leave Payoff" = {}
