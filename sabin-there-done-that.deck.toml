@@ -3,9 +3,9 @@ format = "commander"
 description = """
 Sabin, Master Monk can be cast from the graveyard with blitz every turn: a hasty double striker that draws a card when it dies and gets sacrificed at end step anyway. So the deck never lets the end step take him. It flings him first with Fling, Thud, Kazuul's Fury, Bloodshot Cyclops, Surtland Flinger or Broadside Bombardiers, or sacrifices him for value with Culling Dais, Infernal Plunge, The Golden Throne, Pyre of Heroes or Industrial Advancement. Every death is a blitz card, a Skullclamp two, an Anax Satyr, and back to the graveyard to do it again next turn.
 
-Each blitz from the graveyard is casting a commander and a card leaving the graveyard. Flamekin Herald cascades every time, Skyfire Phoenix comes back, Guild Artisan makes Treasure on the attack, and Gau, Feral Youth pings every opponent at end step. Blitz's discard cost feeds Inti, Squee, Blazing Rootwalla's madness and Anger. Heirloom Blade, Descendants' Fury and Pyre of Heroes dig for Humans and Monks off Sabin's death, and Éomer turns a dead attacking Sabin into an untap and an extra combat.
+Each blitz from the graveyard is casting a commander and a card leaving the graveyard. Flamekin Herald cascades every time, Skyfire Phoenix comes back, Guild Artisan makes Treasure on the attack, and Gau, Feral Youth pings every opponent at end step. Blitz's discard cost feeds Inti, Squee, Blazing Rootwalla's madness and Anger. Heirloom Blade, Descendants' Fury and Pyre of Heroes dig for Humans and Monks off Sabin's death (Pyre on Sabin finds a six-drop Human, Noble or Monk: Clive, Homura or Godo, who brings an Equipment with him), and Éomer turns a dead attacking Sabin into an untap and an extra combat.
 
-The discard in the blitz cost is a draw engine too. Monument to Endurance turns it into a card, a Treasure or 3 to each opponent, Cool but Rude and Glint-Horn Buccaneer rummage on the attack and burn the table on every discard, and Key to the City discards to make Sabin unblockable and draws when it untaps. Tome of Legends gets a page every time Sabin enters or attacks, which is every turn. Valakut, the Molten Pinnacle, Quark's Bar, Arena of Glory and Rogue's Passage stand in for Mountains, and Valakut Awakening refills the hand in a land slot."""
+The discard in the blitz cost is a draw engine too. Monument to Endurance turns it into a card, a Treasure or 3 to each opponent, Cool but Rude and Glint-Horn Buccaneer rummage on the attack and burn the table on every discard, and Faithless Looting is a one-mana pair of discards, twice with flashback. Amber Gristle O'Maul, Smellerbee and Anje's Ravager throw the whole hand away on every attack and draw a fresh one, Brass's Tunnel-Grinder does it on entering, and with Cool but Rude at level 2 every card thrown away is 2 damage to each opponent. Tome of Legends gets a page every time Sabin enters or attacks, which is every turn. Valakut, the Molten Pinnacle, Quark's Bar, Arena of Glory and Rogue's Passage stand in for Mountains, and Valakut Awakening refills the hand in a land slot."""
 
 cards = [
   { printing = "fic/57", in = ["Commander"] },  # Sabin, Master Monk
@@ -22,7 +22,6 @@ cards = [
   { printing = "fdc/146", in = ["Removal"] },  # Chaos Warp
   { printing = "fin/133", in = ["Shares a Type with Sabin", "Card Advantage", "Ramp"] },  # Clive, Ifrit's Dominant // Ifrit, Warden of Inferno
   { printing = "2xm/246", in = ["Sac Outlet", "Death Payoff", "Card Advantage"] },  # Culling Dais
-  { printing = "fdc/149", in = ["Ramp", "Copy Effect"] },  # Cursed Mirror
   { printing = "ecc/93", in = ["Sac Outlet", "Creature Cheat"] },  # Descendants' Fury
   { printing = "lci/147", in = ["Power Boost", "Artifact Removal"] },  # Dreadmaw's Ire
   { printing = "ltr/120", in = ["Shares a Type with Sabin", "Death Payoff", "Extra Combat"] },  # Éomer, Marshal of Rohan
@@ -30,7 +29,6 @@ cards = [
   { printing = "moc/277", in = ["Shares a Type with Sabin", "Copy Effect", "Recursion"] },  # Feldon of the Third Path
   { printing = "cmr/179", in = ["Commander Cast Payoff"] },  # Flamekin Herald
   { printing = "fdn/198", in = ["Recursion"] },  # Flamewake Phoenix
-  { printing = "mh3/119", in = ["Sac Outlet", "Spell Copy"] },  # Flare of Duplication
   { printing = "j25/553", in = ["Sac Outlet", "Fling Effect"] },  # Fling
   { printing = "fic/55", in = ["Shares a Type with Sabin", "Graveyard-Leave Payoff"] },  # Gau, Feral Youth
   { printing = "mh3/123", in = ["Removal"] },  # Ghostfire Slice
@@ -40,7 +38,6 @@ cards = [
   { printing = "fdc/261", in = ["Cost Reducer", "Discard Outlet"] },  # Hazoret's Monument
   { printing = "lcc/303", in = ["Power Boost", "Death Payoff", "Card Advantage"] },  # Heirloom Blade
   { printing = "plst/C17-214", in = ["Power Boost", "Legendary Payoff"] },  # Hero's Blade
-  { printing = "sok/103", in = ["Shares a Type with Sabin", "Power Boost"] },  # Homura, Human Ascendant // Homura's Essence
   { printing = "ncc/47", in = ["Sac Outlet", "Creature Cheat"] },  # Industrial Advancement
   { printing = "isd/148", in = ["Sac Outlet", "Ramp"] },  # Infernal Plunge
   { printing = "lci/156", in = ["Shares a Type with Sabin", "Discard Outlet", "Discard Payoff", "Card Advantage"] },  # Inti, Seneschal of the Sun
@@ -52,7 +49,6 @@ cards = [
   { printing = "khm/241", in = ["Sac Outlet", "Creature Cheat"] },  # Pyre of Heroes
   { printing = "mh2/138", in = ["Ramp", "Card Advantage"] },  # Ragavan, Nimble Pilferer
   { printing = "plst/MH3-295", in = ["Cost Reducer"] },  # Ruby Medallion
-  { printing = "40k/166", in = ["Ramp"] },  # Sceptre of Eternal Glory
   { printing = "mh3/136", in = ["Power Boost", "Artifact Removal"] },  # Siege Smash
   { printing = "blc/283", in = ["Death Payoff", "Card Advantage"] },  # Skullclamp
   { printing = "c19/28", in = ["Commander Cast Payoff", "Recursion"] },  # Skyfire Phoenix
@@ -62,14 +58,18 @@ cards = [
   { printing = "khm/377", in = ["Sac Outlet", "Fling Effect"] },  # Surtland Flinger
   { printing = "dmc/193", in = ["Power Boost", "Legendary Payoff"] },  # Tenza, Godo's Maul
   { printing = "40k/157", in = ["Sac Outlet", "Ramp"] },  # The Golden Throne
-  { printing = "plst/WOC-28", in = ["Ramp", "Card Advantage"] },  # Throne of Eldraine
   { printing = "m19/163", in = ["Sac Outlet", "Fling Effect"] },  # Thud
-  { printing = "plst/DSK-161", in = ["Redirect", "Artifact Removal"] },  # Untimely Malfunction
     { printing = "dft/237", in = ["Discard Payoff", "Card Advantage", "Ramp"] },  # Monument to Endurance
   { printing = "fdc/293", in = ["Commander Cast Payoff", "Card Advantage"] },  # Tome of Legends
-  { printing = "tmt/89", in = ["Discard Outlet", "Discard Payoff", "Card Advantage"] },  # Cool but Rude
-  { printing = "j22/539", in = ["Discard Outlet", "Discard Payoff", "Card Advantage"] },  # Glint-Horn Buccaneer
-  { printing = "c21/248", in = ["Discard Outlet", "Evasion", "Card Advantage"] },  # Key to the City
+  { printing = "tmt/89", in = ["Discard Outlet", "Discard Payoff"] },  # Cool but Rude
+  { printing = "j22/539", in = ["Discard Outlet", "Discard Payoff"] },  # Glint-Horn Buccaneer
+  { printing = "m3c/211", in = ["Discard Outlet"] },  # Faithless Looting
+  { printing = "sok/103", in = ["Shares a Type with Sabin", "Power Boost"] },  # Homura, Human Ascendant // Homura's Essence
+  { name = "Godo, Bandit Warlord", in = ["Shares a Type with Sabin", "Equipment Tutor", "Extra Combat"] },
+  { name = "Amber Gristle O'Maul", in = ["Hand Refill", "Card Advantage"] },
+  { name = "Smellerbee, Rebel Fighter", in = ["Shares a Type with Sabin", "Hand Refill", "Card Advantage", "Haste Enabler"] },
+  { name = "Anje's Ravager", in = ["Hand Refill", "Card Advantage"] },
+  { name = "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift", in = ["Hand Refill", "Card Advantage"] },
   { printing = "m3c/216", in = ["Card Advantage", "Ramp"] },  # Professional Face-Breaker
   { printing = "soc/237", in = ["Card Advantage", "Ramp"] },  # Big Score
   { printing = "plst/ZNR-174", in = ["Card Advantage", "Land"] },  # Valakut Awakening // Valakut Stoneforge
@@ -95,10 +95,12 @@ Commander = { type = "commander" }
 "Discard Outlet" = {}
 "Discard Payoff" = {}
 "Evasion" = {}
+"Equipment Tutor" = {}
 "Extra Combat" = {}
 "Fling Effect" = {}
 "Graveyard-Leave Payoff" = {}
 "Haste Enabler" = {}
+"Hand Refill" = {}
 Land = {}
 "Legendary Payoff" = {}
 "Power Boost" = {}
@@ -108,4 +110,3 @@ Redirect = {}
 Removal = {}
 "Sac Outlet" = {}
 "Shares a Type with Sabin" = {}
-"Spell Copy" = {}

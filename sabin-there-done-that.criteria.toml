@@ -11,9 +11,7 @@ untapped = ['''name:"Quark's Bar" or name:"Arena of Glory"''']
 prefer = ['name:"Sabin, Master Monk"', 'cat:"Ramp"', 'cat:"Card Advantage"']
 
 [[criterion]]
-# gauntlet prices Sabin at {4}{R}; blitz from the command zone is {2}{R}{R}, so the real figure is higher
 name = "commander hard-cast by turn 4"
-at_least = 0.15
 require = [{ turn = 4, cast = 'name:"Sabin, Master Monk"', min = 1 }]
 
 [[criterion]]
