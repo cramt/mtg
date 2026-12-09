@@ -11,85 +11,85 @@ Bracket 3: Thassa's Oracle is the only Game Changer; no two-card infinite.
 """
 
 cards = [
-  { name = "Council of Reeds", in = ["Commander"] },
-  { name = "Thassa's Oracle", in = ["Win Condition"] },
-  { name = "Jace, Wielder of Mysteries", in = ["Win Condition"] },
-  { name = "Nanogene Conversion", in = ["Devotion Finisher"] },
-  { name = "Loki, Lord of Misrule", in = ["Devotion Finisher"] },
-  { name = "Demilich", in = ["Devotion Finisher", "Blue Pips"] },
-  { name = "Roaming Throne", in = ["Trigger Multiplier"] },
-  { name = "Mirror Room // Fractured Realm", in = ["Trigger Multiplier", "Copy Council"] },
-  { name = "Genji Glove", in = ["Extra Combat"] },
-  { name = "Spark Double", in = ["Copy Council"] },
-  { name = "Phantasmal Image", in = ["Copy Council"] },
-  { name = "Clever Impersonator", in = ["Copy Council"] },
-  { name = "Pirated Copy", in = ["Copy Council", "Card Draw"] },
-  { name = "Phyrexian Metamorph", in = ["Copy Council"] },
-  { name = "Glasspool Mimic // Glasspool Shore", in = ["Copy Council", "Land"] },
-  { name = "Rite of Replication", in = ["Copy Council"] },
-  { name = "Quasiduplicate", in = ["Copy Council"] },
-  { name = "Cackling Counterpart", in = ["Copy Council"] },
-  { name = "Fated Infatuation", in = ["Copy Council"] },
-  { name = "Three Steps Ahead", in = ["Copy Council", "Counterspell"] },
-  { name = "Sakashima's Will", in = ["Copy Council"] },
-  { name = "Season of Weaving", in = ["Copy Council", "Card Draw"] },
-  { name = "Fabricate", in = ["Tutor"] },
-  { name = "Amoeboid Changeling", in = ["Mutate Enabler"] },
-  { name = "Sea-Dasher Octopus", in = ["Mutate Enabler", "Blue Pips"] },
-  { name = "Mister Fantastic, Reed Richards", in = ["Card Draw"] },
-  { name = "Valeria Richards, Precocious", in = ["Card Draw", "Cost Reduction"] },
-  { name = "Opposition", in = ["Army Payoff"] },
-  { name = "Intruder Alarm", in = ["Army Payoff"] },
-  { name = "Coat of Arms", in = ["Army Payoff"] },
-  { name = "Beguiler of Wills", in = ["Army Payoff"] },
-  { name = "Junk Winder", in = ["Army Payoff"] },
-  { name = "Long-Term Plans", in = ["Tutor"] },
-  { name = "Bident of Thassa", in = ["Card Draw", "Blue Pips"] },
-  { name = "Thassa, God of the Sea", in = ["Blue Pips"] },
-  { name = "Teferi, Mage of Zhalfir", in = ["Blue Pips", "Flash Enabler"] },
-  { name = "Mass Appeal", in = ["Card Draw"] },
-  { name = "Harmonized Crescendo", in = ["Card Draw"] },
-  { name = "Transcendent Message", in = ["Card Draw"] },
-  { name = "Gitaxian Probe", in = ["Cantrip"] },
-  { name = "Mishra's Bauble", in = ["Cantrip"] },
-  { name = "Brainstorm", in = ["Cantrip"] },
-  { name = "Ponder", in = ["Cantrip"] },
-  { name = "Preordain", in = ["Cantrip"] },
-  { name = "Muddle the Mixture", in = ["Tutor", "Counterspell"] },
-  { name = "Springleaf Drum", in = ["Ramp"] },
-  { name = "Arcane Signet", in = ["Ramp"] },
-  { name = "Mind Stone", in = ["Ramp"] },
-  { name = "Fellwar Stone", in = ["Ramp"] },
-  { name = "Sapphire Medallion", in = ["Ramp", "Cost Reduction"] },
-  { name = "Relic of Legends", in = ["Ramp"] },
-  { name = "Nyx Lotus", in = ["Ramp"] },
-  { name = "Counterspell", in = ["Counterspell"] },
-  { name = "Arcane Denial", in = ["Counterspell"] },
-  { name = "Swan Song", in = ["Counterspell"] },
-  { name = "Thassa's Rebuff", in = ["Counterspell"] },
-  { name = "Louisoix's Sacrifice", in = ["Counterspell"] },
-  { name = "Pongify", in = ["Removal"] },
-  { name = "Rapid Hybridization", in = ["Removal"] },
-  { name = "Reality Shift", in = ["Removal"] },
-  { name = "Into the Flood Maw", in = ["Removal"] },
-  { name = "Sink into Stupor // Soporific Springs", in = ["Removal", "Land"] },
-  { name = "Raise the Palisade", in = ["Board Wipe"] },
-  { name = "Desynchronization", in = ["Board Wipe"] },
-  { name = "Change of Plans", in = ["Protection"] },
-  { name = "March of Swirling Mist", in = ["Protection"] },
-  { name = "Hydroelectric Specimen // Hydroelectric Laboratory", in = ["Protection", "Land"] },
-  { name = "Nykthos, Shrine to Nyx", in = ["Land", "Ramp"] },
-  { name = "Three Tree City", in = ["Land", "Ramp"] },
-  { name = "Otawara, Soaring City", in = ["Land", "Removal"] },
-  { name = "Hall of Echoes", in = ["Land", "Copy Council"] },
-  { name = "Rivendell", in = ["Land"] },
-  { name = "Castle Vantress", in = ["Land"] },
-  { name = "Mystic Sanctuary", in = ["Land"] },
-  { name = "Survivors' Encampment", in = ["Land"] },
-  { name = "War Room", in = ["Land", "Card Draw"] },
-  { name = "Scavenger Grounds", in = ["Land", "Graveyard Hate"] },
-  { name = "Island", qty = 22, in = ["Land"] },
-  { name = "Jwari Disruption // Jwari Ruins", in = ["Counterspell", "Land"] },
+  { printing = "msc/28", in = ["Commander"] },  # Council of Reeds
+  { printing = "sld/1280", in = ["Win Condition"] },  # Thassa's Oracle
+  { printing = "plst/WAR-54", in = ["Win Condition"] },  # Jace, Wielder of Mysteries
+  { printing = "who/49", in = ["Devotion Finisher"] },  # Nanogene Conversion
+  { printing = "msc/628", in = ["Devotion Finisher"] },  # Loki, Lord of Misrule
+  { printing = "afr/53", in = ["Devotion Finisher", "Blue Pips"] },  # Demilich
+  { printing = "sld/2415", in = ["Trigger Multiplier"] },  # Roaming Throne
+  { printing = "dsk/67", in = ["Trigger Multiplier", "Copy Council"] },  # Mirror Room // Fractured Realm
+  { printing = "fin/258", in = ["Extra Combat"] },  # Genji Glove
+  { printing = "rvr/62", in = ["Copy Council"] },  # Spark Double
+  { printing = "spg/67", in = ["Copy Council"] },  # Phantasmal Image
+  { printing = "sld/1429", in = ["Copy Council"] },  # Clever Impersonator
+  { printing = "j22/16", in = ["Copy Council", "Card Draw"] },  # Pirated Copy
+  { printing = "eoc/75", in = ["Copy Council"] },  # Phyrexian Metamorph
+  { printing = "pznr/60s", in = ["Copy Council", "Land"] },  # Glasspool Mimic // Glasspool Shore
+  { printing = "soc/202", in = ["Copy Council"] },  # Rite of Replication
+  { printing = "rvr/55", in = ["Copy Council"] },  # Quasiduplicate
+  { printing = "inr/55", in = ["Copy Council"] },  # Cackling Counterpart
+  { printing = "bng/39", in = ["Copy Council"] },  # Fated Infatuation
+  { printing = "otj/75", in = ["Copy Council", "Counterspell"] },  # Three Steps Ahead
+  { printing = "cmr/91", in = ["Copy Council"] },  # Sakashima's Will
+  { printing = "blb/68", in = ["Copy Council", "Card Draw"] },  # Season of Weaving
+  { printing = "spg/20", in = ["Tutor"] },  # Fabricate
+  { printing = "plst/J22-269", in = ["Mutate Enabler"] },  # Amoeboid Changeling
+  { printing = "iko/66", in = ["Mutate Enabler", "Blue Pips"] },  # Sea-Dasher Octopus
+  { printing = "msh/66", in = ["Card Draw"] },  # Mister Fantastic, Reed Richards
+  { printing = "msc/38", in = ["Card Draw", "Cost Reduction"] },  # Valeria Richards, Precocious
+  { printing = "dmr/62", in = ["Army Payoff"] },  # Opposition
+  { printing = "sld/229", in = ["Army Payoff"] },  # Intruder Alarm
+  { printing = "sld/2682", in = ["Army Payoff"] },  # Coat of Arms
+  { printing = "dka/28", in = ["Army Payoff"] },  # Beguiler of Wills
+  { printing = "blc/169", in = ["Army Payoff"] },  # Junk Winder
+  { printing = "plst/SCG-38", in = ["Tutor"] },  # Long-Term Plans
+  { printing = "blc/162", in = ["Card Draw", "Blue Pips"] },  # Bident of Thassa
+  { printing = "lcc/176", in = ["Blue Pips"] },  # Thassa, God of the Sea
+  { printing = "plst/IMA-75", in = ["Blue Pips", "Flash Enabler"] },  # Teferi, Mage of Zhalfir
+  { printing = "avr/66", in = ["Card Draw"] },  # Mass Appeal
+  { printing = "ecl/54", in = ["Card Draw"] },  # Harmonized Crescendo
+  { printing = "sch/16", in = ["Card Draw"] },  # Transcendent Message
+  { printing = "sld/2067", in = ["Cantrip"] },  # Gitaxian Probe
+  { printing = "sld/2041", in = ["Cantrip"] },  # Mishra's Bauble
+  { printing = "frc/39", in = ["Cantrip"] },  # Brainstorm
+  { printing = "plst/DSC-73", in = ["Cantrip"] },  # Ponder
+  { printing = "tdc/161", in = ["Cantrip"] },  # Preordain
+  { printing = "rvr/50", in = ["Tutor", "Counterspell"] },  # Muddle the Mixture
+  { printing = "plst/LRW-261", in = ["Ramp"] },  # Springleaf Drum
+  { printing = "fdc/245", in = ["Ramp"] },  # Arcane Signet
+  { printing = "fdc/271", in = ["Ramp"] },  # Mind Stone
+  { printing = "frc/57", in = ["Ramp"] },  # Fellwar Stone
+  { printing = "mh3/296", in = ["Ramp", "Cost Reduction"] },  # Sapphire Medallion
+  { printing = "sld/7109", in = ["Ramp"] },  # Relic of Legends
+  { printing = "pthb/235★", in = ["Ramp"] },  # Nyx Lotus
+  { printing = "fdc/61", in = ["Counterspell"] },  # Counterspell
+  { printing = "soc/187", in = ["Counterspell"] },  # Arcane Denial
+  { printing = "eoc/46", in = ["Counterspell"] },  # Swan Song
+  { printing = "bng/54", in = ["Counterspell"] },  # Thassa's Rebuff
+  { printing = "fin/59", in = ["Counterspell"] },  # Louisoix's Sacrifice
+  { printing = "plst/OTC-106", in = ["Removal"] },  # Pongify
+  { printing = "plst/CLU-93", in = ["Removal"] },  # Rapid Hybridization
+  { printing = "soc/199", in = ["Removal"] },  # Reality Shift
+  { printing = "blb/52", in = ["Removal"] },  # Into the Flood Maw
+  { printing = "mh3/241", in = ["Removal", "Land"] },  # Sink into Stupor // Soporific Springs
+  { printing = "sld/1897", in = ["Board Wipe"] },  # Raise the Palisade
+  { printing = "acr/16", in = ["Board Wipe"] },  # Desynchronization
+  { printing = "ncc/24", in = ["Protection"] },  # Change of Plans
+  { printing = "neo/61", in = ["Protection"] },  # March of Swirling Mist
+  { printing = "mh3/240", in = ["Protection", "Land"] },  # Hydroelectric Specimen // Hydroelectric Laboratory
+  { printing = "ppro/2022-3", in = ["Land", "Ramp"] },  # Nykthos, Shrine to Nyx
+  { printing = "blb/260", in = ["Land", "Ramp"] },  # Three Tree City
+  { printing = "neo/271", in = ["Land", "Removal"] },  # Otawara, Soaring City
+  { printing = "fra/179", in = ["Land", "Copy Council"] },  # Hall of Echoes
+  { printing = "hoc/51", in = ["Land"] },  # Rivendell
+  { printing = "dsc/267", in = ["Land"] },  # Castle Vantress
+  { printing = "soc/388", in = ["Land"] },  # Mystic Sanctuary
+  { printing = "plst/HOU-184", in = ["Land"] },  # Survivors' Encampment
+  { printing = "fdc/317", in = ["Land", "Card Draw"] },  # War Room
+  { printing = "fdc/311", in = ["Land", "Graveyard Hate"] },  # Scavenger Grounds
+  { printing = "fra/385", qty = 22, in = ["Land"] },  # Island
+  { printing = "znr/64", in = ["Counterspell", "Land"] },  # Jwari Disruption // Jwari Ruins
 ]
 
 [categories]
