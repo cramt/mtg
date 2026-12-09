@@ -1,0 +1,58 @@
+# Council of Reeds is a 3-drop that needs a noncreature spell every turn after it lands, so the
+# ramp here is for the multipliers (Throne T4, Glove, Fractured Realm), not for the commander.
+# Thresholds are regression guards set just under the 2026-12 list.
+[mulligan]
+keep = [{ query = "t:land", min = 2, max = 5 }]
+down_to = 6
+bottom = ['mv>=5', 't:land']
+
+[assume]
+untapped = ['o:"you may pay 3 life"', 'o:"unless you control an Island"']
+
+[land_drop]
+prefer = ['t:land -o:"enters tapped"', 't:land']
+
+[casting]
+prefer = ['name:"Council of Reeds"', 'cat:"Ramp"']
+
+[[criterion]]
+name = "commander on curve (3-drop: turn 3)"
+at_least = 0.72
+require = [{ turn = 3, cast = 'name:"Council of Reeds"', min = 1 }]
+
+[[criterion]]
+name = "two cheap noncreature spells seen by turn 5 (doubling on T4 and T5)"
+at_least = 0.59
+require = [{ turn = 5, query = '-t:creature -t:land mv<=2', min = 2 }]
+
+[[criterion]]
+name = "a seed (extra Council) by turn 5"
+at_least = 0.82
+require = [{ turn = 5, query = 'cat:"Copy Council"', min = 1 }]
+
+[[criterion]]
+name = "a multiplier (Throne, Fractured Realm, Genji Glove) by turn 6"
+at_least = 0.28
+require = [{ turn = 6, query = 'cat:"Trigger Multiplier" or cat:"Extra Combat"', min = 1 }]
+
+[[criterion]]
+name = "Roaming Throne castable by turn 4 when drawn"
+require = [{ turn = 4, can_cast = "{4}" }]
+
+[[criterion]]
+name = "Thassa's Oracle seen by turn 8"
+require = [{ turn = 8, query = '''name:"Thassa's Oracle"''', min = 1 }]
+
+[[criterion]]
+name = "a way to win (Oracle or Jace) by turn 9"
+require = [{ turn = 9, query = 'cat:"Win Condition"', min = 1 }]
+
+[[criterion]]
+name = "a multiplier or a tutor that finds one (Fabricate, Long-Term Plans) by turn 6"
+at_least = 0.44
+require = [{ turn = 6, query = 'cat:"Trigger Multiplier" or cat:"Extra Combat" or name:"Fabricate" or name:"Long-Term Plans"', min = 1 }]
+
+[[criterion]]
+name = "Oracle or a tutor that finds it (Muddle, Long-Term Plans) by turn 8"
+at_least = 0.34
+require = [{ turn = 8, query = '''name:"Thassa's Oracle" or name:"Muddle the Mixture" or name:"Long-Term Plans"''', min = 1 }]

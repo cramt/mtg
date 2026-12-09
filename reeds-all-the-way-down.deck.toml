@@ -1,0 +1,116 @@
+name = "Reeds All the Way Down"
+format = "commander"
+description = """
+Council of Reeds copies itself every combat if you cast a noncreature spell that turn, and every copy carries the trigger, so the board doubles each turn. Every copy has {2}{U} in its mana cost, so devotion to blue doubles with it, and Thassa's Oracle wins on devotion rather than on an empty library.
+
+Multipliers: Roaming Throne (name Human) and Fractured Realm each add a trigger per Council, Genji Glove adds a second beginning-of-combat. Throne + Realm + Glove is x16 per turn.
+Seeds: clones and copy spells add Councils; they compound, so cast them early.
+Mutate line: Amoeboid Changeling strips Human for a turn so Sea-Dasher Octopus can mutate on top of Council. Copies inherit the merge (CR 731.2a): 2 pips and a combat-damage draw each. Do it before the doubling starts, since only that Council's line benefits. Octopus-Councils aren't Human, so pick Throne's / Three Tree City's / Raise the Palisade's type by what dominates the board.
+Finish: Nanogene Conversion or Loki turning the army into Demilichs (4 pips each), then Oracle. Teferi, Mage of Zhalfir flashes Oracle in at instant speed. Jace, Wielder of Mysteries turns an accidental overdraw (Octopus, Pirated Copy, Throne-doubled draws) into a win.
+Bracket 3: Thassa's Oracle is the only Game Changer; no two-card infinite.
+"""
+
+cards = [
+  { name = "Council of Reeds", in = ["Commander"] },
+  { name = "Thassa's Oracle", in = ["Win Condition"] },
+  { name = "Jace, Wielder of Mysteries", in = ["Win Condition"] },
+  { name = "Nanogene Conversion", in = ["Devotion Finisher"] },
+  { name = "Loki, Lord of Misrule", in = ["Devotion Finisher"] },
+  { name = "Demilich", in = ["Devotion Finisher", "Blue Pips"] },
+  { name = "Roaming Throne", in = ["Trigger Multiplier"] },
+  { name = "Mirror Room // Fractured Realm", in = ["Trigger Multiplier", "Copy Council"] },
+  { name = "Genji Glove", in = ["Extra Combat"] },
+  { name = "Spark Double", in = ["Copy Council"] },
+  { name = "Phantasmal Image", in = ["Copy Council"] },
+  { name = "Clever Impersonator", in = ["Copy Council"] },
+  { name = "Pirated Copy", in = ["Copy Council", "Card Draw"] },
+  { name = "Phyrexian Metamorph", in = ["Copy Council"] },
+  { name = "Glasspool Mimic // Glasspool Shore", in = ["Copy Council", "Land"] },
+  { name = "Rite of Replication", in = ["Copy Council"] },
+  { name = "Quasiduplicate", in = ["Copy Council"] },
+  { name = "Cackling Counterpart", in = ["Copy Council"] },
+  { name = "Fated Infatuation", in = ["Copy Council"] },
+  { name = "Three Steps Ahead", in = ["Copy Council", "Counterspell"] },
+  { name = "Sakashima's Will", in = ["Copy Council"] },
+  { name = "Season of Weaving", in = ["Copy Council", "Card Draw"] },
+  { name = "Fabricate", in = ["Tutor"] },
+  { name = "Amoeboid Changeling", in = ["Mutate Enabler"] },
+  { name = "Sea-Dasher Octopus", in = ["Mutate Enabler", "Blue Pips"] },
+  { name = "Mister Fantastic, Reed Richards", in = ["Card Draw"] },
+  { name = "Valeria Richards, Precocious", in = ["Card Draw", "Cost Reduction"] },
+  { name = "Opposition", in = ["Army Payoff"] },
+  { name = "Intruder Alarm", in = ["Army Payoff"] },
+  { name = "Coat of Arms", in = ["Army Payoff"] },
+  { name = "Beguiler of Wills", in = ["Army Payoff"] },
+  { name = "Junk Winder", in = ["Army Payoff"] },
+  { name = "Long-Term Plans", in = ["Tutor"] },
+  { name = "Bident of Thassa", in = ["Card Draw", "Blue Pips"] },
+  { name = "Thassa, God of the Sea", in = ["Blue Pips"] },
+  { name = "Teferi, Mage of Zhalfir", in = ["Blue Pips", "Flash Enabler"] },
+  { name = "Mass Appeal", in = ["Card Draw"] },
+  { name = "Harmonized Crescendo", in = ["Card Draw"] },
+  { name = "Transcendent Message", in = ["Card Draw"] },
+  { name = "Gitaxian Probe", in = ["Cantrip"] },
+  { name = "Mishra's Bauble", in = ["Cantrip"] },
+  { name = "Brainstorm", in = ["Cantrip"] },
+  { name = "Ponder", in = ["Cantrip"] },
+  { name = "Preordain", in = ["Cantrip"] },
+  { name = "Muddle the Mixture", in = ["Tutor", "Counterspell"] },
+  { name = "Springleaf Drum", in = ["Ramp"] },
+  { name = "Arcane Signet", in = ["Ramp"] },
+  { name = "Mind Stone", in = ["Ramp"] },
+  { name = "Fellwar Stone", in = ["Ramp"] },
+  { name = "Sapphire Medallion", in = ["Ramp", "Cost Reduction"] },
+  { name = "Relic of Legends", in = ["Ramp"] },
+  { name = "Nyx Lotus", in = ["Ramp"] },
+  { name = "Counterspell", in = ["Counterspell"] },
+  { name = "Arcane Denial", in = ["Counterspell"] },
+  { name = "Swan Song", in = ["Counterspell"] },
+  { name = "Thassa's Rebuff", in = ["Counterspell"] },
+  { name = "Louisoix's Sacrifice", in = ["Counterspell"] },
+  { name = "Pongify", in = ["Removal"] },
+  { name = "Rapid Hybridization", in = ["Removal"] },
+  { name = "Reality Shift", in = ["Removal"] },
+  { name = "Into the Flood Maw", in = ["Removal"] },
+  { name = "Sink into Stupor // Soporific Springs", in = ["Removal", "Land"] },
+  { name = "Raise the Palisade", in = ["Board Wipe"] },
+  { name = "Desynchronization", in = ["Board Wipe"] },
+  { name = "Change of Plans", in = ["Protection"] },
+  { name = "March of Swirling Mist", in = ["Protection"] },
+  { name = "Hydroelectric Specimen // Hydroelectric Laboratory", in = ["Protection", "Land"] },
+  { name = "Nykthos, Shrine to Nyx", in = ["Land", "Ramp"] },
+  { name = "Three Tree City", in = ["Land", "Ramp"] },
+  { name = "Otawara, Soaring City", in = ["Land", "Removal"] },
+  { name = "Hall of Echoes", in = ["Land", "Copy Council"] },
+  { name = "Rivendell", in = ["Land"] },
+  { name = "Castle Vantress", in = ["Land"] },
+  { name = "Mystic Sanctuary", in = ["Land"] },
+  { name = "Survivors' Encampment", in = ["Land"] },
+  { name = "War Room", in = ["Land", "Card Draw"] },
+  { name = "Scavenger Grounds", in = ["Land", "Graveyard Hate"] },
+  { name = "Island", qty = 22, in = ["Land"] },
+  { name = "Jwari Disruption // Jwari Ruins", in = ["Counterspell", "Land"] },
+]
+
+[categories]
+"Army Payoff" = {}
+"Blue Pips" = {}
+"Board Wipe" = {}
+Cantrip = {}
+"Card Draw" = {}
+Commander = { type = "commander" }
+"Copy Council" = {}
+"Cost Reduction" = {}
+Counterspell = {}
+"Devotion Finisher" = {}
+"Extra Combat" = {}
+"Flash Enabler" = {}
+"Graveyard Hate" = {}
+Land = {}
+"Mutate Enabler" = {}
+Protection = {}
+Ramp = {}
+Removal = {}
+"Trigger Multiplier" = {}
+Tutor = {}
+"Win Condition" = {}
