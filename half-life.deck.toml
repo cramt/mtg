@@ -77,14 +77,14 @@ cards = [
   { printing = "plst/LCC-181", in = ["Ramp", "Draw"] },  # Black Market Connections
   { printing = "sld/1442", in = ["Ramp", "Sacrifice Outlet"] },  # Ashnod's Altar
   { printing = "soc/229", in = ["Sacrifice Outlet", "Torgaar Fodder"] },  # Viscera Seer
-  { name = "Carrier Thrall", in = ["Torgaar Fodder"] },
-  { name = "Doomed Dissenter", in = ["Torgaar Fodder"] },
-  { name = "Pawn of Ulamog", in = ["Torgaar Fodder", "Ramp"] },
-  { name = "Ophiomancer", in = ["Torgaar Fodder"] },
-  { name = "Reassembling Skeleton", in = ["Torgaar Fodder", "Recursive Fodder"] },
-  { name = "Bloodghast", in = ["Torgaar Fodder", "Recursive Fodder"] },
-  { name = "Tattered Mummy", in = ["Torgaar Fodder", "Death Drain"] },
-  { name = "Serrated Scorpion", in = ["Torgaar Fodder", "Death Drain", "Gain To Drain"] },
+  { printing = "plst/2X2-72", in = ["Torgaar Fodder"] },  # Carrier Thrall
+  { printing = "j25/425", in = ["Torgaar Fodder"] },  # Doomed Dissenter
+  { printing = "soc/223", in = ["Torgaar Fodder", "Ramp"] },  # Pawn of Ulamog
+  { printing = "sld/2711", in = ["Torgaar Fodder"] },  # Ophiomancer
+  { printing = "tdc/195", in = ["Torgaar Fodder", "Recursive Fodder"] },  # Reassembling Skeleton
+  { printing = "sld/2351", in = ["Torgaar Fodder", "Recursive Fodder"] },  # Bloodghast
+  { printing = "gn2/34", in = ["Torgaar Fodder", "Death Drain"] },  # Tattered Mummy
+  { printing = "cmm/185", in = ["Torgaar Fodder", "Death Drain", "Gain To Drain"] },  # Serrated Scorpion
   { printing = "plst/ZNR-106", in = ["Removal", "Land - MDFC"] },  # Hagra Mauling
   { printing = "mh3/244", in = ["Removal", "Land - MDFC"] },  # Fell the Profane
   { printing = "mh3/243", in = ["Graveyard Hate", "Land - MDFC"] },  # Boggart Trawler
