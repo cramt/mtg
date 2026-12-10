@@ -1,0 +1,116 @@
+name = "Half-Life"
+format = "commander"
+description = """
+Torgaar doesn't heal you, it sets you. When it enters, a player's life total becomes 20, and by CR 119.5 that happens as a normal life gain or life loss for the difference. So the plan is simple: everyone at the table bleeds all game, me included, then Torgaar puts me back at 20 while everyone else stays in single digits.
+
+The bleed is symmetrical on purpose. Pestilence, Crypt Rats and Thrashing Wumpus shrink the whole table at instant speed, Spawn of Mayhem and Plague Spitter tick every upkeep, and Triskaidekaphobia drains everyone by one a turn. My own life is a resource to spend: Necropotence, Bolas's Citadel, Ad Nauseam, Bond of Agony and Toxic Deluge all cost life I plan to get back.
+
+The resets:
+- Torgaar itself. Sacrifice creatures to cut the cost by 2 each, down to BB. Use the death-trigger slug creatures (Soulcage Fiend, Caustic Hound, Plague Spitter). Their "each player loses" triggers resolve before Torgaar enters, so the table takes the hit and then I go back to 20.
+- The Endstone sets my life to 20 at every one of my end steps and draws a card for every spell and land. Eternity Vessel resets me to whatever I had when it entered on every land drop. Lich's Mirror, Stunning Reversal and The Golden Throne catch me if I overshoot.
+- Magus of the Mirror and Tree of Perdition swap life totals: mine with the healthiest opponent, or an opponent's with the Tree's 13 toughness. Repay in Kind drops everyone to the lowest total, then Torgaar picks me back up.
+
+Getting Torgaar to trigger more than once: Lithoform Engine and Strionic Resonator copy the trigger with a new target, so one copy sets me to 20 and the other drops the leader to 20. Panharmonicon doubles it. Conjurer's Closet blinks it every end step. Reanimate, Animate Dead and Necromancy bring it back after a sacrifice.
+
+Payoffs, i.e. the "oops":
+- Pointing Torgaar at myself from a low total is a big lifegain. Vito, Enduring Tenacity and Sanguine Bond turn that gain into an opponent losing the same amount, so going from 3 to 20 drains someone for 17.
+- Pointing Torgaar at an opponent at 40 makes them lose 20. Bloodletter of Aclazotz doubles that on my turn, so anyone at 40 or more dies. Wound Reflection and Archfiend of Despair make them lose the 20 again at end step.
+- Tree of Perdition sets an opponent to exactly 13, and on my upkeep Triskaidekaphobia makes anyone at exactly 13 lose the game.
+
+Finish with Gray Merchant, more slug, or just swing a 7/6 into a table at 4 life."""
+
+cards = [
+  { name = "Torgaar, Famine Incarnate", in = ["Commander"] },
+  { name = "The Endstone", in = ["Life Reset", "Draw"] },
+  { name = "Eternity Vessel", in = ["Life Reset"] },
+  { name = "Lich's Mirror", in = ["Life Reset"] },
+  { name = "Stunning Reversal", in = ["Life Reset"] },
+  { name = "The Golden Throne", in = ["Life Reset", "Ramp", "Sacrifice Outlet"] },
+  { name = "Magus of the Mirror", in = ["Life Swap"] },
+  { name = "Tree of Perdition", in = ["Life Swap"] },
+  { name = "Repay in Kind", in = ["Life Reset"] },
+  { name = "Sorin Markov", in = ["Life Reset"] },
+  { name = "Lithoform Engine", in = ["Torgaar Retrigger"] },
+  { name = "Strionic Resonator", in = ["Torgaar Retrigger"] },
+  { name = "Panharmonicon", in = ["Torgaar Retrigger"] },
+  { name = "Conjurer's Closet", in = ["Torgaar Retrigger"] },
+  { name = "Reanimate", in = ["Torgaar Retrigger"] },
+  { name = "Animate Dead", in = ["Torgaar Retrigger"] },
+  { name = "Necromancy", in = ["Torgaar Retrigger"] },
+  { name = "Pestilence", in = ["Symmetric Drain Engine", "Wipe"] },
+  { name = "Crypt Rats", in = ["Symmetric Drain Engine", "Wipe"] },
+  { name = "Thrashing Wumpus", in = ["Symmetric Drain Engine", "Wipe"] },
+  { name = "Spawn of Mayhem", in = ["Symmetric Drain Engine"] },
+  { name = "Plague Spitter", in = ["Symmetric Drain Engine"] },
+  { name = "Triskaidekaphobia", in = ["Symmetric Drain Engine"] },
+  { name = "Maggot Carrier", in = ["Symmetric Drain", "Torgaar Fodder"] },
+  { name = "Soulcage Fiend", in = ["Symmetric Drain", "Torgaar Fodder"] },
+  { name = "Caustic Hound", in = ["Symmetric Drain", "Torgaar Fodder"] },
+  { name = "Howling Banshee", in = ["Symmetric Drain"] },
+  { name = "Bond of Agony", in = ["Symmetric Drain"] },
+  { name = "Dire Fleet Ravager", in = ["Symmetric Drain"] },
+  { name = "Bloodletter of Aclazotz", in = ["Loss Amplifier"] },
+  { name = "Wound Reflection", in = ["Loss Amplifier"] },
+  { name = "Archfiend of Despair", in = ["Loss Amplifier"] },
+  { name = "Vito, Thorn of the Dusk Rose", in = ["Gain To Drain"] },
+  { name = "Enduring Tenacity", in = ["Gain To Drain"] },
+  { name = "Sanguine Bond", in = ["Gain To Drain"] },
+  { name = "Gray Merchant of Asphodel", in = ["Finisher"] },
+  { name = "Necropotence", in = ["Draw"] },
+  { name = "Bolas's Citadel", in = ["Draw"] },
+  { name = "Ad Nauseam", in = ["Draw"] },
+  { name = "Phyrexian Arena", in = ["Draw"] },
+  { name = "Dark Confidant", in = ["Draw"] },
+  { name = "Night's Whisper", in = ["Draw"] },
+  { name = "Risky Shortcut", in = ["Draw", "Symmetric Drain"] },
+  { name = "Crushing Disappointment", in = ["Draw", "Symmetric Drain"] },
+  { name = "Erebos, God of the Dead", in = ["Draw"] },
+  { name = "Toxic Deluge", in = ["Wipe"] },
+  { name = "Infernal Grasp", in = ["Removal"] },
+  { name = "Bitter Triumph", in = ["Removal"] },
+  { name = "Feed the Swarm", in = ["Removal"] },
+  { name = "Deadly Rollick", in = ["Removal"] },
+  { name = "Ratchet Bomb", in = ["Removal"] },
+  { name = "Arcane Signet", in = ["Ramp"] },
+  { name = "Mind Stone", in = ["Ramp"] },
+  { name = "Fellwar Stone", in = ["Ramp"] },
+  { name = "Charcoal Diamond", in = ["Ramp"] },
+  { name = "Cryptolith Fragment", in = ["Ramp", "Symmetric Drain"] },
+  { name = "Black Market Connections", in = ["Ramp", "Draw"] },
+  { name = "Ashnod's Altar", in = ["Ramp", "Sacrifice Outlet"] },
+  { name = "Viscera Seer", in = ["Sacrifice Outlet", "Torgaar Fodder"] },
+  { name = "Hagra Mauling", in = ["Removal", "Land - MDFC"] },
+  { name = "Fell the Profane", in = ["Removal", "Land - MDFC"] },
+  { name = "Boggart Trawler", in = ["Graveyard Hate", "Land - MDFC"] },
+  { name = "Zof Consumption", in = ["Gain To Drain", "Land - MDFC"] },
+  { name = "Malakir Rebirth", in = ["Torgaar Retrigger", "Land - MDFC"] },
+  { name = "Cabal Coffers", in = ["Land"] },
+  { name = "Urborg, Tomb of Yawgmoth", in = ["Land"] },
+  { name = "Castle Locthwain", in = ["Land", "Draw"] },
+  { name = "Bojuka Bog", in = ["Land", "Graveyard Hate"] },
+  { name = "Phyrexian Tower", in = ["Land", "Sacrifice Outlet"] },
+  { name = "Takenuma, Abandoned Mire", in = ["Land"] },
+  { name = "War Room", in = ["Land", "Draw"] },
+  { name = "Swamp", qty = 29, in = ["Land - Basic"] },
+]
+
+[categories]
+Commander = { type = "commander" }
+Draw = {}
+Finisher = {}
+"Gain To Drain" = {}
+"Graveyard Hate" = {}
+Land = {}
+"Land - Basic" = {}
+"Land - MDFC" = {}
+"Life Reset" = {}
+"Life Swap" = {}
+"Loss Amplifier" = {}
+Ramp = {}
+Removal = {}
+"Sacrifice Outlet" = {}
+"Symmetric Drain" = {}
+"Symmetric Drain Engine" = {}
+"Torgaar Fodder" = {}
+"Torgaar Retrigger" = {}
+Wipe = {}
