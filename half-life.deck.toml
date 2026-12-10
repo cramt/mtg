@@ -20,78 +20,78 @@ Payoffs, i.e. the "oops":
 Finish with Gray Merchant, more slug, or just swing a 7/6 into a table at 4 life."""
 
 cards = [
-  { name = "Torgaar, Famine Incarnate", in = ["Commander"] },
-  { name = "The Endstone", in = ["Life Reset", "Draw"] },
-  { name = "Eternity Vessel", in = ["Life Reset"] },
-  { name = "Lich's Mirror", in = ["Life Reset"] },
-  { name = "Stunning Reversal", in = ["Life Reset"] },
-  { name = "The Golden Throne", in = ["Life Reset", "Ramp", "Sacrifice Outlet"] },
-  { name = "Magus of the Mirror", in = ["Life Swap"] },
-  { name = "Tree of Perdition", in = ["Life Swap"] },
-  { name = "Repay in Kind", in = ["Life Reset"] },
-  { name = "Sorin Markov", in = ["Life Reset"] },
-  { name = "Lithoform Engine", in = ["Torgaar Retrigger"] },
-  { name = "Strionic Resonator", in = ["Torgaar Retrigger"] },
-  { name = "Panharmonicon", in = ["Torgaar Retrigger"] },
-  { name = "Conjurer's Closet", in = ["Torgaar Retrigger"] },
-  { name = "Reanimate", in = ["Torgaar Retrigger"] },
-  { name = "Animate Dead", in = ["Torgaar Retrigger"] },
-  { name = "Necromancy", in = ["Torgaar Retrigger"] },
-  { name = "Pestilence", in = ["Symmetric Drain Engine", "Wipe"] },
-  { name = "Crypt Rats", in = ["Symmetric Drain Engine", "Wipe"] },
-  { name = "Thrashing Wumpus", in = ["Symmetric Drain Engine", "Wipe"] },
-  { name = "Spawn of Mayhem", in = ["Symmetric Drain Engine"] },
-  { name = "Plague Spitter", in = ["Symmetric Drain Engine"] },
-  { name = "Triskaidekaphobia", in = ["Symmetric Drain Engine"] },
-  { name = "Maggot Carrier", in = ["Symmetric Drain", "Torgaar Fodder"] },
-  { name = "Soulcage Fiend", in = ["Symmetric Drain", "Torgaar Fodder"] },
-  { name = "Caustic Hound", in = ["Symmetric Drain", "Torgaar Fodder"] },
-  { name = "Howling Banshee", in = ["Symmetric Drain"] },
-  { name = "Bond of Agony", in = ["Symmetric Drain"] },
-  { name = "Dire Fleet Ravager", in = ["Symmetric Drain"] },
-  { name = "Bloodletter of Aclazotz", in = ["Loss Amplifier"] },
-  { name = "Wound Reflection", in = ["Loss Amplifier"] },
-  { name = "Archfiend of Despair", in = ["Loss Amplifier"] },
-  { name = "Vito, Thorn of the Dusk Rose", in = ["Gain To Drain"] },
-  { name = "Enduring Tenacity", in = ["Gain To Drain"] },
-  { name = "Sanguine Bond", in = ["Gain To Drain"] },
-  { name = "Gray Merchant of Asphodel", in = ["Finisher"] },
-  { name = "Necropotence", in = ["Draw"] },
-  { name = "Bolas's Citadel", in = ["Draw"] },
-  { name = "Ad Nauseam", in = ["Draw"] },
-  { name = "Phyrexian Arena", in = ["Draw"] },
-  { name = "Dark Confidant", in = ["Draw"] },
-  { name = "Night's Whisper", in = ["Draw"] },
-  { name = "Risky Shortcut", in = ["Draw", "Symmetric Drain"] },
-  { name = "Crushing Disappointment", in = ["Draw", "Symmetric Drain"] },
-  { name = "Erebos, God of the Dead", in = ["Draw"] },
-  { name = "Toxic Deluge", in = ["Wipe"] },
-  { name = "Infernal Grasp", in = ["Removal"] },
-  { name = "Bitter Triumph", in = ["Removal"] },
-  { name = "Feed the Swarm", in = ["Removal"] },
-  { name = "Deadly Rollick", in = ["Removal"] },
-  { name = "Ratchet Bomb", in = ["Removal"] },
-  { name = "Arcane Signet", in = ["Ramp"] },
-  { name = "Mind Stone", in = ["Ramp"] },
-  { name = "Fellwar Stone", in = ["Ramp"] },
-  { name = "Charcoal Diamond", in = ["Ramp"] },
-  { name = "Cryptolith Fragment", in = ["Ramp", "Symmetric Drain"] },
-  { name = "Black Market Connections", in = ["Ramp", "Draw"] },
-  { name = "Ashnod's Altar", in = ["Ramp", "Sacrifice Outlet"] },
-  { name = "Viscera Seer", in = ["Sacrifice Outlet", "Torgaar Fodder"] },
-  { name = "Hagra Mauling", in = ["Removal", "Land - MDFC"] },
-  { name = "Fell the Profane", in = ["Removal", "Land - MDFC"] },
-  { name = "Boggart Trawler", in = ["Graveyard Hate", "Land - MDFC"] },
-  { name = "Zof Consumption", in = ["Gain To Drain", "Land - MDFC"] },
-  { name = "Malakir Rebirth", in = ["Torgaar Retrigger", "Land - MDFC"] },
-  { name = "Cabal Coffers", in = ["Land"] },
-  { name = "Urborg, Tomb of Yawgmoth", in = ["Land"] },
-  { name = "Castle Locthwain", in = ["Land", "Draw"] },
-  { name = "Bojuka Bog", in = ["Land", "Graveyard Hate"] },
-  { name = "Phyrexian Tower", in = ["Land", "Sacrifice Outlet"] },
-  { name = "Takenuma, Abandoned Mire", in = ["Land"] },
-  { name = "War Room", in = ["Land", "Draw"] },
-  { name = "Swamp", qty = 29, in = ["Land - Basic"] },
+  { printing = "gn2/35", in = ["Commander"] },  # Torgaar, Famine Incarnate
+  { printing = "eoe/240", in = ["Life Reset", "Draw"] },  # The Endstone
+  { printing = "zen/200", in = ["Life Reset"] },  # Eternity Vessel
+  { printing = "plst/ALA-210", in = ["Life Reset"] },  # Lich's Mirror
+  { printing = "bbd/51", in = ["Life Reset"] },  # Stunning Reversal
+  { printing = "40k/157", in = ["Life Reset", "Ramp", "Sacrifice Outlet"] },  # The Golden Throne
+  { printing = "cns/117", in = ["Life Swap"] },  # Magus of the Mirror
+  { printing = "ecc/49", in = ["Life Swap"] },  # Tree of Perdition
+  { printing = "plst/ROE-125", in = ["Life Reset"] },  # Repay in Kind
+  { printing = "sld/1698", in = ["Life Reset"] },  # Sorin Markov
+  { printing = "pznr/245p", in = ["Torgaar Retrigger"] },  # Lithoform Engine
+  { printing = "lcc/116", in = ["Torgaar Retrigger"] },  # Strionic Resonator
+  { printing = "drc/135", in = ["Torgaar Retrigger"] },  # Panharmonicon
+  { printing = "drc/126", in = ["Torgaar Retrigger"] },  # Conjurer's Closet
+  { printing = "dsc/155", in = ["Torgaar Retrigger"] },  # Reanimate
+  { printing = "soc/207", in = ["Torgaar Retrigger"] },  # Animate Dead
+  { printing = "mkc/131", in = ["Torgaar Retrigger"] },  # Necromancy
+  { printing = "plst/USG-147", in = ["Symmetric Drain Engine", "Wipe"] },  # Pestilence
+  { printing = "j22/392", in = ["Symmetric Drain Engine", "Wipe"] },  # Crypt Rats
+  { printing = "mmq/166", in = ["Symmetric Drain Engine", "Wipe"] },  # Thrashing Wumpus
+  { printing = "clu/122", in = ["Symmetric Drain Engine"] },  # Spawn of Mayhem
+  { printing = "j22/456", in = ["Symmetric Drain Engine"] },  # Plague Spitter
+  { printing = "inr/136", in = ["Symmetric Drain Engine"] },  # Triskaidekaphobia
+  { printing = "8ed/142", in = ["Symmetric Drain", "Torgaar Fodder"] },  # Maggot Carrier
+  { printing = "j22/470", in = ["Symmetric Drain", "Torgaar Fodder"] },  # Soulcage Fiend
+  { printing = "mbs/40", in = ["Symmetric Drain", "Torgaar Fodder"] },  # Caustic Hound
+  { printing = "j25/119", in = ["Symmetric Drain"] },  # Howling Banshee
+  { printing = "dis/38", in = ["Symmetric Drain"] },  # Bond of Agony
+  { printing = "otc/132", in = ["Symmetric Drain"] },  # Dire Fleet Ravager
+  { printing = "lci/92", in = ["Loss Amplifier"] },  # Bloodletter of Aclazotz
+  { printing = "2xm/113", in = ["Loss Amplifier"] },  # Wound Reflection
+  { printing = "frc/46", in = ["Loss Amplifier"] },  # Archfiend of Despair
+  { printing = "sld/2282", in = ["Gain To Drain"] },  # Vito, Thorn of the Dusk Rose
+  { printing = "dsk/95", in = ["Gain To Drain"] },  # Enduring Tenacity
+  { printing = "sld/1799", in = ["Gain To Drain"] },  # Sanguine Bond
+  { printing = "fdc/105", in = ["Finisher"] },  # Gray Merchant of Asphodel
+  { printing = "wot/74", in = ["Draw"] },  # Necropotence
+  { printing = "mb2/39", in = ["Draw"] },  # Bolas's Citadel
+  { printing = "2xm/76", in = ["Draw"] },  # Ad Nauseam
+  { printing = "fdc/123", in = ["Draw"] },  # Phyrexian Arena
+  { printing = "j25/114", in = ["Draw"] },  # Dark Confidant
+  { printing = "fdc/119", in = ["Draw"] },  # Night's Whisper
+  { printing = "dft/103", in = ["Draw", "Symmetric Drain"] },  # Risky Shortcut
+  { printing = "stx/68", in = ["Draw", "Symmetric Drain"] },  # Crushing Disappointment
+  { printing = "ths/85", in = ["Draw"] },  # Erebos, God of the Dead
+  { printing = "soc/120", in = ["Wipe"] },  # Toxic Deluge
+  { printing = "soc/216", in = ["Removal"] },  # Infernal Grasp
+  { printing = "sch/42", in = ["Removal"] },  # Bitter Triumph
+  { printing = "tdc/180", in = ["Removal"] },  # Feed the Swarm
+  { printing = "cmm/147", in = ["Removal"] },  # Deadly Rollick
+  { printing = "2xm/284", in = ["Removal"] },  # Ratchet Bomb
+  { printing = "fdc/245", in = ["Ramp"] },  # Arcane Signet
+  { printing = "fdc/271", in = ["Ramp"] },  # Mind Stone
+  { printing = "frc/57", in = ["Ramp"] },  # Fellwar Stone
+  { printing = "fdc/248", in = ["Ramp"] },  # Charcoal Diamond
+  { printing = "inr/260", in = ["Ramp", "Symmetric Drain"] },  # Cryptolith Fragment
+  { printing = "plst/LCC-181", in = ["Ramp", "Draw"] },  # Black Market Connections
+  { printing = "sld/1442", in = ["Ramp", "Sacrifice Outlet"] },  # Ashnod's Altar
+  { printing = "soc/229", in = ["Sacrifice Outlet", "Torgaar Fodder"] },  # Viscera Seer
+  { printing = "plst/ZNR-106", in = ["Removal", "Land - MDFC"] },  # Hagra Mauling
+  { printing = "mh3/244", in = ["Removal", "Land - MDFC"] },  # Fell the Profane
+  { printing = "mh3/243", in = ["Graveyard Hate", "Land - MDFC"] },  # Boggart Trawler
+  { printing = "znr/132", in = ["Gain To Drain", "Land - MDFC"] },  # Zof Consumption
+  { printing = "znr/111", in = ["Torgaar Retrigger", "Land - MDFC"] },  # Malakir Rebirth
+  { printing = "mb2/106", in = ["Land"] },  # Cabal Coffers
+  { printing = "plst/UMA-254", in = ["Land"] },  # Urborg, Tomb of Yawgmoth
+  { printing = "fdc/299", in = ["Land", "Draw"] },  # Castle Locthwain
+  { printing = "fdc/296", in = ["Land", "Graveyard Hate"] },  # Bojuka Bog
+  { printing = "mh3/303", in = ["Land", "Sacrifice Outlet"] },  # Phyrexian Tower
+  { printing = "neo/278", in = ["Land"] },  # Takenuma, Abandoned Mire
+  { printing = "fdc/317", in = ["Land", "Draw"] },  # War Room
+  { printing = "fra/388", qty = 29, in = ["Land - Basic"] },  # Swamp
 ]
 
 [categories]
