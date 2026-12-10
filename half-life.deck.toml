@@ -7,7 +7,13 @@ The bleed is symmetrical on purpose. Pestilence, Crypt Rats and Thrashing Wumpus
 
 The resets:
 - Torgaar itself. Sacrifice creatures to cut the cost by 2 each, down to BB. Use the death-trigger slug creatures (Soulcage Fiend, Caustic Hound, Plague Spitter). Their "each player loses" triggers resolve before Torgaar enters, so the table takes the hit and then I go back to 20.
-- The Endstone sets my life to 20 at every one of my end steps and draws a card for every spell and land. Eternity Vessel resets me to whatever I had when it entered on every land drop. Lich's Mirror, Stunning Reversal and The Golden Throne catch me if I overshoot.
+- The Endstone sets my life to 20 at every one of my end steps and draws a card for every spell and land. Eternity Vessel resets me to whatever I had when it entered on every land drop. The Golden Throne catches me if I overshoot.
+- Plenty of bodies to sacrifice. Every creature knocks 2 off Torgaar's cost, so the deck runs fodder worth more than one sacrifice:
+  - two bodies from one card: Carrier Thrall, Doomed Dissenter, Pawn of Ulamog
+  - a fresh body every turn: Ophiomancer
+  - comes back from the graveyard: Reassembling Skeleton, Bloodghast
+  - drains when it dies: Tattered Mummy, Serrated Scorpion
+  Sacrifice them before Pestilence or Crypt Rats sweeps them for free.
 - Magus of the Mirror and Tree of Perdition swap life totals: mine with the healthiest opponent, or an opponent's with the Tree's 13 toughness. Repay in Kind drops everyone to the lowest total, then Torgaar picks me back up.
 
 Getting Torgaar to trigger more than once: Lithoform Engine and Strionic Resonator copy the trigger with a new target, so one copy sets me to 20 and the other drops the leader to 20. Panharmonicon doubles it. Conjurer's Closet blinks it every end step. Reanimate, Animate Dead and Necromancy bring it back after a sacrifice.
@@ -23,13 +29,10 @@ cards = [
   { printing = "gn2/35", in = ["Commander"] },  # Torgaar, Famine Incarnate
   { printing = "eoe/240", in = ["Life Reset", "Draw"] },  # The Endstone
   { printing = "zen/200", in = ["Life Reset"] },  # Eternity Vessel
-  { printing = "plst/ALA-210", in = ["Life Reset"] },  # Lich's Mirror
-  { printing = "bbd/51", in = ["Life Reset"] },  # Stunning Reversal
   { printing = "40k/157", in = ["Life Reset", "Ramp", "Sacrifice Outlet"] },  # The Golden Throne
   { printing = "cns/117", in = ["Life Swap"] },  # Magus of the Mirror
   { printing = "ecc/49", in = ["Life Swap"] },  # Tree of Perdition
   { printing = "plst/ROE-125", in = ["Life Reset"] },  # Repay in Kind
-  { printing = "sld/1698", in = ["Life Reset"] },  # Sorin Markov
   { printing = "pznr/245p", in = ["Torgaar Retrigger"] },  # Lithoform Engine
   { printing = "lcc/116", in = ["Torgaar Retrigger"] },  # Strionic Resonator
   { printing = "drc/135", in = ["Torgaar Retrigger"] },  # Panharmonicon
@@ -48,7 +51,6 @@ cards = [
   { printing = "mbs/40", in = ["Symmetric Drain", "Torgaar Fodder"] },  # Caustic Hound
   { printing = "j25/119", in = ["Symmetric Drain"] },  # Howling Banshee
   { printing = "dis/38", in = ["Symmetric Drain"] },  # Bond of Agony
-  { printing = "otc/132", in = ["Symmetric Drain"] },  # Dire Fleet Ravager
   { printing = "lci/92", in = ["Loss Amplifier"] },  # Bloodletter of Aclazotz
   { printing = "2xm/113", in = ["Loss Amplifier"] },  # Wound Reflection
   { printing = "frc/46", in = ["Loss Amplifier"] },  # Archfiend of Despair
@@ -61,24 +63,28 @@ cards = [
   { printing = "2xm/76", in = ["Draw"] },  # Ad Nauseam
   { printing = "fdc/123", in = ["Draw"] },  # Phyrexian Arena
   { printing = "j25/114", in = ["Draw"] },  # Dark Confidant
-  { printing = "fdc/119", in = ["Draw"] },  # Night's Whisper
   { printing = "dft/103", in = ["Draw", "Symmetric Drain"] },  # Risky Shortcut
   { printing = "stx/68", in = ["Draw", "Symmetric Drain"] },  # Crushing Disappointment
-  { printing = "ths/85", in = ["Draw"] },  # Erebos, God of the Dead
   { printing = "soc/120", in = ["Wipe"] },  # Toxic Deluge
   { printing = "soc/216", in = ["Removal"] },  # Infernal Grasp
   { printing = "sch/42", in = ["Removal"] },  # Bitter Triumph
   { printing = "tdc/180", in = ["Removal"] },  # Feed the Swarm
-  { printing = "cmm/147", in = ["Removal"] },  # Deadly Rollick
   { printing = "2xm/284", in = ["Removal"] },  # Ratchet Bomb
   { printing = "fdc/245", in = ["Ramp"] },  # Arcane Signet
   { printing = "fdc/271", in = ["Ramp"] },  # Mind Stone
   { printing = "frc/57", in = ["Ramp"] },  # Fellwar Stone
-  { printing = "fdc/248", in = ["Ramp"] },  # Charcoal Diamond
   { printing = "inr/260", in = ["Ramp", "Symmetric Drain"] },  # Cryptolith Fragment
   { printing = "plst/LCC-181", in = ["Ramp", "Draw"] },  # Black Market Connections
   { printing = "sld/1442", in = ["Ramp", "Sacrifice Outlet"] },  # Ashnod's Altar
   { printing = "soc/229", in = ["Sacrifice Outlet", "Torgaar Fodder"] },  # Viscera Seer
+  { name = "Carrier Thrall", in = ["Torgaar Fodder"] },
+  { name = "Doomed Dissenter", in = ["Torgaar Fodder"] },
+  { name = "Pawn of Ulamog", in = ["Torgaar Fodder", "Ramp"] },
+  { name = "Ophiomancer", in = ["Torgaar Fodder"] },
+  { name = "Reassembling Skeleton", in = ["Torgaar Fodder", "Recursive Fodder"] },
+  { name = "Bloodghast", in = ["Torgaar Fodder", "Recursive Fodder"] },
+  { name = "Tattered Mummy", in = ["Torgaar Fodder", "Death Drain"] },
+  { name = "Serrated Scorpion", in = ["Torgaar Fodder", "Death Drain", "Gain To Drain"] },
   { printing = "plst/ZNR-106", in = ["Removal", "Land - MDFC"] },  # Hagra Mauling
   { printing = "mh3/244", in = ["Removal", "Land - MDFC"] },  # Fell the Profane
   { printing = "mh3/243", in = ["Graveyard Hate", "Land - MDFC"] },  # Boggart Trawler
@@ -95,6 +101,8 @@ cards = [
 ]
 
 [categories]
+"Recursive Fodder" = {}
+"Death Drain" = {}
 Commander = { type = "commander" }
 Draw = {}
 Finisher = {}

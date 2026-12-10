@@ -1,0 +1,13 @@
+# Torgaar costs 2 less per creature sacrificed; this guards the fodder density that makes it castable early.
+[[criterion]]
+name = "2+ creatures mv<=3 seen by turn 4"
+at_least = 0.50
+require = [{ turn = 4, query = "t:creature mv<=3", min = 2 }]
+[[criterion]]
+name = "3+ creatures mv<=3 seen by turn 5"
+at_least = 0.25
+require = [{ turn = 5, query = "t:creature mv<=3", min = 3 }]
+[[expect]]
+name = "cheap creatures seen by turn 4"
+turn = 4
+query = "t:creature mv<=3"
