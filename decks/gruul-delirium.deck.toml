@@ -1,0 +1,44 @@
+cards = [
+  { name = "Patchwork Beastie", qty = 4, in = ["Delirium Payoff", "Self-Mill"] },
+  { name = "Fear of Missing Out", qty = 4, in = ["Delirium Payoff", "Discard Outlet", "Extra Combat"] },
+  { name = "Keen-Eyed Curator", qty = 4, in = ["Graveyard Hate", "Threat"] },
+  { name = "Wildfire Wickerfolk", qty = 4, in = ["Threat"] },
+  { name = "Omnivorous Flytrap", qty = 2, in = ["Delirium Payoff", "Counters"] },
+  { name = "Captain James T. Kirk", in = ["Discard Outlet", "Threat"] },
+  { name = "Tersa Lightshatter", in = ["Discard Outlet", "Card Advantage"] },
+  { name = "Overprotect", qty = 3, in = ["Protection"] },
+  { name = "Rapid Rescue", qty = 3, in = ["Protection"] },
+  { name = "Violent Urge", qty = 3, in = ["Pump"] },
+  { name = "Break Out", qty = 4, in = ["Creature Dig"] },
+  { name = "Bushwhack", qty = 2, in = ["Removal", "Land Search"] },
+  { name = "The Naked Time", qty = 3, in = ["Land Search", "Pump"] },
+  { name = "Forest", qty = 7, in = ["Land"] },
+  { name = "Mountain", qty = 3, in = ["Land"] },
+  { name = "Stomping Ground", qty = 4, in = ["Land"] },
+  { name = "Thornspire Verge", qty = 4, in = ["Land"] },
+  { name = "Ba Sing Se", qty = 2, in = ["Land"] },
+  { name = "Starting Town", in = ["Land"] },
+  { name = "Commercial District", in = ["Land"] },
+  { name = "Torch the Tower", qty = 2, in = ["Sideboard"] },
+  { name = "Royal Treatment", in = ["Sideboard"] },
+  { name = "Snakeskin Veil", in = ["Sideboard"] },
+  { name = "Leatherhead, Swamp Stalker", in = ["Sideboard"] },
+  { name = "Omnivorous Flytrap", in = ["Sideboard"] },
+]
+
+[categories]
+"Card Advantage" = {}
+Counters = {}
+"Creature Dig" = {}
+"Delirium Payoff" = {}
+"Discard Outlet" = {}
+"Extra Combat" = {}
+"Graveyard Hate" = {}
+Land = {}
+"Land Search" = {}
+Protection = {}
+Pump = {}
+Removal = {}
+Self-Mill = {}
+Sideboard = { type = "sideboard" }
+Threat = {}
