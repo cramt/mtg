@@ -46,6 +46,7 @@ Counters = {}
 Haste = {}
 Land = {}
 "Land Search" = {}
+Protection = {}
 Removal = {}
 Self-Mill = {}
 Sideboard = { type = "sideboard" }
