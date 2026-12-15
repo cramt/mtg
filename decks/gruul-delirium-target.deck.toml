@@ -1,5 +1,5 @@
 name = "Gruul Delirium (target)"
-description = "Where to take it: +2 Starting Town, +2 Dr. McCoy main, rare sideboard upgrades. Needs 9 rare wildcards."
+description = "Where to take it: +2 Starting Town, +2 Dr. McCoy main, rare sideboard upgrades. needs 8 rare wildcards (1 McCoy owned)."
 cards = [
   { name = "Patchwork Beastie", qty = 4, in = ["Delirium Payoff", "Self-Mill"] },
   { name = "Soul-Guide Lantern", qty = 2, in = ["Graveyard Hate", "Self-Mill"] },
