@@ -1,39 +1,41 @@
+name = "Gruul Delirium"
+description = "Buildable now on Arena (owned + 3 mythic WC + common/uncommon WC). Delirium speed measured with tools/delirium-sim.py, mana with gruul-delirium.criteria.toml."
 cards = [
   { name = "Patchwork Beastie", qty = 4, in = ["Delirium Payoff", "Self-Mill"] },
+  { name = "Soul-Guide Lantern", qty = 2, in = ["Graveyard Hate", "Self-Mill"] },
   { name = "Fear of Missing Out", qty = 4, in = ["Delirium Payoff", "Discard Outlet", "Extra Combat"] },
   { name = "Keen-Eyed Curator", qty = 4, in = ["Graveyard Hate", "Threat"] },
-  { name = "Wildfire Wickerfolk", qty = 4, in = ["Threat"] },
+  { name = "Tarmogoyf", qty = 2, in = ["Threat"] },
+  { name = "Wildfire Wickerfolk", qty = 2, in = ["Threat"] },
   { name = "Omnivorous Flytrap", qty = 2, in = ["Delirium Payoff", "Counters"] },
-  { name = "Captain James T. Kirk", in = ["Discard Outlet", "Threat"] },
-  { name = "Tersa Lightshatter", in = ["Discard Outlet", "Card Advantage"] },
-  { name = "Overprotect", qty = 2, in = ["Protection"] },
-  { name = "Rapid Rescue", qty = 2, in = ["Protection"] },
+  { name = "Captain James T. Kirk", qty = 2, in = ["Discard Outlet", "Threat", "Value"] },
+  { name = "Tersa Lightshatter", in = ["Discard Outlet", "Value"] },
+  { name = "Rapid Rescue", qty = 2, in = ["Self-Mill", "Value"] },
+  { name = "Hit It!", qty = 4, in = ["Self-Mill", "Land Search", "Haste", "Value"] },
   { name = "Beastie Beatdown", qty = 2, in = ["Removal"] },
-  { name = "Take Out the Trash", qty = 2, in = ["Removal", "Discard Outlet"] },
-  { name = "Break Out", qty = 4, in = ["Creature Dig"] },
-  { name = "Bushwhack", qty = 2, in = ["Removal", "Land Search"] },
-  { name = "Hit It!", qty = 4, in = ["Self-Mill", "Land Search", "Haste"] },
-  { name = "Forest", qty = 7, in = ["Land"] },
+  { name = "Take Out the Trash", qty = 2, in = ["Removal"] },
+  { name = "Essence Burn", qty = 2, in = ["Removal"] },
+  { name = "Break Out", qty = 3, in = ["Creature Dig"] },
+  { name = "Forest", qty = 5, in = ["Land"] },
   { name = "Mountain", qty = 3, in = ["Land"] },
+  { name = "Fabled Passage", qty = 2, in = ["Land"] },
   { name = "Stomping Ground", qty = 4, in = ["Land"] },
   { name = "Thornspire Verge", qty = 4, in = ["Land"] },
   { name = "Ba Sing Se", qty = 2, in = ["Land"] },
   { name = "Starting Town", in = ["Land"] },
   { name = "Commercial District", in = ["Land"] },
+  { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
   { name = "Torch the Tower", qty = 2, in = ["Sideboard"] },
-  { name = "Abrade", qty = 2, in = ["Sideboard"] },
-  { name = "Pawpatch Formation", qty = 2, in = ["Sideboard"] },
+  { name = "Obliterating Bolt", qty = 2, in = ["Sideboard"] },
   { name = "Fire Magic", qty = 2, in = ["Sideboard"] },
-  { name = "Hexing Squelcher", qty = 2, in = ["Sideboard"] },
-  { name = "Heritage Reclamation", in = ["Sideboard"] },
-  { name = "Snakeskin Veil", in = ["Sideboard"] },
+  { name = "Heritage Reclamation", qty = 2, in = ["Sideboard"] },
+  { name = "Soul-Guide Lantern", in = ["Sideboard"] },
+  { name = "Snakeskin Veil", qty = 2, in = ["Sideboard"] },
   { name = "Royal Treatment", in = ["Sideboard"] },
-  { name = "Leatherhead, Swamp Stalker", in = ["Sideboard"] },
-  { name = "Omnivorous Flytrap", in = ["Sideboard"] },
+  { name = "Test of Courage", in = ["Sideboard"] },
 ]
 
 [categories]
-"Card Advantage" = {}
 Counters = {}
 "Creature Dig" = {}
 "Delirium Payoff" = {}
@@ -43,8 +45,8 @@ Counters = {}
 Haste = {}
 Land = {}
 "Land Search" = {}
-Protection = {}
 Removal = {}
 Self-Mill = {}
 Sideboard = { type = "sideboard" }
 Threat = {}
+Value = {}

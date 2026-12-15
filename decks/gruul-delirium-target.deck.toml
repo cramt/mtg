@@ -1,0 +1,55 @@
+name = "Gruul Delirium (target)"
+description = "Where to take it: +2 Starting Town, +2 Dr. McCoy main, rare sideboard upgrades. Needs 9 rare wildcards."
+cards = [
+  { name = "Patchwork Beastie", qty = 4, in = ["Delirium Payoff", "Self-Mill"] },
+  { name = "Soul-Guide Lantern", qty = 2, in = ["Graveyard Hate", "Self-Mill"] },
+  { name = "Fear of Missing Out", qty = 4, in = ["Delirium Payoff", "Discard Outlet", "Extra Combat"] },
+  { name = "Keen-Eyed Curator", qty = 4, in = ["Graveyard Hate", "Threat"] },
+  { name = "Tarmogoyf", qty = 2, in = ["Threat"] },
+  { name = "Wildfire Wickerfolk", qty = 2, in = ["Threat"] },
+  { name = "Omnivorous Flytrap", qty = 2, in = ["Delirium Payoff", "Counters"] },
+  { name = "Captain James T. Kirk", qty = 2, in = ["Discard Outlet", "Threat", "Value"] },
+  { name = "Tersa Lightshatter", in = ["Discard Outlet", "Value"] },
+  { name = "Rapid Rescue", qty = 2, in = ["Self-Mill", "Value"] },
+  { name = "Hit It!", qty = 4, in = ["Self-Mill", "Land Search", "Haste", "Value"] },
+  { name = "Beastie Beatdown", in = ["Removal"] },
+  { name = "Take Out the Trash", in = ["Removal"] },
+  { name = "Dr. Leonard \"Bones\" McCoy", qty = 2, in = ["Value", "Protection"] },
+  { name = "Essence Burn", qty = 2, in = ["Removal"] },
+  { name = "Break Out", qty = 3, in = ["Creature Dig"] },
+  { name = "Forest", qty = 4, in = ["Land"] },
+  { name = "Mountain", qty = 2, in = ["Land"] },
+  { name = "Fabled Passage", qty = 2, in = ["Land"] },
+  { name = "Stomping Ground", qty = 4, in = ["Land"] },
+  { name = "Thornspire Verge", qty = 4, in = ["Land"] },
+  { name = "Ba Sing Se", qty = 2, in = ["Land"] },
+  { name = "Starting Town", qty = 3, in = ["Land"] },
+  { name = "Commercial District", in = ["Land"] },
+  { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
+  { name = "Torch the Tower", qty = 2, in = ["Sideboard"] },
+  { name = "Scrapshooter", qty = 2, in = ["Sideboard"] },
+  { name = "Fire Magic", qty = 2, in = ["Sideboard"] },
+  { name = "Heritage Reclamation", in = ["Sideboard"] },
+  { name = "Soul-Guide Lantern", in = ["Sideboard"] },
+  { name = "Hexing Squelcher", qty = 2, in = ["Sideboard"] },
+  { name = "Snakeskin Veil", in = ["Sideboard"] },
+  { name = "Leatherhead, Swamp Stalker", in = ["Sideboard"] },
+  { name = "Great Train Heist", in = ["Sideboard"] },
+]
+
+[categories]
+Counters = {}
+"Creature Dig" = {}
+"Delirium Payoff" = {}
+"Discard Outlet" = {}
+"Extra Combat" = {}
+"Graveyard Hate" = {}
+Haste = {}
+Land = {}
+"Land Search" = {}
+Protection = {}
+Removal = {}
+Self-Mill = {}
+Sideboard = { type = "sideboard" }
+Threat = {}
+Value = {}
