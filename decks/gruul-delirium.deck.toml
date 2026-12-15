@@ -6,9 +6,10 @@ cards = [
   { name = "Omnivorous Flytrap", qty = 2, in = ["Delirium Payoff", "Counters"] },
   { name = "Captain James T. Kirk", in = ["Discard Outlet", "Threat"] },
   { name = "Tersa Lightshatter", in = ["Discard Outlet", "Card Advantage"] },
-  { name = "Overprotect", qty = 3, in = ["Protection"] },
+  { name = "Overprotect", qty = 2, in = ["Protection"] },
   { name = "Rapid Rescue", qty = 2, in = ["Protection"] },
-  { name = "Violent Urge", qty = 3, in = ["Pump"] },
+  { name = "Beastie Beatdown", qty = 2, in = ["Removal"] },
+  { name = "Take Out the Trash", qty = 2, in = ["Removal", "Discard Outlet"] },
   { name = "Break Out", qty = 4, in = ["Creature Dig"] },
   { name = "Bushwhack", qty = 2, in = ["Removal", "Land Search"] },
   { name = "Hit It!", qty = 4, in = ["Self-Mill", "Land Search", "Haste"] },
@@ -20,8 +21,13 @@ cards = [
   { name = "Starting Town", in = ["Land"] },
   { name = "Commercial District", in = ["Land"] },
   { name = "Torch the Tower", qty = 2, in = ["Sideboard"] },
-  { name = "Royal Treatment", in = ["Sideboard"] },
+  { name = "Abrade", qty = 2, in = ["Sideboard"] },
+  { name = "Pawpatch Formation", qty = 2, in = ["Sideboard"] },
+  { name = "Fire Magic", qty = 2, in = ["Sideboard"] },
+  { name = "Hexing Squelcher", qty = 2, in = ["Sideboard"] },
+  { name = "Heritage Reclamation", in = ["Sideboard"] },
   { name = "Snakeskin Veil", in = ["Sideboard"] },
+  { name = "Royal Treatment", in = ["Sideboard"] },
   { name = "Leatherhead, Swamp Stalker", in = ["Sideboard"] },
   { name = "Omnivorous Flytrap", in = ["Sideboard"] },
 ]
@@ -38,7 +44,6 @@ Haste = {}
 Land = {}
 "Land Search" = {}
 Protection = {}
-Pump = {}
 Removal = {}
 Self-Mill = {}
 Sideboard = { type = "sideboard" }
