@@ -39,6 +39,7 @@ C = {
  "Balustrade Wurm": ({"creature"},5,"creature"),
  "Hexing Squelcher": ({"creature"},2,"creature"),
  "Frenzied Baloth": ({"creature"},2,"creature"),
+ "Surrak, Elusive Hunter": ({"creature"},3,"creature"),
  "Fabled Passage": ({"land"},0,"passage"),
  "Commercial District": ({"land"},0,"surveil1land"),
 }

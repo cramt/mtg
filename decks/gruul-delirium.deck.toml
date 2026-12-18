@@ -8,7 +8,7 @@ cards = [
   { name = "Keen-Eyed Curator", qty = 4, in = ["Graveyard Hate", "Threat"] },
   { name = "Tarmogoyf", qty = 2, in = ["Threat"] },
   { name = "Wildfire Wickerfolk", qty = 2, in = ["Threat"] },
-  { name = "Omnivorous Flytrap", qty = 2, in = ["Delirium Payoff", "Counters"] },
+  { name = "Surrak, Elusive Hunter", qty = 2, in = ["Threat", "Uncounterable", "Value"] },
   { name = "Captain James T. Kirk", qty = 2, in = ["Discard Outlet", "Threat", "Value"] },
   { name = "Tersa Lightshatter", in = ["Discard Outlet", "Value"] },
   { name = "Rapid Rescue", qty = 2, in = ["Self-Mill", "Value"] },
