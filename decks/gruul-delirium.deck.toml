@@ -26,15 +26,15 @@ cards = [
   { name = "Ba Sing Se", qty = 2, in = ["Land"] },
   { name = "Starting Town", in = ["Land"] },
   { name = "Commercial District", in = ["Land"] },
-  { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
-  { name = "Torch the Tower", qty = 2, in = ["Sideboard"] },
-  { name = "Obliterating Bolt", in = ["Sideboard"] },
-  { name = "Mindsparker", qty = 2, in = ["Sideboard"] },
   { name = "Fire Magic", qty = 2, in = ["Sideboard"] },
+  { name = "Torch the Tower", qty = 2, in = ["Sideboard"] },
+  { name = "Royal Treatment", in = ["Sideboard"] },
+  { name = "Soul-Guide Lantern", in = ["Sideboard"] },
+  { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
+  { name = "Obliterating Bolt", in = ["Sideboard"] },
   { name = "Heritage Reclamation", qty = 2, in = ["Sideboard"] },
+  { name = "Mindsparker", qty = 2, in = ["Sideboard"] },
   { name = "Hexing Squelcher", qty = 2, in = ["Sideboard"] },
-  { name = "Balustrade Wurm", in = ["Sideboard"] },
-  { name = "Test of Courage", in = ["Sideboard"] },
 ]
 
 [categories]
