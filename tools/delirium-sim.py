@@ -34,10 +34,15 @@ C = {
  "Violent Urge": ({"instant"},1,"trick"),
  "Great Train Heist": ({"instant"},4,"trick"),
  "Soul-Guide Lantern": ({"artifact"},1,"lantern"),
+ "Kraven's Last Hunt": ({"enchantment"},4,"kraven"),
+ "Amok Time": ({"enchantment"},3,"saga"),
+ "Balustrade Wurm": ({"creature"},5,"creature"),
+ "Hexing Squelcher": ({"creature"},2,"creature"),
+ "Frenzied Baloth": ({"creature"},2,"creature"),
  "Fabled Passage": ({"land"},0,"passage"),
  "Commercial District": ({"land"},0,"surveil1land"),
 }
-PRIO = ["lantern","inti","hitit","rummage2","rummage1","coati","regrow","breakout","creature","beastie","explore","surveil2","rescue","removal","trick"]
+PRIO = ["kraven","saga","lantern","inti","hitit","rummage2","rummage1","coati","regrow","breakout","creature","beastie","explore","surveil2","rescue","removal","trick"]
 
 def load(path):
     d = tomllib.load(open(path,"rb"))
@@ -72,7 +77,7 @@ def game(deck, on_play, turns, rng, p_trade):
         nl = sum(island(c) for c in hand)
         worst = max(hand, key=lambda c:(island(c) if nl>3 else -island(c), MV(c)))
         hand.remove(worst); lib.append(worst)
-    y=[]; bf=[]; lands=0; cast=0; deli={}
+    y=[]; bf=[]; lands=0; cast=0; deli={}; sagas=[]
     def mill(k):
         for _ in range(k):
             if lib: y.append(lib.pop(0))
@@ -89,6 +94,8 @@ def game(deck, on_play, turns, rng, p_trade):
             c=cands[0]; hand.remove(c); y.append(c); done+=1
         return done
     for t in range(1,turns+1):
+        for due,c in [x for x in sagas if x[0]==t]:  # chapter III resolved last turn cycle: saga hits the yard
+            sagas.remove((due,c)); bf.remove(c); y.append(c)
         if t>1 and any(c=="Patchwork Beastie" for c in bf): mill(1)
         if t>1 or not on_play:
             if lib: hand.append(lib.pop(0))
@@ -131,6 +138,9 @@ def game(deck, on_play, turns, rng, p_trade):
                 l=next((x for x in top if island(x)),None)
                 if l: top.remove(l); bf.append(l); lands+=1
                 y+=top
+            elif r in("kraven","saga"):
+                if r=="kraven": mill(5)
+                sagas.append((t+2,c))
             elif r=="surveil2":
                 top=lib[:2]; lib=lib[2:]; keep=[]
                 for x in top:
