@@ -1,0 +1,115 @@
+# Boros vigilance + extra combats (Standard / Pioneer)
+
+Researched 2026-12-19 against Scryfall bulk data (2026-12-18), CR and card rulings.
+
+## The idea
+
+Extra-combat cards that untap only *a few* creatures (Fear of Missing Out, Raph & Leo)
+normally fizzle out after the second combat. Make the rest of the board vigilant
+and the untap clause only has to cover the engine pieces themselves. Then every
+creature attacks in every combat, and "whenever you attack" triggers fire once
+per combat.
+
+## Engines
+
+| Card | Cost | Gate | Untaps | Notes |
+|---|---|---|---|---|
+| Fear of Missing Out (DSK) | {1}{R} | Delirium, *first time it attacks each turn* | 1 target creature | Loots on ETB, which helps delirium. |
+| Raph & Leo, Sibling Rivals (TMT) | {1}{R/W}{R/W} | Only in the *first* combat phase (intervening if, CR 603.4) | 1–2 target attacking creatures | No condition beyond that. Hybrid, so it's castable off mono-W or mono-R mana. |
+
+### Rules corners (verified)
+
+- **They stack additively.** Each trigger adds its own combat after the current one
+  (CR 500.8: several extra phases after the same phase are all added, newest first).
+  Combats per turn = 1 + Raph & Leo + one per delirious FOMO.
+- **FOMO can be staggered, Raph & Leo can't.** FOMO's trigger is "first time *it*
+  attacks each turn", so a second FOMO can stay home in combat 1 and attack for the
+  first time in combat 2, which still adds a combat. Raph & Leo has to swing in combat 1.
+  Staggering doesn't add combats but lets a FOMO dodge combat-1 blocks.
+- **FOMO's extra combat depends on its target** (ruling): if the "untap target
+  creature" target is gone on resolution, the whole ability fizzles and there's no
+  extra combat. Target something removal can't easily hit, or FOMO itself only
+  when you're not holding up anything else. Raph & Leo's says "one or two targets"
+  so it fails only if all targets are illegal.
+- **No extra main phases** (ruling). Combats chain end-of-combat → beginning-of-combat.
+  Only instants and flash between combats.
+- With vigilance on everything else, the untaps go to the non-vigilant engine pieces:
+  Raph & Leo untaps itself + FOMO, FOMO untaps itself.
+
+## The Boros problem: delirium
+
+FOMO needs four card types in the graveyard. Gruul does this with self-mill; Boros
+has to do it with discard/loot. Boros-available types: land, creature, instant,
+sorcery, enchantment (FOMO itself is an enchantment creature, two types at once),
+artifact. Loot-on-attack enablers that also fire every combat:
+
+- **Cool but Rude** ({1}{R} Class): whenever you attack, may loot. Level 2 pings
+  for 2 per discard.
+- **Inti, Seneschal of the Sun** ({1}{R}): whenever you attack, may discard → +1/+1
+  counter and trample on an attacker; discards exile-draw.
+
+Raph & Leo has no condition, so a Boros list leans on it and treats FOMO as the
+second engine. Naya (white splashed into the existing Gruul delirium shell) gets
+reliable delirium but is mostly that deck with different threats.
+
+## Vigilance bodies (Standard, R/W/G, MV ≤ 5, non-common)
+
+Best fits, ranked by how much they gain from multiple combats:
+
+- **Dalkovan Packbeasts** ({2}{W} 0/4): Mobilize 3, so *three 1/1 attackers per
+  combat*. Tokens enter tapped, so they don't re-attack, but each combat makes new ones.
+- **Aurelia, the Law Above** ({3}{R}{W} 4/4 flying, vigilance, haste): draws a card
+  per combat with 3+ attackers, and 3 damage to each opponent per combat with 5+.
+- **Agrus Kos, Spirit of Justice** ({2}{R}{W} 2/4 double strike, vigilance): attack
+  trigger every combat (removal on suspected creatures).
+- **Daredevil, Man Without Fear** ({2}{R}{W}, vigilance, haste): "whenever you
+  attack" impulse draw, every combat.
+- **Swiftblade Vindicator** ({R}{W} 1/1 double strike, vigilance, trample): best
+  carrier for pump.
+- **Seedglaive Mentor** ({1}{R}{W} 3/2 vigilance, haste; valiant). The FOMO/R&L untap
+  targets trigger valiant.
+- **Shrike Force** ({2}{W} 1/3 flying, double strike, vigilance).
+- **The Sentry, Golden Guardian** ({3}{W} 5/5 flying, vigilance, indestructible), with
+  a drawback for the opponent (creates a 5/5 for them).
+- **Karlov Watchdog** ({3}{W}): +1/+1 team per combat with 3+ attackers.
+- Green-side if Naya: Selvala, Eager Trailblazer, Finneas, Ace Archer, Wylie Duke.
+
+Team-vigilance granters exist but are mostly one-shot (Stagecoach Security,
+Pyrewood Gearhulk). **Alacrian Armory** ({3}{W}, static team vigilance + 0/+1) is
+the only permanent one in Standard.
+
+## Per-combat payoffs (non-vigilant, still good)
+
+"Whenever you attack" means once per combat, so these scale with the engine:
+
+- **Anim Pakal, Thousandth Moon** ({1}{R}{W}): +1 counter, then X tapped-and-attacking
+  Gnomes, X = its counters. Combat 1 makes 1, combat 2 makes 2, combat 3 makes 3.
+  The best payoff found.
+- **Warren Warleader** ({2}{W}{W}, mythic): per combat, a token or team +1/+1.
+- **Leader's Talent** ({1}{W} Class), **Araña, Heart of the Spider** ({1}{R}{W}): a
+  +1/+1 counter per combat.
+- **Voice of Victory** ({1}{W}): Mobilize 2, and opponents can't cast spells on your turn.
+- **Dalkovan Encampment** (land): activate once, then two attacking Warriors *per combat*.
+- **Lionheart Glimmer**, **War Effort**, **Razorkin Hordecaller**: same idea, worse rate.
+
+Other Standard extra-combat cards, for reference: Great Train Heist (instant, untaps
+all, spree), Aurelia, the Warleader (6 MV), Full Throttle (6 MV), All-Out Assault (Mardu).
+
+## Pioneer adds
+
+- **Adeline, Resplendent Cathar** ({1}{W}{W} vigilance): a token per combat. The
+  natural payoff.
+- **Brimaz, King of Oreskos** ({1}{W}{W} vigilance): an attacking *vigilant* Cat token
+  per combat. Those tokens attack again in later combats.
+- **Combat Celebrant** ({2}{R}, exert): untaps *all other* creatures, extra combat.
+  A third engine with no delirium.
+- **Taranika, Akroan Veteran** ({1}{W}{W} vigilance): untaps another creature on attack.
+- **Response // Resurgence**: removal half, or team vigilance + extra combat + main phase.
+- Raiyuu, Storm's Edge and Moraug are less on-plan.
+
+## Open questions
+
+- Does Boros hit delirium by turn 3–4 often enough? Needs a sim like
+  `tools/delirium-sim.py` with a loot-based list before committing to 4 FOMO.
+- Pioneer probably favours Boros over Naya: Adeline, Brimaz and Combat Celebrant
+  cover what FOMO does without needing delirium.
