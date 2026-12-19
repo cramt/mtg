@@ -230,3 +230,31 @@ to rebuild around:
   Nauctis may add more. Recheck after its full spoiler.
 - **Pioneer keeps everything**, including Aurelia, the Law Above, Agrus Kos and Anim
   Pakal, plus Adeline, Brimaz and Combat Celebrant.
+
+## Already owned on Arena (Rhystic Tracker, 2026-12-19, lower bound)
+
+Rhystic only sees cards from submitted decks and draws, so absence ≠ not owned.
+Wildcards at the time: 0 rare, 5 mythic, 123 uncommon, 325 common.
+
+On-plan and rotation-proof:
+
+- **The Naked Time ×4**
+- **Lightning, Army of One ×3** ({1}{R}{W} 3/2 first strike, trample, lifelink).
+  Stagger: after it deals combat damage to a player, damage to that player and
+  their permanents is doubled until your next turn. With first strike, its damage
+  lands in the first-strike step, so the *rest of the team's regular damage that
+  same combat* is already doubled. Then Raph & Leo's second combat is doubled too.
+- **Dalkovan Packbeasts ×4, Voice of Victory ×4, Dalkovan Encampment ×4**: tokens
+  every combat. Stormbeacon Blade's "3+ attacking creatures" counts them.
+- **Kinscaer Sentry ×4** ({1}{W} first strike, lifelink): on each attack, put a
+  creature with MV ≤ number of attackers from hand onto the battlefield attacking.
+  It fires every combat. Note: creatures put in attacking weren't declared, so
+  "whenever X attacks" on the cheated creature doesn't trigger (CR 508.4).
+- **Mana:** Sacred Foundry ×4, Sunbillow Verge ×4, Temple of Triumph ×4.
+- **Removal:** Burst Lightning ×3, Seam Rip ×3, Perilous Snare ×2, Sear ×2, Essence
+  Burn ×2, Boros Charm ×1.
+- **United Battlefront ×4**: two noncreature permanents with MV ≤ 3 from the top 7
+  (Stormbeacon Blade, The Naked Time, Seam Rip, Perilous Snare, Leader's Talent).
+
+Still to craft: Raph & Leo ×4 (rare, the blocker), plus uncommons (Stormbeacon Blade,
+Kirk, Commanding Officer, La'An) and Tactical Officer (common).
