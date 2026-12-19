@@ -42,8 +42,27 @@ C = {
  "Surrak, Elusive Hunter": ({"creature"},3,"creature"),
  "Fabled Passage": ({"land"},0,"passage"),
  "Commercial District": ({"land"},0,"surveil1land"),
+ # boros extra-combats shell (research/boros-extra-combats.md)
+ "Elegant Parlor": ({"land"},0,"surveil1land"),
+ "Fear of Surveillance": ({"enchantment","creature"},2,"fos"),
+ "Cool but Rude": ({"enchantment"},2,"inti"),
+ "Charming Scoundrel": ({"creature"},2,"rummage1"),
+ "Pursue the Past": ({"sorcery"},2,"rummage1"),
+ "Stormbeacon Blade": ({"artifact"},2,"creature"),
+ "Anim Pakal, Thousandth Moon": ({"creature"},3,"creature"),
+ "Bruse Tarl, Roving Rancher": ({"creature"},4,"creature"),
+ "Daredevil, Man Without Fear": ({"creature"},4,"creature"),
+ "Aurelia, the Law Above": ({"creature"},5,"creature"),
+ "Unsubtle Mockery": ({"instant"},3,"removal"),
+ "Your Fate Ends Here": ({"instant"},3,"removal"),
+ "Tweeze": ({"instant"},3,"rummage1"),
+ "Plasma Cascade": ({"instant"},3,"rummage1"),
+ "Federation Outpost": ({"land"},0,"surveil1land"),
+ "Quark's Bar": ({"land"},0,"surveil1land"),
+ "The Naked Time": ({"enchantment"},2,"nakedtime"),
+ "Agrus Kos, Spirit of Justice": ({"creature"},4,"creature"),
 }
-PRIO = ["kraven","saga","lantern","inti","hitit","rummage2","rummage1","coati","regrow","breakout","creature","beastie","explore","surveil2","rescue","removal","trick"]
+PRIO = ["nakedtime","fos","kraven","saga","lantern","inti","hitit","rummage2","rummage1","coati","regrow","breakout","creature","beastie","explore","surveil2","rescue","removal","trick"]
 
 def load(path):
     d = tomllib.load(open(path,"rb"))
@@ -97,6 +116,9 @@ def game(deck, on_play, turns, rng, p_trade):
     for t in range(1,turns+1):
         for due,c in [x for x in sagas if x[0]==t]:  # chapter III resolved last turn cycle: saga hits the yard
             sagas.remove((due,c)); bf.remove(c); y.append(c)
+            if ROLE(c)=="nakedtime":  # chapter III: sacrifice a land, which also feeds the yard a land
+                l=next((b for b in bf if island(b)),None)
+                if l: bf.remove(l); y.append(l); lands-=1
         if t>1 and any(c=="Patchwork Beastie" for c in bf): mill(1)
         if t>1 or not on_play:
             if lib: hand.append(lib.pop(0))
@@ -113,6 +135,8 @@ def game(deck, on_play, turns, rng, p_trade):
                 if ROLE(l)=="surveil1land" and lib and (adds(lib[0],y) or island(lib[0])): mill(1)
         for b in [b for b in bf if ROLE(b)=="inti"]:
             if t>=2 and discard(1,False) and lib: hand.append(lib.pop(0))  # attack trigger: discard, exile-top-and-play ~ a draw
+        for b in [b for b in bf if ROLE(b)=="fos"]:
+            if t>=2 and lib and (adds(lib[0],y) or island(lib[0])): mill(1)  # attack trigger: surveil 1
         mana=lands
         for b in [b for b in bf if ROLE(b)=="lantern"]:
             if mana>=1 and t>=2:  # {1},T, sac: draw - an artifact card for the yard
@@ -139,6 +163,10 @@ def game(deck, on_play, turns, rng, p_trade):
                 l=next((x for x in top if island(x)),None)
                 if l: top.remove(l); bf.append(l); lands+=1
                 y+=top
+            elif r=="nakedtime":  # chapter I: basic Mountain onto the battlefield tapped
+                b=next((i for i,x in enumerate(lib) if x=="Mountain"),None)
+                if b is not None: bf.append(lib.pop(b)); lands+=1
+                sagas.append((t+2,c))
             elif r in("kraven","saga"):
                 if r=="kraven": mill(5)
                 sagas.append((t+2,c))

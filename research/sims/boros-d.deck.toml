@@ -1,0 +1,22 @@
+name = "Boros extra combats (draft D: C with The Naked Time over Pursue the Past)"
+cards = [
+  { name = "Fear of Missing Out", qty = 4, in = ["Extra Combat"] },
+  { name = "Raph & Leo, Sibling Rivals", qty = 3, in = ["Extra Combat"] },
+  { name = "Fear of Surveillance", qty = 4, in = ["Vigilance", "Self-Mill"] },
+  { name = "Inti, Seneschal of the Sun", qty = 2, in = ["Discard Outlet"] },
+  { name = "Anim Pakal, Thousandth Moon", qty = 2, in = ["Attack Payoff"] },
+  { name = "Bruse Tarl, Roving Rancher", qty = 2, in = ["Card Advantage"] },
+  { name = "Aurelia, the Law Above", qty = 3, in = ["Vigilance", "Card Advantage"] },
+  { name = "Stormbeacon Blade", qty = 3, in = ["Card Advantage"] },
+  { name = "Cool but Rude", qty = 2, in = ["Discard Outlet"] },
+  { name = "The Naked Time", qty = 2, in = ["Ramp", "Haste", "Self-Mill"] },
+  { name = "Tweeze", qty = 2, in = ["Removal","Discard Outlet"] },
+  { name = "Plasma Cascade", qty = 2, in = ["Removal","Discard Outlet"] },
+  { name = "Unsubtle Mockery", qty = 2, in = ["Removal"] },
+  { name = "Your Fate Ends Here", qty = 2, in = ["Removal"] },
+  { name = "Elegant Parlor", qty = 4, in = ["Land"] },
+  { name = "Plains", qty = 9, in = ["Land"] },
+  { name = "Mountain", qty = 8, in = ["Land"] },
+  { name = "Federation Outpost", qty = 2, in = ["Land"] },
+  { name = "Quark's Bar", qty = 2, in = ["Land"] },
+]

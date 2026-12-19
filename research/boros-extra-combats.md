@@ -52,6 +52,42 @@ Raph & Leo has no condition, so a Boros list leans on it and treats FOMO as the
 second engine. Naya (white splashed into the existing Gruul delirium shell) gets
 reliable delirium but is mostly that deck with different threats.
 
+### Measured: Boros delirium speed
+
+`python3 tools/delirium-sim.py research/sims/*.deck.toml` (40k games, on the play,
+P(delirium by my combat on turn N)). Compare lists against each other, not as absolutes.
+
+| List | T3 | T4 | T5 | T6 |
+|---|---|---|---|---|
+| Gruul delirium (current deck, baseline) | 51% | 79% | 90% | 95% |
+| B: Boros, no enablers | 1% | 4% | 7% | 10% |
+| A: + 4 Fear of Surveillance, 2 Inti, 2 Cool but Rude, 2 Pursue the Past, 4 Elegant Parlor | 7% | 33% | 58% | 71% |
+| **C: A + Tweeze/Plasma Cascade over Take Out the Trash, + 2 Federation Outpost, 2 Quark's Bar** | **29%** | **58%** | **75%** | **84%** |
+| D: C with 2 The Naked Time over 2 Pursue the Past | 21% | 54% | 70% | 80% |
+
+Delirium in Boros is real with a dedicated package (C): FOMO comes online around turn
+4–5 instead of turn 3. That suits a midrange deck, since FOMO is a 2/3 looter until then.
+Without the package (B) FOMO is basically blank. Run both engines only with the package.
+
+**The Naked Time** ({1}{R} saga: fetch a Mountain; next turn creatures that enter
+get +1/+1 and haste; then sacrifice a land) adds two types itself (enchantment, plus
+the sacrificed land). It still measures slightly *worse* than Pursue the Past, most
+likely because Pursue was the list's only sorcery. Its actual case is tempo, which the
+sim doesn't model: a hasty 4-drop on turn 3. Agrus Kos on turn 3 with haste suspects on
+ETB and exiles on attack.
+
+## Removal on a body: Agrus Kos, Spirit of Justice
+
+{2}{R}{W} 2/4 double strike, vigilance (mythic). "Whenever Agrus Kos enters or
+attacks, choose up to one target creature. If it's suspected, exile it. Otherwise,
+suspect it." Suspected creatures can't block.
+
+- ETB suspect, then the first attack exiles. With Raph & Leo's second combat, every
+  turn after that is suspect + exile: **one exile a turn**, and the creature can't block
+  in between.
+- Vigilant, so it's one of the three untapped bodies Aurelia needs.
+- Mainboard in a midrange shell. It's repeatable removal, which is the slugfest card.
+
 ## Vigilance bodies (Standard, R/W/G, MV ≤ 5, non-common)
 
 Best fits, ranked by how much they gain from multiple combats:
