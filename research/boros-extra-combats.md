@@ -56,8 +56,12 @@ reliable delirium but is mostly that deck with different threats.
 
 Best fits, ranked by how much they gain from multiple combats:
 
-- **Dalkovan Packbeasts** ({2}{W} 0/4): Mobilize 3, so *three 1/1 attackers per
-  combat*. Tokens enter tapped, so they don't re-attack, but each combat makes new ones.
+- **Dalkovan Packbeasts** ({2}{W} 0/4): Mobilize 3. Packbeasts is vigilant, so it
+  attacks and triggers every combat, but each combat's tokens are fresh 1/1s: earlier
+  ones stay tapped. That's a flat 3 power per combat, the same rate as any 3-power
+  vigilant body, so it doesn't scale. It's filler unless something uses the tapped
+  tokens (sacrifice or death payoffs). Mobilize tokens also don't count toward
+  "attacks with N or more" thresholds, because they weren't declared as attackers.
 - **Aurelia, the Law Above** ({3}{R}{W} 4/4 flying, vigilance, haste): draws a card
   per combat with 3+ attackers, and 3 damage to each opponent per combat with 5+.
 - **Agrus Kos, Spirit of Justice** ({2}{R}{W} 2/4 double strike, vigilance): attack
