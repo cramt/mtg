@@ -253,8 +253,10 @@ On-plan and rotation-proof:
 - **Mana:** Sacred Foundry ×4, Sunbillow Verge ×4, Temple of Triumph ×4.
 - **Removal:** Burst Lightning ×3, Seam Rip ×3, Perilous Snare ×2, Sear ×2, Essence
   Burn ×2, Boros Charm ×1.
-- **United Battlefront ×4**: two noncreature permanents with MV ≤ 3 from the top 7
-  (Stormbeacon Blade, The Naked Time, Seam Rip, Perilous Snare, Leader's Talent).
+- ~~United Battlefront ×4~~: cut. A creature-heavy list runs only about 8 hits
+  (Stormbeacon Blade, Seam Rip, Perilous Snare). With 6–8 of them left in a 53-card
+  library, the top 7 has no hit 29–41% of the time and one hit about 42% of the time,
+  so it's mostly 4 mana for one 2-mana card. It also takes a creature slot from Kinscaer Sentry.
 
 Still to craft: Raph & Leo ×4 (rare, the blocker), plus uncommons (Stormbeacon Blade,
 Kirk, Commanding Officer, La'An) and Tactical Officer (common).
