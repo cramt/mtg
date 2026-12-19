@@ -82,6 +82,29 @@ Team-vigilance granters exist but are mostly one-shot (Stagecoach Security,
 Pyrewood Gearhulk). **Alacrian Armory** ({3}{W}, static team vigilance + 0/+1) is
 the only permanent one in Standard.
 
+## Midrange framing: card advantage per combat
+
+The deck should grind rather than race, so the best payoffs are the ones that turn
+each combat into a card. The extra combats themselves are the value engine.
+
+**Timing trap: no extra main phases.** Impulse draws that say "play that card *this
+turn*" from combats 1–2 can only be spent in the single postcombat main phase (or at
+instant speed), so they compete for one turn's mana. Real draws, Clues and "until end
+of your next turn" impulse are worth more here than "this turn" impulse.
+
+| Card | Per combat | Notes |
+|---|---|---|
+| **Aurelia, the Law Above** ({3}{R}{W}) | Draw with 3+ declared attackers; 3 dmg + 3 life with 5+ | Real cards. Needs three *untapped* bodies every combat, which is exactly what vigilance provides. She's one of them. |
+| **Stormbeacon Blade** ({1}{W} equipment) | Draw if you control 3+ attacking creatures | Wording counts *any* attacking creature, so mobilize tokens and Anim Pakal's Gnomes do count here, unlike Aurelia. Put it on a vigilant creature and it draws every combat. |
+| **Bruse Tarl, Roving Rancher** ({2}{R}{W}) | Impulse until end of *next* turn; lands become an untapped 2/2 Ox with double strike | Dodges the timing trap. Ox tokens enter untapped, so they attack in the next combat. |
+| **Daredevil, Man Without Fear** ({2}{R}{W}, vigilance) | Optional impulse, "this turn" | You can see the top card, so only exile what you can cast in main 2. |
+| **Meddling Youths** ({3}{R}{W}, haste) | Clue with 3+ declared attackers | Clues keep, so no timing trap. 4/5 body. |
+| Kirk, Commanding Officer ({1}{R}{W}) | Impulse, "this turn", at 8+ total power | Hits the timing trap. Weaker. |
+
+Resilience for the slugfest: **Summoned Dromedary** ({3}{W} vigilant 4/3, returns
+itself from the graveyard to hand for {1}{W}), **Shepherd of the Clouds** ({4}{W}
+flying, vigilance, returns a ≤3 permanent), and **The Sentry** (indestructible).
+
 ## Per-combat payoffs (non-vigilant, still good)
 
 "Whenever you attack" means once per combat, so these scale with the engine:
