@@ -199,3 +199,34 @@ all, spree), Aurelia, the Warleader (6 MV), Full Throttle (6 MV), All-Out Assaul
   `tools/delirium-sim.py` with a loot-based list before committing to 4 FOMO.
 - Pioneer probably favours Boros over Naya: Adeline, Brimaz and Combat Celebrant
   cover what FOMO does without needing delirium.
+
+## Post-rotation (Standard, from 2027-01-29 paper / 2027-02-02 Arena)
+
+Nauctis rotates out WOE, LCI, MKM, OTJ (+BIG), BLB and DSK. Sources:
+[TCGplayer](https://www.tcgplayer.com/content/article/Everything-You-Need-to-Know-About-MTG-s-Upcoming-2027-Standard-Rotation/20f960b6-5286-47ea-88a2-4cd1c5dd4b20/),
+[Draftsim](https://draftsim.com/mtg-standard-rotation/). Checked against printings
+in the gauntlet index (FDN and DFT→TRK/MSH stay).
+
+**Survives:** Raph & Leo, The Naked Time, Stormbeacon Blade, Daredevil, Araña,
+Leader's Talent, Swiftblade Vindicator, The Sentry, Summoned Dromedary, Kirk,
+Commanding Officer, Dalkovan Packbeasts, Voice of Victory, Thor Odinson, Captain
+Mar-Vell, Serra Angel, Aurelia, the Warleader, Full Throttle, Alacrian Armory.
+
+**Rotates:** Aurelia, the Law Above, Agrus Kos, Anim Pakal, Bruse Tarl, Great Train
+Heist, Warren Warleader, Shrike Force, Seedglaive Mentor, Karlov Watchdog, Meddling
+Youths, Shepherd of the Clouds, Fear of Missing Out.
+
+The engine survives. The card advantage and the removal on a body don't. What's left
+to rebuild around:
+
+- **Star Trek "8 total power" package (TRK).** "Whenever you attack while creatures
+  you control have total power 8 or greater" fires every combat with a vigilant
+  board: Kirk, Commanding Officer (impulse), **Tactical Officer** ({1}{W}: +1/+1
+  counter and *untaps itself*, so it attacks every combat without vigilance), Worf,
+  Hologram Janeway, La'An Noonien-Singh (a creature can't block), Una Chin-Riley.
+- **Aurelia, the Warleader** (6 MV): a second engine that untaps everything. With
+  Raph & Leo that's three combats, but it's a 6-drop.
+- **Card advantage gets thin:** Stormbeacon Blade, Daredevil and Araña are what's left.
+  Nauctis may add more. Recheck after its full spoiler.
+- **Pioneer keeps everything**, including Aurelia, the Law Above, Agrus Kos and Anim
+  Pakal, plus Adeline, Brimaz and Combat Celebrant.
