@@ -83,6 +83,22 @@ likely because Pursue was the list's only sorcery. Its actual case is tempo, whi
 sim doesn't model: a hasty 4-drop on turn 3. Agrus Kos on turn 3 with haste suspects on
 ETB and exiles on attack.
 
+## The Naked Time as a tempo card
+
+{1}{R} saga. I: basic Mountain onto the battlefield tapped. II: creatures that enter
+this turn get a +1/+1 counter and haste. III: sacrifice a land.
+
+- Cast on turn 2: 4 mana on turn 3 with haste for whatever enters. Hasty Agrus Kos
+  suspects on ETB and exiles on its first attack, so it's removal on turn 3. Hasty
+  Raph & Leo gets two combats on the turn it lands.
+- **Chapter III costs no mana that turn.** It triggers in the precombat main phase.
+  Tap the land you'll sacrifice in response, and the mana stays in your pool for the
+  rest of that main phase (CR 500.5: pools empty only as a step or phase ends).
+  Net effect: +1 mana on turns 3 and 4, then even with a list that didn't play it.
+- The cost is a card spent on tempo, which matters in a grindy matchup. It pairs with
+  a 4-drop-heavy curve (Agrus Kos, Bruse Tarl, Daredevil, The Sentry) and turn-4 Aurelia.
+  Needs basic Mountains in the deck.
+
 ## Removal on a body: Agrus Kos, Spirit of Justice
 
 {2}{R}{W} 2/4 double strike, vigilance (mythic). "Whenever Agrus Kos enters or
