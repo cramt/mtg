@@ -2,6 +2,13 @@
 
 Researched 2026-12-19 against Scryfall bulk data (2026-12-18), CR and card rulings.
 
+## Decision (2026-12-19)
+
+**No delirium, no FOMO.** The only enablers that made Boros delirium work (C below)
+are weak cards: Tweeze, Plasma Cascade, the conditional surveil lands. Raph & Leo is
+the only extra-combat engine, so the deck gets two combats a turn and spends its
+slots on vigilant value bodies, removal and card advantage.
+
 ## The idea
 
 Extra-combat cards that untap only *a few* creatures (Fear of Missing Out, Raph & Leo)
