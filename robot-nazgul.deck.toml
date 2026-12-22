@@ -1,13 +1,13 @@
 name = "Robot Nazgûl"
 format = "commander"
 description = """
-Topdeck artifacts first, Nazgûl as the finish. Mystic Forge, Crystal Skull, Mm'menon, The Reality Chip and Fortune Teller's Talent cast off the top of your library, and Scroll Rack, Brainstone, Conch Horn and Riverwise Augur put the right cards from hand back on top. Scry is close to worthless here: the engines already show the top and every Mishra trigger is a free shuffle. So the deck plays look-at-top-any-time cards that do something with it instead: Iron Lad draws when the top is an artifact (everything, under Mycosynth), Cemetery Illuminator is another Forge, Descendant of Soramaro orders a hand-sized pile after a Brainstone. Perception Bobblehead casts the top card free if it costs 3 or less, which with Mycosynth out includes a Nazgûl. Fabricate, Loyal Inventor and Tezzeret go find the engine, Mycosynth included.
+Topdeck artifacts first, Nazgûl as the finish. Mystic Forge, Crystal Skull, Mm'menon, The Reality Chip and Fortune Teller's Talent cast off the top of your library, and Scroll Rack, Brainstone, Conch Horn and Riverwise Augur put the right cards from hand back on top. Scry is close to worthless here: the engines already show the top and every Mishra trigger is a free shuffle. So the deck plays look-at-top-any-time cards that do something with it instead: Iron Lad draws when the top is an artifact (everything, under Mycosynth), Cemetery Illuminator is another Forge, and Tony Stark digs four deep for an artifact every turn. Perception Bobblehead casts the top card free if it costs 3 or less, which with Mycosynth out includes a Nazgûl. Fabricate, Loyal Inventor and Tezzeret go find the engine, Mycosynth included.
 
-Everything but Fabricate is a permanent, so with Mycosynth out every nonland card in the 99 is an artifact: castable off Forge, a Mishra trigger, a Biotransference token. Removal lives on bodies and equipment (Lich's Relic, Tithing Blade, Dubious Delicacy, Bespoke Bō, Kitesail Larcenist, Scroll of Isildur, Rangers of Ithilien, Ringwraiths), Diversion Unit and Fugitive Droid are robots that protect the stack, and Jhoira and Vedalken Archmage draw off every spell once everything is an artifact.
+Everything but Fabricate is a permanent, so with Mycosynth out every nonland card in the 99 is an artifact: castable off Forge, a Mishra trigger, a Biotransference token. Removal lives on bodies, equipment and Sagas (Lich's Relic, Tithing Blade, Bespoke Bō, Kitesail Larcenist, Scroll of Isildur, Ravenous Chupacabra, Age of Ultron, Venser), and Phyrexian Scriptures is a one-sided wipe once your creatures are artifacts (chapter I makes Mishra one even without an enabler). Thopter Engineer gives every artifact creature haste, so Mishra-fetched Nazgûl and The Antiquities War's 5/5s swing the turn they appear. Phyrexian Scriptures is the wipe, and one-sided once Mycosynth or Biotransference makes our creatures artifacts. Fugitive Droid and Venser protect the stack and Padeem gives every artifact hexproof, which under Mycosynth is everything including Mishra. Jhoira draws off every spell once everything is an artifact, and Fateful Discovery draws off every artifact that enters, so a Nazgûl plus its Mishra copy is two cards.
 
-Mishra, Artificer Prodigy fetches a card with the same name every time you cast an artifact spell, and the search may come up empty (CR 701.23b), so every artifact you cast is an optional shuffle: Conch Horn a bad card back, cast a Bauble, shuffle them away. Mishra's Bauble from the top is a free artifact spell, so with Biotransference out it's a free 2/2. Etherium Sculptor, Shuri and Mechanaut make the chain cheap, and Saheeli copies a reducer for the turn.
+Mishra, Artificer Prodigy fetches a card with the same name every time you cast an artifact spell, and the search may come up empty (CR 701.23b), so every artifact you cast is an optional shuffle: Conch Horn a bad card back, cast a Bauble, shuffle them away. Mishra's Bauble from the top is a free artifact spell, so with Biotransference out it's a free 2/2. Shuri and Mechanaut make the chain cheap, and Saheeli copies a reducer for the turn.
 
-Encroaching Mycosynth turns the whole library into artifacts, which means Forge and Skull cast nearly anything. It also makes Nazgûl artifacts, so each Nazgûl cast brings a second with Mishra. Every Nazgûl has \"whenever the Ring tempts you, put a +1/+1 counter on each Wraith\", so k of them on the table make each temptation k counters on each. Mirrorworks, Glasspool Mimic and Saheeli make more Wraiths, and Ringwraiths is one that comes back from the graveyard whenever the Ring tempts you. Thopter Engineer gives every artifact creature haste, and with Mycosynth or Biotransference out that's every Nazgûl and Necron, so the storm turn swings. Agility Bobblehead makes as many creatures as you have Bobbleheads unblockable except by haste creatures, which gets around chump blocks on deathtouch Nazgûl. The Antiquities War digs twice and then makes every artifact a 5/5 for the swing, Nazgûl keeping their counters. Mechanized Production is the alternative win: it copies a Nazgûl every upkeep and wins at eight artifacts that share a name, and Shuri can make a spare artifact a ninth Nazgûl for the turn.
+Encroaching Mycosynth turns the whole library into artifacts, which means Forge and Skull cast nearly anything. It also makes Nazgûl artifacts, so each Nazgûl cast brings a second with Mishra. Every Nazgûl has \"whenever the Ring tempts you, put a +1/+1 counter on each Wraith\", so k of them on the table make each temptation k counters on each. Ultron pays {2} to token-copy every nontoken artifact that enters, the Mishra copy included. Glasspool Mimic and Saheeli make more, and In the Darkness Bind Them makes three 3/3 Wraith tokens and tempts four times. The Antiquities War digs twice and then makes every artifact a 5/5 for the swing, Nazgûl keeping their counters. Mechanized Production is the alternative win: it copies a Nazgûl every upkeep and wins at eight artifacts that share a name, and Shuri can make a spare artifact a ninth Nazgûl for the turn.
 
 Bracket 3 by feel, 2 by rule: no Game Changers and no two-card infinites. Sensei's Divining Top is out on purpose: with a cost reducer and Forge, Skull or Fortune Teller's Talent it draws the whole library for free, and the topdeck here is meant to be a gamble, not a solved loop. Mechanized Production is a telegraphed upkeep win that takes a few turns of setup."""
 
@@ -34,7 +34,7 @@ cards = [
   { printing = "eoc/114", in = ["Cost Reduction"] },  # Enthusiastic Mechanaut
   { printing = "ltr/766", in = ["Ring Tempt", "Draw"] },  # Call of the Ring
   { printing = "cmm/130", in = ["Ramp"] },  # Urza, Lord High Artificer
-  { printing = "blc/204", in = ["Haste"] },  # Thopter Engineer
+  { name = "Venser, Shaper Savant", in = ["Removal", "Protection"] },
   { printing = "fdc/245", in = ["Ramp"] },  # Arcane Signet
   { printing = "frc/62", in = ["Ramp"] },  # Talisman of Dominance
   { printing = "frc/63", in = ["Ramp"] },  # Talisman of Indulgence
@@ -43,7 +43,6 @@ cards = [
   { printing = "frc/60", in = ["Ramp"] },  # Rakdos Signet
   { printing = "frc/58", in = ["Ramp"] },  # Izzet Signet
   { printing = "frc/57", in = ["Ramp"] },  # Fellwar Stone
-  { printing = "pip/126", in = ["Ramp", "Haste"] },  # Agility Bobblehead
   { printing = "eos/21", in = ["Land", "Tutor"] },  # Inventors' Fair
   { printing = "fdc/296", in = ["Land", "Graveyard Hate"] },  # Bojuka Bog
   { printing = "frc/22", in = ["Land"] },  # Command Tower
@@ -77,23 +76,24 @@ cards = [
   { printing = "lci/128", in = ["Removal"] },  # Tithing Blade // Consuming Sepulcher
   { printing = "tmt/31", in = ["Removal"] },  # Bespoke Bō
   { printing = "lci/61", in = ["Removal"] },  # Kitesail Larcenist
-  { printing = "ltr/764", in = ["Removal", "Ring Tempt"] },  # Rangers of Ithilien
-  { printing = "ltr/284", in = ["Removal", "Ring Tempt"] },  # Ringwraiths
   { printing = "acr/21", in = ["Tutor", "Topdeck Setup"] },  # Loyal Inventor
-  { printing = "dft/41", in = ["Protection"] },  # Diversion Unit
   { printing = "tmt/40", in = ["Protection"] },  # Fugitive Droid
-  { name = "Riverwise Augur", in = ["Topdeck Setup", "Draw"] },
   { name = "Jhoira, Weatherlight Captain", in = ["Draw", "Artifact Payoff"] },
-  { name = "Vedalken Archmage", in = ["Draw", "Artifact Payoff"] },
   { name = "Iron Lad, Diverging Destiny", in = ["Draw", "Topdeck Look"] },
   { name = "Cemetery Illuminator", in = ["Cast From Top", "Topdeck Look", "Graveyard Hate"] },
   { name = "The Antiquities War", in = ["Draw", "Win Condition"] },
-  { name = "Descendant of Soramaro", in = ["Topdeck Look", "Topdeck Setup"] },
   { name = "Mind Stone", in = ["Ramp"] },
-  { name = "Dubious Delicacy", in = ["Removal"] },
   { name = "Scroll of Isildur", in = ["Removal", "Ring Tempt"] },
-  { name = "Etherium Sculptor", in = ["Cost Reduction"] },
-  { name = "Mirrorworks", in = ["Token Copy"] },
+  { name = "Riverwise Augur", in = ["Topdeck Setup", "Draw"] },
+  { name = "Tony Stark // The Invincible Iron Man", in = ["Draw"] },
+  { name = "Padeem, Consul of Innovation", in = ["Protection", "Draw"] },
+  { name = "Ravenous Chupacabra", in = ["Removal"] },
+  { name = "Age of Ultron", in = ["Removal"] },
+  { name = "Ultron, Artificial Malevolence", in = ["Token Copy"] },
+  { name = "Phyrexian Scriptures", in = ["Wipe", "Graveyard Hate"] },
+  { name = "In the Darkness Bind Them", in = ["Ring Tempt", "Win Condition"] },
+  { name = "Zefram Cochrane, Warp Pioneer", in = ["Cast From Top", "Topdeck Look"] },
+  { name = "Thopter Engineer", in = ["Haste"] },
 ]
 
 [categories]

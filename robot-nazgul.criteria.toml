@@ -29,6 +29,10 @@
 # +The Antiquities War. Engine or tutor by turn 5 59% → 64%, Mishra on 3 38% → 35% (at the
 # bar: Mind Stone was the cheapest rock to lose, Fellwar Stone would have put it at 33%).
 # The scry-rewarding "setup by turn 3" bar became hand-to-top or look-at-top, 81%.
+# Then an adversarial two-agent review (proposal + blind critic), on the play, old → new:
+# removal or wipe by turn 5 61% → 65%, two interaction by turn 7 26% → 31%, protection by
+# turn 5 21% → 29%, engine or tutor by turn 5 59% → 64%, Mishra on 3 38% → 38%, by 4 79% → 78%.
+# The removal/protection bars were added here; before them the bench couldn't see core cuts.
 # A "{U}{B}{R} by turn 3" bar was dropped: can_cast reads what's left after the
 # casting line spends the turn's mana on Mishra, so it only re-measured the cast.
 
@@ -77,6 +81,23 @@ require = [{ turn = 6, query = 'cat:"Artifact Enabler" or name:"Fabricate" or na
 name = "a Nazgûl by turn 5"
 at_least = 0.58
 require = [{ turn = 5, query = 'cat:"Nazgûl"', min = 1 }]
+
+[[criterion]]
+# Core-vs-theme guard: the bench had no interaction or protection bar, which is how theme
+# swaps quietly ate removal on 2026-12-22.
+name = "removal or wipe by turn 5"
+at_least = 0.62
+require = [{ turn = 5, query = 'cat:"Removal" or cat:"Wipe"', min = 1 }]
+
+[[criterion]]
+name = "two pieces of interaction by turn 7"
+at_least = 0.28
+require = [{ turn = 7, query = 'cat:"Removal" or cat:"Wipe"', min = 2 }]
+
+[[criterion]]
+name = "protection by turn 5"
+at_least = 0.25
+require = [{ turn = 5, query = 'cat:"Protection"', min = 1 }]
 
 [[expect]]
 name = "lands in opener"
