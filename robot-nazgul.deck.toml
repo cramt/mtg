@@ -12,7 +12,7 @@ Bracket 3 by feel, 2 by rule: no Game Changers and no two-card infinites. Sensei
 cards = [
   { printing = "plst/TSP-243", in = ["Commander"] },  # Mishra, Artificer Prodigy
   { printing = "one/47", in = ["Artifact Enabler"] },  # Encroaching Mycosynth
-  { printing = "40k/30", in = ["Artifact Enabler", "Token Maker"] },  # Biotransference
+  { printing = "40k/30", in = ["Artifact Enabler"] },  # Biotransference
   { printing = "ltr/100", qty = 7, in = ["Nazgûl", "Ring Tempt"] },  # Nazgûl
   { printing = "spg/20", in = ["Tutor"] },  # Fabricate
   { printing = "ltr/220", in = ["Tutor", "Ring Tempt"] },  # Ringsight
