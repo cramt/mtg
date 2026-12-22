@@ -51,7 +51,6 @@ cards = [
   { printing = "sld/2041", in = ["Topdeck Setup"] },  # Mishra's Bauble
   { printing = "dsc/242", in = ["Topdeck Setup", "Draw"] },  # Brainstone
   { printing = "fem/83", in = ["Topdeck Setup", "Draw"] },  # Conch Horn
-  { printing = "pmei/2026-15", in = ["Cost Reduction", "Token Copy"] },  # Shuri, Wakandan Inventor
   { printing = "eoc/114", in = ["Cost Reduction"] },  # Enthusiastic Mechanaut
   { printing = "ltr/766", in = ["Ring Tempt", "Draw"] },  # Call of the Ring
   { printing = "cmm/130", in = ["Ramp"] },  # Urza, Lord High Artificer
@@ -90,7 +89,7 @@ cards = [
   { printing = "frc/85", in = ["Land"] },  # Sulfurous Springs
   { printing = "fra/385", qty = 5, in = ["Land"] },  # Island
   { printing = "fra/388", qty = 5, in = ["Land"] },  # Swamp
-  { printing = "fra/391", qty = 3, in = ["Land"] },  # Mountain
+  { printing = "fra/391", qty = 2, in = ["Land"] },  # Mountain
   { printing = "pznr/60s", in = ["Clone", "Land"] },  # Glasspool Mimic // Glasspool Shore
   { printing = "mh3/243", in = ["Graveyard Hate", "Land"] },  # Boggart Trawler // Boggart Bog
   { printing = "fra/57", in = ["Removal"] },  # Lich's Relic
@@ -99,13 +98,10 @@ cards = [
   { printing = "lci/61", in = ["Removal"] },  # Kitesail Larcenist
   { printing = "acr/21", in = ["Tutor", "Topdeck Setup"] },  # Loyal Inventor
   { printing = "tmt/40", in = ["Protection"] },  # Fugitive Droid
-  { printing = "eoc/118", in = ["Draw", "Artifact Payoff"] },  # Jhoira, Weatherlight Captain
   { printing = "msh/59", in = ["Draw", "Topdeck Look"] },  # Iron Lad, Diverging Destiny
-  { printing = "dbl/317", in = ["Cast From Top", "Topdeck Look", "Graveyard Hate"] },  # Cemetery Illuminator
   { printing = "plst/DOM-42", in = ["Draw", "Win Condition"] },  # The Antiquities War
   { printing = "fdc/271", in = ["Ramp"] },  # Mind Stone
   { printing = "ltr/69", in = ["Removal", "Ring Tempt"] },  # Scroll of Isildur
-  { printing = "afc/93", in = ["Topdeck Setup", "Draw"] },  # Riverwise Augur
   { printing = "msh/80", in = ["Draw"] },  # Tony Stark // The Invincible Iron Man
   { printing = "fdc/71", in = ["Protection", "Draw"] },  # Padeem, Consul of Innovation
   { printing = "mkc/136", in = ["Removal"] },  # Ravenous Chupacabra
@@ -115,6 +111,11 @@ cards = [
   { printing = "ltc/58", in = ["Ring Tempt", "Win Condition"] },  # In the Darkness Bind Them
   { printing = "trk/90", in = ["Cast From Top", "Topdeck Look"] },  # Zefram Cochrane, Warp Pioneer
   { printing = "blc/204", in = ["Haste"] },  # Thopter Engineer
+  { name = "Goblin Welder", in = ["Recursion"] },
+  { name = "Goblin Engineer", in = ["Recursion", "Tutor"] },
+  { name = "Emry, Lurker of the Loch", in = ["Recursion", "Cast From Top"] },
+  { name = "Academy Ruins", in = ["Land", "Recursion", "Topdeck Setup"] },
+  { name = "Bilbo, Thief in the Night", in = ["Cost Reduction", "Recursion"] },
 ]
 
 [categories]
@@ -130,6 +131,7 @@ Haste = {}
 Land = {}
 "Nazgûl" = {}
 Protection = {}
+Recursion = {}
 Ramp = {}
 Removal = {}
 "Ring Tempt" = {}
