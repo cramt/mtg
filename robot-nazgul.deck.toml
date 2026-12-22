@@ -82,16 +82,16 @@ cards = [
   { printing = "acr/21", in = ["Tutor", "Topdeck Setup"] },  # Loyal Inventor
   { printing = "dft/41", in = ["Protection"] },  # Diversion Unit
   { printing = "tmt/40", in = ["Protection"] },  # Fugitive Droid
-  { name = "Riverwise Augur", in = ["Topdeck Setup", "Draw"] },
-  { name = "Jhoira, Weatherlight Captain", in = ["Draw", "Artifact Payoff"] },
-  { name = "Vedalken Archmage", in = ["Draw", "Artifact Payoff"] },
-  { name = "Iron Lad, Diverging Destiny", in = ["Draw", "Topdeck Look"] },
-  { name = "Zefram Cochrane, Warp Pioneer", in = ["Cast From Top", "Topdeck Look"] },
-  { name = "Cemetery Illuminator", in = ["Cast From Top", "Topdeck Look", "Graveyard Hate"] },
-  { name = "The Antiquities War", in = ["Draw", "Win Condition"] },
-  { name = "Medomai's Prophecy", in = ["Draw", "Topdeck Look"] },
-  { name = "Callous Deceiver", in = ["Topdeck Look"] },
-  { name = "Descendant of Soramaro", in = ["Topdeck Look", "Topdeck Setup"] },
+  { printing = "afc/93", in = ["Topdeck Setup", "Draw"] },  # Riverwise Augur
+  { printing = "eoc/118", in = ["Draw", "Artifact Payoff"] },  # Jhoira, Weatherlight Captain
+  { printing = "fdc/82", in = ["Draw", "Artifact Payoff"] },  # Vedalken Archmage
+  { printing = "msh/59", in = ["Draw", "Topdeck Look"] },  # Iron Lad, Diverging Destiny
+  { printing = "trk/90", in = ["Cast From Top", "Topdeck Look"] },  # Zefram Cochrane, Warp Pioneer
+  { printing = "dbl/317", in = ["Cast From Top", "Topdeck Look", "Graveyard Hate"] },  # Cemetery Illuminator
+  { printing = "plst/DOM-42", in = ["Draw", "Win Condition"] },  # The Antiquities War
+  { printing = "thb/53", in = ["Draw", "Topdeck Look"] },  # Medomai's Prophecy
+  { printing = "chk/53", in = ["Topdeck Look"] },  # Callous Deceiver
+  { printing = "sok/33", in = ["Topdeck Look", "Topdeck Setup"] },  # Descendant of Soramaro
   { name = "Elemental Augury", in = ["Topdeck Look"] },
   { name = "Explorer's Scope", in = ["Topdeck Look", "Ramp"] },
 ]
