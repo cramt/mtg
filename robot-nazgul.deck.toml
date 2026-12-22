@@ -13,9 +13,8 @@ cards = [
   { printing = "plst/TSP-243", in = ["Commander"] },  # Mishra, Artificer Prodigy
   { printing = "one/47", in = ["Artifact Enabler"] },  # Encroaching Mycosynth
   { printing = "40k/30", in = ["Artifact Enabler"] },  # Biotransference
-  { printing = "ltr/100", qty = 7, in = ["Nazgûl", "Ring Tempt"] },  # Nazgûl
+  { printing = "ltr/100", qty = 9, in = ["Nazgûl", "Ring Tempt"] },  # Nazgûl
   { printing = "spg/20", in = ["Tutor"] },  # Fabricate
-  { printing = "ltr/220", in = ["Tutor", "Ring Tempt"] },  # Ringsight
   { printing = "sld/1841", in = ["Token Copy", "Win Condition"] },  # Mechanized Production
   { printing = "c18/211", in = ["Token Copy"] },  # Mirrorworks
   { printing = "lci/239", in = ["Token Copy"] },  # Saheeli, the Sun's Brilliance
@@ -26,25 +25,19 @@ cards = [
   { printing = "acr/15", in = ["Cast From Top", "Ramp"] },  # Crystal Skull, Isu Spyglass
   { printing = "pip/139", in = ["Ramp", "Cast From Top"] },  # Perception Bobblehead
   { printing = "cmr/337", in = ["Topdeck Setup"] },  # Scroll Rack
-  { printing = "frc/39", in = ["Topdeck Setup"] },  # Brainstorm
-  { printing = "plst/DSC-73", in = ["Topdeck Setup"] },  # Ponder
   { printing = "plst/NEO-74", in = ["Cast From Top"] },  # The Reality Chip
   { printing = "blc/14", in = ["Cast From Top", "Cost Reduction"] },  # Fortune Teller's Talent
   { printing = "sld/2041", in = ["Topdeck Setup"] },  # Mishra's Bauble
   { printing = "dsc/242", in = ["Topdeck Setup", "Draw"] },  # Brainstone
   { printing = "fem/83", in = ["Topdeck Setup", "Draw"] },  # Conch Horn
-  { printing = "plst/C18-201", in = ["Topdeck Setup"] },  # Crystal Ball
-  { printing = "j25/394", in = ["Topdeck Setup", "Draw"] },  # Witching Well
   { printing = "plst/MH1-73", in = ["Tutor"] },  # Tribute Mage
   { printing = "pmei/2026-15", in = ["Cost Reduction", "Token Copy"] },  # Shuri, Wakandan Inventor
   { printing = "eoc/114", in = ["Cost Reduction"] },  # Enthusiastic Mechanaut
-  { printing = "2xm/265", in = ["Cost Reduction"] },  # Jhoira's Familiar
   { printing = "ltr/766", in = ["Ring Tempt", "Draw"] },  # Call of the Ring
   { printing = "fdc/71", in = ["Draw", "Protection"] },  # Padeem, Consul of Innovation
   { printing = "cmm/130", in = ["Ramp"] },  # Urza, Lord High Artificer
   { printing = "fdc/62", in = ["Cost Reduction"] },  # Etherium Sculptor
   { printing = "fdc/259", in = ["Cost Reduction"] },  # Foundry Inspector
-  { printing = "atq/14", in = ["Tutor"] },  # Transmute Artifact
   { printing = "blc/204", in = ["Haste"] },  # Thopter Engineer
   { printing = "fdc/245", in = ["Ramp"] },  # Arcane Signet
   { printing = "frc/62", in = ["Ramp"] },  # Talisman of Dominance
@@ -55,18 +48,7 @@ cards = [
   { printing = "frc/58", in = ["Ramp"] },  # Izzet Signet
   { printing = "frc/57", in = ["Ramp"] },  # Fellwar Stone
   { printing = "fdc/271", in = ["Ramp"] },  # Mind Stone
-  { printing = "plst/OTC-106", in = ["Removal"] },  # Pongify
-  { printing = "sch/42", in = ["Removal"] },  # Bitter Triumph
-  { printing = "soc/216", in = ["Removal"] },  # Infernal Grasp
   { printing = "pip/126", in = ["Ramp", "Haste"] },  # Agility Bobblehead
-  { printing = "fdc/146", in = ["Removal"] },  # Chaos Warp
-  { printing = "sld/2426", in = ["Removal", "Wipe"] },  # Vandalblast
-  { printing = "ltr/70", in = ["Removal", "Ring Tempt"] },  # Soothing of Sméagol
-  { printing = "ltr/81", in = ["Removal", "Ring Tempt"] },  # Claim the Precious
-  { printing = "ltr/143", in = ["Removal", "Ring Tempt"] },  # Ranger's Firebrand
-  { printing = "ltr/78", in = ["Wipe", "Ring Tempt"] },  # The Black Breath
-  { printing = "mh3/241", in = ["Removal", "Land"] },  # Sink into Stupor // Soporific Springs
-  { printing = "mh3/244", in = ["Removal", "Land"] },  # Fell the Profane // Fell Mire
   { printing = "eos/21", in = ["Land", "Tutor"] },  # Inventors' Fair
   { printing = "fdc/296", in = ["Land", "Graveyard Hate"] },  # Bojuka Bog
   { printing = "frc/22", in = ["Land"] },  # Command Tower
@@ -94,6 +76,22 @@ cards = [
   { printing = "fra/385", qty = 5, in = ["Land"] },  # Island
   { printing = "fra/388", qty = 5, in = ["Land"] },  # Swamp
   { printing = "fra/391", qty = 3, in = ["Land"] },  # Mountain
+  { name = "Glasspool Mimic // Glasspool Shore", in = ["Clone", "Land"] },
+  { name = "Boggart Trawler // Boggart Bog", in = ["Graveyard Hate", "Land"] },
+  { name = "Lich's Relic", in = ["Removal"] },
+  { name = "Tithing Blade // Consuming Sepulcher", in = ["Removal"] },
+  { name = "Dubious Delicacy", in = ["Removal"] },
+  { name = "Bespoke Bō", in = ["Removal"] },
+  { name = "Kitesail Larcenist", in = ["Removal"] },
+  { name = "Rangers of Ithilien", in = ["Removal", "Ring Tempt"] },
+  { name = "Ringwraiths", in = ["Removal", "Ring Tempt"] },
+  { name = "Scroll of Isildur", in = ["Removal", "Ring Tempt"] },
+  { name = "Inherited Envelope", in = ["Ramp", "Ring Tempt"] },
+  { name = "Wreckage Wickerfolk", in = ["Topdeck Setup"] },
+  { name = "Lore, Positronic Provocateur", in = ["Topdeck Setup"] },
+  { name = "Loyal Inventor", in = ["Tutor", "Topdeck Setup"] },
+  { name = "Diversion Unit", in = ["Protection"] },
+  { name = "Fugitive Droid", in = ["Protection"] },
 ]
 
 [categories]
