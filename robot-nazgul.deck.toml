@@ -1,17 +1,7 @@
 name = "Robot Nazgûl"
 format = "commander"
 description = """
-Mishra wants you to cast artifacts. So i made everything an artifact. Encroaching Mycosynth turns every nonland permanent you own into one, including the cards still sitting in your library, and Biotransference does the same for creatures. There is exactly one instant in this deck. It's Fabricate, and its whole job is to go get Mycosynth.
-
-Then there's the Nazgûl. The rules let you run nine, so we run nine. Once they're artifacts, casting one makes Mishra go fetch a second one for free, and every single Nazgûl says \"whenever the Ring tempts you, put a +1/+1 counter on each Wraith\". Four of them out means every temptation is four counters on every Wraith. Ultron copies them for two mana each, In the Darkness Bind Them adds three more Wraiths, Thopter Engineer gives the whole pile haste, and by the time anyone at the table asks what's going on the answer is a fleet of deathtouch robot ringwraiths.
-
-Every artifact you cast also lets Mishra search your library, and the search is allowed to find nothing, so every spell comes with a free shuffle. That makes the top of your library a second hand. Mystic Forge, Crystal Skull, Mm'menon, The Reality Chip, Zefram and Cemetery Illuminator cast straight off it. Brainstone, Conch Horn and Scroll Rack put the good cards from your hand back up there. Don't like what's on top? Cast a Mishra's Bauble and shuffle it into the void. Scry is basically useless in this deck and i'm weirdly proud of that.
-
-You win by swinging with Nazgûl the size of a small apartment. Or The Antiquities War makes every artifact you control a 5/5 for a turn, which under Mycosynth is all of them, including your Signets. Mechanized Production is the backup plan and wins at eight artifacts with the same name, which is a sentence that only makes sense here. Don't fire both on the same turn though, chapter III turns the Aura into a creature and it falls off.
-
-Removal lives on creatures and Sagas, cause instants can't be artifacts and we have principles. Phyrexian Scriptures is a wrath that only kills nonartifact creatures, and once yours are artifacts that's everyone else's board. Chapter I can even turn Mishra into an artifact first, so he lives.
-
-Bracket 2 by the rules, no game changers and no two card combos. Sensei's Divining Top is out on purpose. With a cost reducer and a Forge it just draws the whole library, and at that point its not a game anymore, its homework."""
+Mishra wants artifacts, so i made everything an artifact. Nine Nazgûl, every cast fetches a second one, every Ring temptation pumps all of them, and every spell is a free shuffle so the top of the library is a second hand. Scry is useless here and i'm weirdly proud of that."""
 
 cards = [
   { printing = "plst/TSP-243", in = ["Commander"] },  # Mishra, Artificer Prodigy
