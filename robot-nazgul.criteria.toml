@@ -19,6 +19,10 @@
 # Earlier, 2026-10-20 at 37 lands with fetches, shocks and Battlebond lands: Mishra on
 # turn 3 39%, by turn 4 77%. At 34 lands with checklands it was 32% / 70%, and a bench
 # of 34 / 36 / 37 lands put 6 mana by turn 6 at 43% / 48% / 51% for +1.5 points of flood.
+# 2026-12-22, permanents only (Fabricate excepted) and 9 Nazgûl, on the play (old → new):
+# Nazgûl by turn 5 56% → 66%, Mycosynth or a tutor for it by turn 6 39% → 46%, engine or
+# tutor by turn 5 54% → 59%, Mishra on 3 38% → 38%, setup by turn 3 53% → 53% after
+# -Inherited Envelope +A.I.M. Synthoids (cutting Fellwar Stone instead put Mishra on 3 at 35%).
 # A "{U}{B}{R} by turn 3" bar was dropped: can_cast reads what's left after the
 # casting line spends the turn's mana on Mishra, so it only re-measured the cast.
 
