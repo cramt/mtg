@@ -1,7 +1,36 @@
 name = "Robot Nazgûl"
 format = "commander"
 description = """
-Mishra wants artifacts, so i made everything an artifact. Nine Nazgûl, every cast fetches a second one, every Ring temptation pumps all of them, and every spell is a free shuffle so the top of the library is a second hand. Scry is useless here and i'm weirdly proud of that."""
+This deck has a secret commander of Encroaching Mycrosynth (biotrancference as back)
+
+Gameplan: 
+step 0. nonsense topdeck manipulation with mishra allowing shuffles
+step 1. find the mycosynth (step 0 is ENHANCED cause everything is artifact)
+step 2. everything is an artifact
+step 3: value from everything being an artifact
+  - nazgul get more nazgul with mishra
+  - urza says everyone is a mana dork
+  - antiquities war is just player removal
+  - padeem is evil
+  - mechanized production on a nazgul, as sauron intended
+
+
+Qute stupid rules things:
+with something like mm'menon in play when you cast an artifact from the top of lib you get to see the top before choosing if you wanna shuffle
+
+saheeli + mechanized production + encoaching mycosynth, with these 3 cards in play you can at opponents endstep make a copy of mechanized production with saheeli which will then die in your endstep, that means its there in your upkeep. when saheeli makes the mechanized production copy you can choose to attach it to mechanized production itself, thus in the upkeep you get a copy that wornt be sacrified which you can attach to the non-taken mechanized production and this begin to go exponentional with mechanized production.
+
+Cards you never thought about putting mechanized production on but is really funny:
+  - ravenous chupacabra
+  - lich's relic
+  - kitesail larcenist
+  - phyrexian scriptures
+  - in the darkness bind them
+
+
+Also this deck is fun cause you gonna consolidate the evil villain vibe of so many different properties, mishra + sauron + ultron + phyrexians + whoever the fuck iron lad is
+
+"""
 
 cards = [
   { printing = "plst/TSP-243", in = ["Commander"] },  # Mishra, Artificer Prodigy
