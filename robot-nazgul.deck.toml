@@ -1,7 +1,7 @@
 name = "Robot Nazgûl"
 format = "commander"
 description = """
-Topdeck artifacts first, Nazgûl as the finish. Mystic Forge, Crystal Skull, Mm'menon, The Reality Chip and Fortune Teller's Talent cast off the top of your library, and Scroll Rack, Brainstone, Conch Horn and Riverwise Augur put the right cards from hand back on top. Scry is close to worthless here: the engines already show the top and every Mishra trigger is a free shuffle. So the deck plays look-at-top-any-time cards that do something with it instead: Iron Lad draws when the top is an artifact (everything, under Mycosynth), Zefram and Cemetery Illuminator are more Forges, Callous Deceiver peeks for {1}, Descendant of Soramaro orders a hand-sized pile after a Brainstone, and Medomai's Prophecy names Nazgûl. Perception Bobblehead casts the top card free if it costs 3 or less, which with Mycosynth out includes a Nazgûl. Fabricate, Loyal Inventor and Tezzeret go find the engine, Mycosynth included.
+Topdeck artifacts first, Nazgûl as the finish. Mystic Forge, Crystal Skull, Mm'menon, The Reality Chip and Fortune Teller's Talent cast off the top of your library, and Scroll Rack, Brainstone, Conch Horn and Riverwise Augur put the right cards from hand back on top. Scry is close to worthless here: the engines already show the top and every Mishra trigger is a free shuffle. So the deck plays look-at-top-any-time cards that do something with it instead: Iron Lad draws when the top is an artifact (everything, under Mycosynth), Zefram and Cemetery Illuminator are more Forges, Callous Deceiver peeks for {1}, Descendant of Soramaro orders a hand-sized pile after a Brainstone, Elemental Augury reorders any library's top three for {3}, Explorer's Scope pulls lands off the top so the engines never stall on one, and Medomai's Prophecy names Nazgûl. Perception Bobblehead casts the top card free if it costs 3 or less, which with Mycosynth out includes a Nazgûl. Fabricate, Loyal Inventor and Tezzeret go find the engine, Mycosynth included.
 
 Everything but Fabricate is a permanent, so with Mycosynth out every nonland card in the 99 is an artifact: castable off Forge, a Mishra trigger, a Biotransference token. Removal lives on bodies and equipment (Lich's Relic, Tithing Blade, Bespoke Bō, Kitesail Larcenist, Rangers of Ithilien, Ringwraiths), Diversion Unit and Fugitive Droid are robots that protect the stack, and Jhoira and Vedalken Archmage draw off every spell once everything is an artifact.
 
@@ -33,7 +33,6 @@ cards = [
   { printing = "pmei/2026-15", in = ["Cost Reduction", "Token Copy"] },  # Shuri, Wakandan Inventor
   { printing = "eoc/114", in = ["Cost Reduction"] },  # Enthusiastic Mechanaut
   { printing = "ltr/766", in = ["Ring Tempt", "Draw"] },  # Call of the Ring
-  { printing = "fdc/71", in = ["Draw", "Protection"] },  # Padeem, Consul of Innovation
   { printing = "cmm/130", in = ["Ramp"] },  # Urza, Lord High Artificer
   { printing = "blc/204", in = ["Haste"] },  # Thopter Engineer
   { printing = "fdc/245", in = ["Ramp"] },  # Arcane Signet
@@ -76,7 +75,6 @@ cards = [
   { printing = "mh3/243", in = ["Graveyard Hate", "Land"] },  # Boggart Trawler // Boggart Bog
   { printing = "fra/57", in = ["Removal"] },  # Lich's Relic
   { printing = "lci/128", in = ["Removal"] },  # Tithing Blade // Consuming Sepulcher
-  { printing = "eoe/96", in = ["Removal"] },  # Dubious Delicacy
   { printing = "tmt/31", in = ["Removal"] },  # Bespoke Bō
   { printing = "lci/61", in = ["Removal"] },  # Kitesail Larcenist
   { printing = "ltr/764", in = ["Removal", "Ring Tempt"] },  # Rangers of Ithilien
@@ -94,6 +92,8 @@ cards = [
   { name = "Medomai's Prophecy", in = ["Draw", "Topdeck Look"] },
   { name = "Callous Deceiver", in = ["Topdeck Look"] },
   { name = "Descendant of Soramaro", in = ["Topdeck Look", "Topdeck Setup"] },
+  { name = "Elemental Augury", in = ["Topdeck Look"] },
+  { name = "Explorer's Scope", in = ["Topdeck Look", "Ramp"] },
 ]
 
 [categories]
