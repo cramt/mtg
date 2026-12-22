@@ -92,8 +92,8 @@ cards = [
   { printing = "thb/53", in = ["Draw", "Topdeck Look"] },  # Medomai's Prophecy
   { printing = "chk/53", in = ["Topdeck Look"] },  # Callous Deceiver
   { printing = "sok/33", in = ["Topdeck Look", "Topdeck Setup"] },  # Descendant of Soramaro
-  { name = "Elemental Augury", in = ["Topdeck Look"] },
-  { name = "Explorer's Scope", in = ["Topdeck Look", "Ramp"] },
+  { printing = "ice/286", in = ["Topdeck Look"] },  # Elemental Augury
+  { printing = "cmm/380", in = ["Topdeck Look", "Ramp"] },  # Explorer's Scope
 ]
 
 [categories]
