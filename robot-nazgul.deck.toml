@@ -76,22 +76,22 @@ cards = [
   { printing = "fra/385", qty = 5, in = ["Land"] },  # Island
   { printing = "fra/388", qty = 5, in = ["Land"] },  # Swamp
   { printing = "fra/391", qty = 3, in = ["Land"] },  # Mountain
-  { name = "Glasspool Mimic // Glasspool Shore", in = ["Clone", "Land"] },
-  { name = "Boggart Trawler // Boggart Bog", in = ["Graveyard Hate", "Land"] },
-  { name = "Lich's Relic", in = ["Removal"] },
-  { name = "Tithing Blade // Consuming Sepulcher", in = ["Removal"] },
-  { name = "Dubious Delicacy", in = ["Removal"] },
-  { name = "Bespoke Bō", in = ["Removal"] },
-  { name = "Kitesail Larcenist", in = ["Removal"] },
-  { name = "Rangers of Ithilien", in = ["Removal", "Ring Tempt"] },
-  { name = "Ringwraiths", in = ["Removal", "Ring Tempt"] },
-  { name = "Scroll of Isildur", in = ["Removal", "Ring Tempt"] },
-  { name = "Inherited Envelope", in = ["Ramp", "Ring Tempt"] },
-  { name = "Wreckage Wickerfolk", in = ["Topdeck Setup"] },
-  { name = "Lore, Positronic Provocateur", in = ["Topdeck Setup"] },
-  { name = "Loyal Inventor", in = ["Tutor", "Topdeck Setup"] },
-  { name = "Diversion Unit", in = ["Protection"] },
-  { name = "Fugitive Droid", in = ["Protection"] },
+  { printing = "pznr/60s", in = ["Clone", "Land"] },  # Glasspool Mimic // Glasspool Shore
+  { printing = "mh3/243", in = ["Graveyard Hate", "Land"] },  # Boggart Trawler // Boggart Bog
+  { printing = "fra/57", in = ["Removal"] },  # Lich's Relic
+  { printing = "lci/128", in = ["Removal"] },  # Tithing Blade // Consuming Sepulcher
+  { printing = "eoe/96", in = ["Removal"] },  # Dubious Delicacy
+  { printing = "tmt/31", in = ["Removal"] },  # Bespoke Bō
+  { printing = "lci/61", in = ["Removal"] },  # Kitesail Larcenist
+  { printing = "ltr/764", in = ["Removal", "Ring Tempt"] },  # Rangers of Ithilien
+  { printing = "ltr/284", in = ["Removal", "Ring Tempt"] },  # Ringwraiths
+  { printing = "ltr/69", in = ["Removal", "Ring Tempt"] },  # Scroll of Isildur
+  { printing = "ltr/242", in = ["Ramp", "Ring Tempt"] },  # Inherited Envelope
+  { printing = "dft/110", in = ["Topdeck Setup"] },  # Wreckage Wickerfolk
+  { printing = "trk/246", in = ["Topdeck Setup"] },  # Lore, Positronic Provocateur
+  { printing = "acr/21", in = ["Tutor", "Topdeck Setup"] },  # Loyal Inventor
+  { printing = "dft/41", in = ["Protection"] },  # Diversion Unit
+  { printing = "tmt/40", in = ["Protection"] },  # Fugitive Droid
 ]
 
 [categories]
