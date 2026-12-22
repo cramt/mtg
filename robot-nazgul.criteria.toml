@@ -23,6 +23,12 @@
 # Nazgûl by turn 5 56% → 66%, Mycosynth or a tutor for it by turn 6 39% → 46%, engine or
 # tutor by turn 5 54% → 59%, Mishra on 3 38% → 38%, setup by turn 3 53% → 53% after
 # -Inherited Envelope +A.I.M. Synthoids (cutting Fellwar Stone instead put Mishra on 3 at 35%).
+# Then the look-at-top rework: -ETB surveil bodies -Foundry Inspector -Tribute Mage -Scroll of
+# Isildur -Saheeli Rai -Mirrorworks -Mind Stone, +Iron Lad +Zefram +Cemetery Illuminator
+# +Callous Deceiver +Medomai's Prophecy +Riverwise Augur +Jhoira +Vedalken Archmage
+# +The Antiquities War. Engine or tutor by turn 5 59% → 64%, Mishra on 3 38% → 35% (at the
+# bar: Mind Stone was the cheapest rock to lose, Fellwar Stone would have put it at 33%).
+# The scry-rewarding "setup by turn 3" bar became hand-to-top or look-at-top, 81%.
 # A "{U}{B}{R} by turn 3" bar was dropped: can_cast reads what's left after the
 # casting line spends the turn's mana on Mishra, so it only re-measured the cast.
 
@@ -56,9 +62,12 @@ at_least = 0.55
 require = [{ turn = 5, query = 'cat:"Cast From Top" or name:"Fabricate" or name:"Loyal Inventor" or name:"Tezzeret the Seeker" or name:"Tribute Mage"', min = 1 }]
 
 [[criterion]]
-name = "topdeck setup by turn 3"
-at_least = 0.52
-require = [{ turn = 3, query = 'cat:"Topdeck Setup"', min = 1 }]
+# Scry and surveil don't count: the engines already see the top and every Mishra trigger is a
+# free shuffle, so scry N is just "look at N". What counts is putting cards from hand on top
+# (Brainstone, Conch Horn, Scroll Rack) or seeing and using the top (cast-from-top, look-at-top).
+name = "hand-to-top or look-at-top by turn 3"
+at_least = 0.75
+require = [{ turn = 3, query = 'cat:"Topdeck Setup" or cat:"Topdeck Look" or cat:"Cast From Top"', min = 1 }]
 
 [[criterion]]
 name = "Mycosynth, Biotransference or an artifact tutor for Mycosynth by turn 6"
