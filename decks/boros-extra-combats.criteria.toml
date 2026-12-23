@@ -38,3 +38,7 @@ require = [{ turn = 3, query = 'cat:"Removal"', min = 1 }]
 name = "lands in opener"
 turn = 0
 query = "t:land"
+
+[[criterion]]
+name = "a team-untap/vigilance card (Armory, Rustler, Dromedary) by turn 5"
+require = [{ turn = 5, query = 'cat:"Vigilance"', min = 1 }]

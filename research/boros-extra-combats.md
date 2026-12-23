@@ -261,3 +261,12 @@ On-plan and rotation-proof:
 Raph & Leo ×4 crafted 2026-12-23; list in `decks/boros-extra-combats.deck.toml`.
 Still to craft at the time: Raph & Leo ×4 (rare, the blocker), plus uncommons (Stormbeacon Blade,
 Kirk, Commanding Officer, La'An) and Tactical Officer (common).
+
+## First list, revised (2026-12-23)
+
+Commons/uncommons are effectively free on Arena, so only rares/mythics constrain the list.
+The first cut had almost no vigilance, which left the second combat as Raph & Leo plus the
+two creatures it untaps. Fixed with **Alacrian Armory** ×2 (static team vigilance, survives
+rotation), **Rustler Rampage** ×2 (instant: untap the whole team after combat 1, OTJ so it
+rotates) and **Summoned Dromedary** ×2. Stormbeacon Blade up to 4; Harsh Annotation (2-mana
+instant hard removal, SOS) over Perilous Snare/Burst Lightning; Naked Time and Packbeasts out.
