@@ -296,3 +296,8 @@ owned too. A vigilant body by turn 4 in 93% of games.
 Rotation (2027-02-02) takes Agrus Kos, Aurelia, the Law Above and Get Lost. Planned
 swaps: Soaring Stoneglider, Kirk, Commanding Officer, Harsh Annotation, and Aurelia, the
 Warleader (one owned).
+
+Playtesting (2026-12-23): Stormbeacon Blade triggered once. Equip {2} plus three attackers
+only lines up on turns that were already winning. −3 Blade, +2 Voice of Victory (all four
+main: mobilize bodies every combat, and no counterspells or instant-speed removal on our
+turn), +1 Aurelia, the Law Above (fourth copy) as the card-draw slot.

@@ -4,14 +4,13 @@ cards = [
   { name = "Raph & Leo, Sibling Rivals", qty = 4, in = ["Extra Combat"] },
   { name = "Swiftblade Vindicator", qty = 4, in = ["Vigilance", "Threat"] },
   { name = "Kinscaer Sentry", qty = 4, in = ["Attack Trigger", "Threat"] },
-  { name = "Voice of Victory", qty = 2, in = ["Attack Trigger", "Protection"] },
+  { name = "Voice of Victory", qty = 4, in = ["Attack Trigger", "Protection"] },
   { name = "Lightning, Army of One", qty = 3, in = ["Threat"] },
   # MKM: Agrus Kos, Aurelia and Get Lost (LCI) rotate 2027-02-02. Replacements then:
   # Soaring Stoneglider, Kirk, Commanding Officer, Harsh Annotation, Aurelia, the Warleader.
   { name = "Agrus Kos, Spirit of Justice", qty = 4, in = ["Vigilance", "Removal", "Attack Trigger"] },
   { name = "Daredevil, Man Without Fear", qty = 2, in = ["Vigilance", "Card Advantage", "Attack Trigger"] },
-  { name = "Aurelia, the Law Above", qty = 3, in = ["Vigilance", "Card Advantage", "Threat"] },
-  { name = "Stormbeacon Blade", qty = 3, in = ["Card Advantage"] },
+  { name = "Aurelia, the Law Above", qty = 4, in = ["Vigilance", "Card Advantage", "Threat"] },
   { name = "Get Lost", qty = 3, in = ["Removal"] },
   { name = "Sear", qty = 2, in = ["Removal"] },
   { name = "Seam Rip", qty = 2, in = ["Removal"] },
@@ -23,13 +22,13 @@ cards = [
   { name = "Starting Town", in = ["Land"] },
   { name = "Mountain", qty = 5, in = ["Land"] },
   { name = "Plains", qty = 5, in = ["Land"] },
-  # Counters / UW spells: Voice shuts them off on our turn, Squelcher makes our spells uncounterable, Mindsparker taxes W/U spells.
-  { name = "Voice of Victory", qty = 2, in = ["Sideboard"] },
+  # Counters / UW spells: Squelcher makes our spells uncounterable, Mindsparker taxes W/U spells. (All 4 Voice are main.)
   { name = "Hexing Squelcher", qty = 2, in = ["Sideboard"] },
   { name = "Mindsparker", qty = 2, in = ["Sideboard"] },
   # Big black/green creatures and anything removal can't shrink.
   { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
-  { name = "Fiery Annihilation", in = ["Sideboard"] },
+  { name = "Fiery Annihilation", qty = 2, in = ["Sideboard"] },
+  { name = "Stasis Snare", in = ["Sideboard"] },
   { name = "Perilous Snare", qty = 2, in = ["Sideboard"] },
   # Go-wide aggro.
   { name = "Seam Rip", in = ["Sideboard"] },
