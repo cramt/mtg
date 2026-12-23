@@ -1,0 +1,38 @@
+name = "Boros Extra Combats"
+description = "Raph & Leo's second combat on a board of per-combat triggers. Owned on Arena (Rhystic 2026-12-19) + 4 rare WC for Raph & Leo + uncommon/common crafts. Rotation-proof past Nauctis. Design in research/boros-extra-combats.md."
+cards = [
+  { name = "Raph & Leo, Sibling Rivals", qty = 4, in = ["Extra Combat"] },
+  { name = "Kinscaer Sentry", qty = 4, in = ["Attack Trigger", "Threat"] },
+  { name = "Voice of Victory", qty = 4, in = ["Attack Trigger", "Protection"] },
+  { name = "Lightning, Army of One", qty = 3, in = ["Threat"] },
+  { name = "Kirk, Commanding Officer", qty = 3, in = ["Attack Trigger", "Card Advantage"] },
+  { name = "Tactical Officer", qty = 2, in = ["Attack Trigger"] },
+  { name = "Dalkovan Packbeasts", qty = 2, in = ["Attack Trigger"] },
+  { name = "Stormbeacon Blade", qty = 3, in = ["Card Advantage"] },
+  { name = "The Naked Time", qty = 2, in = ["Ramp", "Haste"] },
+  { name = "Burst Lightning", qty = 3, in = ["Removal"] },
+  { name = "Sear", qty = 2, in = ["Removal"] },
+  { name = "Seam Rip", qty = 2, in = ["Removal"] },
+  { name = "Perilous Snare", qty = 2, in = ["Removal"] },
+  { name = "Boros Charm", in = ["Removal", "Protection"] },
+  { name = "Sacred Foundry", qty = 4, in = ["Land"] },
+  { name = "Sunbillow Verge", qty = 4, in = ["Land"] },
+  { name = "Dalkovan Encampment", qty = 4, in = ["Land", "Attack Trigger"] },
+  { name = "Mountain", qty = 6, in = ["Land"] },
+  { name = "Plains", qty = 5, in = ["Land"] },
+  { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
+  { name = "Seam Rip", in = ["Sideboard"] },
+  { name = "Dalkovan Packbeasts", qty = 2, in = ["Sideboard"] },
+]
+
+[categories]
+"Attack Trigger" = {}
+"Card Advantage" = {}
+"Extra Combat" = {}
+Haste = {}
+Land = {}
+Protection = {}
+Ramp = {}
+Removal = {}
+Sideboard = { type = "sideboard" }
+Threat = {}
