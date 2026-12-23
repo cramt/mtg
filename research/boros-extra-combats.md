@@ -284,3 +284,15 @@ Stoneglider is the best Stormbeacon Blade carrier available.
 Aurelia, the Law Above is owned (Rhystic missed it). −2 Summoned Dromedary −1 Kirk,
 +3 Aurelia: vigilant, hasty flier that draws per combat with 3+ *declared* attackers, so two
 cards a turn with Raph & Leo. Rotates 2027-02-02; Aurelia, the Warleader is the replacement.
+
+## Rebuilt against the exact collection (2026-12-23)
+
+`arena-collection.toml` showed the Rhystic list had missed most of the original research
+picks: Agrus Kos ×4, Aurelia, the Law Above ×4, Swiftblade Vindicator ×4, Daredevil ×2.
+They're vigilant, so the second combat is the whole board again and the patch cards
+(Rustler Rampage, Soaring Stoneglider, Tactical Officer, Kirk) are out. Get Lost ×3 is
+owned too. A vigilant body by turn 4 in 93% of games.
+
+Rotation (2027-02-02) takes Agrus Kos, Aurelia, the Law Above and Get Lost. Planned
+swaps: Soaring Stoneglider, Kirk, Commanding Officer, Harsh Annotation, and Aurelia, the
+Warleader (one owned).

@@ -1,26 +1,27 @@
 name = "Boros Extra Combats"
-description = "Raph & Leo's second combat on a board of per-combat triggers. Owned on Arena (Rhystic 2026-12-19) + 4 rare WC for Raph & Leo + free uncommon/common crafts. Rotation-proof past Nauctis except Rustler Rampage and Aurelia, the Law Above. Design in research/boros-extra-combats.md."
+description = "Raph & Leo's second combat on a vigilant board of per-combat triggers. Rares/mythics from arena-collection.toml (exact, 2026-12-23), commons/uncommons are free. Agrus Kos, Aurelia and Get Lost rotate 2027-02-02. Design in research/boros-extra-combats.md."
 cards = [
   { name = "Raph & Leo, Sibling Rivals", qty = 4, in = ["Extra Combat"] },
+  { name = "Swiftblade Vindicator", qty = 4, in = ["Vigilance", "Threat"] },
   { name = "Kinscaer Sentry", qty = 4, in = ["Attack Trigger", "Threat"] },
-  { name = "Voice of Victory", qty = 4, in = ["Attack Trigger", "Protection"] },
+  { name = "Voice of Victory", qty = 2, in = ["Attack Trigger", "Protection"] },
   { name = "Lightning, Army of One", qty = 3, in = ["Threat"] },
-  { name = "Kirk, Commanding Officer", qty = 2, in = ["Attack Trigger", "Card Advantage"] },
-  # MKM, rotates 2027-02-02; Aurelia, the Warleader (mythic, FDN) is the replacement.
+  # MKM: Agrus Kos, Aurelia and Get Lost (LCI) rotate 2027-02-02. Replacements then:
+  # Soaring Stoneglider, Kirk, Commanding Officer, Harsh Annotation, Aurelia, the Warleader.
+  { name = "Agrus Kos, Spirit of Justice", qty = 4, in = ["Vigilance", "Removal", "Attack Trigger"] },
+  { name = "Daredevil, Man Without Fear", qty = 2, in = ["Vigilance", "Card Advantage", "Attack Trigger"] },
   { name = "Aurelia, the Law Above", qty = 3, in = ["Vigilance", "Card Advantage", "Threat"] },
-  { name = "Stormbeacon Blade", qty = 4, in = ["Card Advantage"] },
-  { name = "Soaring Stoneglider", qty = 2, in = ["Vigilance", "Threat"] },
-  # Rotates 2027-02-02 (OTJ); replace with a 3rd Stoneglider then.
-  { name = "Rustler Rampage", qty = 2, in = ["Vigilance", "Protection"] },
-  { name = "Tactical Officer", qty = 2, in = ["Attack Trigger"] },
+  { name = "Stormbeacon Blade", qty = 3, in = ["Card Advantage"] },
+  { name = "Get Lost", qty = 3, in = ["Removal"] },
   { name = "Sear", qty = 2, in = ["Removal"] },
-  { name = "Harsh Annotation", qty = 2, in = ["Removal"] },
   { name = "Seam Rip", qty = 2, in = ["Removal"] },
   { name = "Boros Charm", in = ["Removal", "Protection"] },
   { name = "Sacred Foundry", qty = 4, in = ["Land"] },
   { name = "Sunbillow Verge", qty = 4, in = ["Land"] },
-  { name = "Dalkovan Encampment", qty = 4, in = ["Land", "Attack Trigger"] },
-  { name = "Mountain", qty = 6, in = ["Land"] },
+  { name = "Sundown Pass", qty = 2, in = ["Land"] },
+  { name = "Dalkovan Encampment", qty = 2, in = ["Land", "Attack Trigger"] },
+  { name = "Starting Town", in = ["Land"] },
+  { name = "Mountain", qty = 5, in = ["Land"] },
   { name = "Plains", qty = 5, in = ["Land"] },
   { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
   { name = "Perilous Snare", qty = 2, in = ["Sideboard"] },

@@ -8,7 +8,7 @@ bottom = ['t:land', 'mv>=3']
 
 # Shocking is the pilot's call; on curve we pay the 2.
 [assume]
-untapped = ['name:"Sacred Foundry"']
+untapped = ['name:"Sacred Foundry"', 'name:"Starting Town"']
 
 [[criterion]]
 name = "1W (Kinscaer/Voice) castable on turn 2"
@@ -16,7 +16,7 @@ at_least = 0.80
 require = [{ turn = 2, can_cast = "{1}{W}" }]
 
 [[criterion]]
-name = "1RW (Lightning/Kirk) castable on turn 3"
+name = "1RW (Lightning) castable on turn 3"
 at_least = 0.75
 require = [{ turn = 3, can_cast = "{1}{R}{W}" }]
 
@@ -40,5 +40,11 @@ turn = 0
 query = "t:land"
 
 [[criterion]]
-name = "a team-untap/vigilance card (Stoneglider, Rustler, Aurelia) by turn 5"
-require = [{ turn = 5, query = 'cat:"Vigilance"', min = 1 }]
+name = "a vigilant body (Swiftblade, Agrus, Daredevil, Aurelia) by turn 4"
+require = [{ turn = 4, query = 'cat:"Vigilance"', min = 1 }]
+
+[[criterion]]
+# Capped by hitting 4 lands at all: 23 of 60 seeing ~10 cards is ~62% for 4+ lands.
+name = "2RW (Agrus/Daredevil) castable on turn 4"
+at_least = 0.55
+require = [{ turn = 4, can_cast = "{2}{R}{W}" }]
