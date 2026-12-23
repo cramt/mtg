@@ -23,9 +23,22 @@ cards = [
   { name = "Starting Town", in = ["Land"] },
   { name = "Mountain", qty = 5, in = ["Land"] },
   { name = "Plains", qty = 5, in = ["Land"] },
+  # Counters / UW spells: Voice shuts them off on our turn, Squelcher makes our spells uncounterable, Mindsparker taxes W/U spells.
+  { name = "Voice of Victory", qty = 2, in = ["Sideboard"] },
+  { name = "Hexing Squelcher", qty = 2, in = ["Sideboard"] },
+  { name = "Mindsparker", qty = 2, in = ["Sideboard"] },
+  # Big black/green creatures and anything removal can't shrink.
   { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
+  { name = "Fiery Annihilation", in = ["Sideboard"] },
   { name = "Perilous Snare", qty = 2, in = ["Sideboard"] },
+  # Go-wide aggro.
   { name = "Seam Rip", in = ["Sideboard"] },
+  # Sweepers: indestructible mode.
+  { name = "Boros Charm", in = ["Sideboard"] },
+  # Graveyard decks.
+  { name = "Soul-Guide Lantern", in = ["Sideboard"] },
+  # Artifact/enchantment decks: a body that sacrifices to destroy one.
+  { name = "Kirk, Commanding Officer", in = ["Sideboard"] },
 ]
 
 [categories]
