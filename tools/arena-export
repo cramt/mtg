@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Arena import text for a .deck.toml: main deck + Sideboard only (Maybeboard stays out).
+# usage: tools/arena-export decks/<slug>.deck.toml [| wl-copy]
+set -euo pipefail
+P=$(gauntlet parse "$1")
+echo Deck
+jq -r '.[]|select(.outside|not)|"\(.qty) \(.name)"' <<<"$P"
+echo
+echo Sideboard
+jq -r '.[]|select(.outside and .category=="Sideboard")|"\(.qty) \(.name)"' <<<"$P"

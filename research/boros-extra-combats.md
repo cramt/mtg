@@ -306,3 +306,13 @@ turn), +1 Aurelia, the Law Above (fourth copy) as the card-draw slot.
 vigilant one-drop attacks in both combats and turns on Aurelia's and Kinscaer's attacker
 counts by turn 3. It was in the owned-rares list at the rebuild and got skipped because
 that pass looked at two-drops and up.
+
+## Maybeboard (2026-12-23)
+
+Every card considered for the deck lives in the deck file's Maybeboard, each with a comment
+on why it isn't in. That's the single place for "what about X". `tools/arena-export` prints
+the Arena import (main deck and sideboard, never the maybeboard).
+
+Watch list from it: **Full Throttle** (own 1; four combats with Raph & Leo) as top end,
+**Painter's Studio** as rotating card advantage, and post-rotation **Soaring Stoneglider**,
+**Harsh Annotation** and **Aurelia, the Warleader**.

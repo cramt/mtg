@@ -38,6 +38,112 @@ cards = [
   { name = "Soul-Guide Lantern", in = ["Sideboard"] },
   # Artifact/enchantment decks: a body that sacrifices to destroy one.
   { name = "Kirk, Commanding Officer", in = ["Sideboard"] },
+  # ── Maybeboard: everything considered, and why it isn't in. ──
+  # (R) = rotates 2027-02-02 (WOE/LCI/MKM/OTJ/BIG/BLB/DSK). Owned counts from arena-collection.toml;
+  # commons/uncommons are free to craft, unowned rares/mythics cost wildcards we don't have.
+
+  # Finishers / more combats
+  # Full Throttle (own 1): 6-mana sorcery, two more combats and untaps everything that attacked. With Raph & Leo that's four combats. The best top end we own, but it's a do-nothing card in hand until turn 6.
+  { name = "Full Throttle", in = ["Maybeboard"] },
+  # Aurelia, the Warleader (own 1, mythic): untaps the team and adds a combat, FDN so it survives rotation. Six mana and RRWW. It replaces Aurelia, the Law Above at rotation; need wildcards for more copies.
+  { name = "Aurelia, the Warleader", in = ["Maybeboard"] },
+  # Unswerving Sloth (own 1): saddled, untaps all creatures on attack, but no extra combat. Saddle 4 taps the bodies we want attacking.
+  { name = "Unswerving Sloth", in = ["Maybeboard"] },
+
+  # Vigilance / untap patches (redundant now the vigilant bodies are owned)
+  # Rustler Rampage (own 2, R): instant, untaps the whole team between combats. Good, but the vigilant creatures do it for free and it's OTJ.
+  { name = "Rustler Rampage", in = ["Maybeboard"] },
+  # Soaring Stoneglider (own 4): 4/3 flying vigilance for 3 (+ exile two from yard or {1}{W}). The first post-rotation replacement for Agrus/Aurelia.
+  { name = "Soaring Stoneglider", in = ["Maybeboard"] },
+  # Alacrian Armory (own 2): static team vigilance, but a 4-drop that never attacks, and Voice/Kinscaer bodies enter tapped and attacking anyway.
+  { name = "Alacrian Armory", in = ["Maybeboard"] },
+  # Summoned Dromedary (own 2): vigilant 4/3 that recurs itself. Outclassed by Aurelia at 4-5 mana.
+  { name = "Summoned Dromedary", in = ["Maybeboard"] },
+  # Seedglaive Mentor (own 4, R): 3/2 vigilance haste, valiant triggers off Raph & Leo's untap. Fine, but the 3-slot is Raph & Leo and Lightning.
+  { name = "Seedglaive Mentor", in = ["Maybeboard"] },
+  # Shrike Force (uncommon, R): 1/3 flying double strike vigilance. Low power for a 3-drop; a decent Blade carrier if Blade ever comes back.
+  { name = "Shrike Force", in = ["Maybeboard"] },
+  # Linden, the Steadfast Queen (own 4): 3/3 vigilance, lifegain per white attacker. WWW on turn 3 needs ~23 white sources; we run 18.
+  { name = "Linden, the Steadfast Queen", in = ["Maybeboard"] },
+  # Dog Walker (common, R): RW 3/1 vigilance. Fine 2-drop, but the 2-slot is full.
+  { name = "Dog Walker", in = ["Maybeboard"] },
+
+  # Per-combat card advantage
+  # Stormbeacon Blade (own 4): draws when 3+ attack. Was main; triggered once in play. Equip {2} plus three attackers only lines up on turns already won.
+  { name = "Stormbeacon Blade", in = ["Maybeboard"] },
+  # Kirk, Commanding Officer (own 3): impulse at 8+ power, but "play it this turn" with no main phase between combats. Kept as the sideboard artifact/enchantment answer.
+  { name = "Kirk, Commanding Officer", in = ["Maybeboard"] },
+  # Painter's Studio (uncommon, R): two cards until end of next turn (dodges the timing trap) + attackers +1/+0 per combat. Real card advantage, rotates.
+  { name = "Painter's Studio // Defaced Gallery", in = ["Maybeboard"] },
+  # Meddling Youths (uncommon, R): Clue per combat with 3+ attackers. 5 mana, competes with Aurelia, who draws without paying 2 per Clue.
+  { name = "Meddling Youths", in = ["Maybeboard"] },
+  # Bruse Tarl (rare, not owned, R): impulse until next turn + Ox tokens. Would be great; no rare wildcards and it rotates.
+  { name = "Bruse Tarl, Roving Rancher", in = ["Maybeboard"] },
+  # Araña, Heart of the Spider (rare, not owned): counter per combat + impulse on modified damage. Survives rotation; a wildcard target.
+  { name = "Araña, Heart of the Spider", in = ["Maybeboard"] },
+
+  # Per-combat payoffs
+  # Leader's Talent (own 3): +1/+1 counter per combat. Doesn't attack or draw; a payoff without being a body.
+  { name = "Leader's Talent", in = ["Maybeboard"] },
+  # Anim Pakal (rare, not owned, R): Gnomes per combat, scaling. The best payoff found; not owned and rotates.
+  { name = "Anim Pakal, Thousandth Moon", in = ["Maybeboard"] },
+  # Warren Warleader (mythic, not owned, R): token or anthem per combat. Not owned, rotates.
+  { name = "Warren Warleader", in = ["Maybeboard"] },
+  # Tactical Officer (own 4): untaps itself at 8+ power. Was main as a 2-drop; Lightstall and Voice are better.
+  { name = "Tactical Officer", in = ["Maybeboard"] },
+  # Kavaron Harrier (own 2): pay {2} per attack for an attacking 2/2. Not vigilant and eats 4-drop mana.
+  { name = "Kavaron Harrier", in = ["Maybeboard"] },
+  # Momo, Playful Pet (own 1): 1/1 flying vigilance one-drop. Lightstall hits harder.
+  { name = "Momo, Playful Pet", in = ["Maybeboard"] },
+  # Seasoned Warrenguard (uncommon, R): +2/+0 attacking with a token. Not vigilant.
+  { name = "Seasoned Warrenguard", in = ["Maybeboard"] },
+  # Worf, Honor-Bound Warrior (own 4): doubles its power at 8+. A 1/1 for 2 until it isn't.
+  { name = "Worf, Honor-Bound Warrior", in = ["Maybeboard"] },
+  # Hologram Janeway / Una Chin-Riley / La'An (owned): Star Trek 8-power triggers. Each is fine alone; the package needs density we'd rather spend on vigilance.
+  { name = "Hologram Janeway", in = ["Maybeboard"] },
+  { name = "Una Chin-Riley, Number One", in = ["Maybeboard"] },
+  { name = "La'An Noonien-Singh, Security", in = ["Maybeboard"] },
+  # Karlov Watchdog / Lionheart Glimmer / War Effort / Razorkin Hordecaller: team pump or a token per combat at 4-5 mana. Worse rates than Agrus and Aurelia.
+  { name = "Karlov Watchdog", in = ["Maybeboard"] },
+  { name = "Lionheart Glimmer", in = ["Maybeboard"] },
+  { name = "War Effort", in = ["Maybeboard"] },
+  { name = "Razorkin Hordecaller", in = ["Maybeboard"] },
+  # Dalkovan Packbeasts (own 4): mobilize 3 per combat, but each combat's tokens are fresh 1/1s. Doesn't scale with extra combats.
+  { name = "Dalkovan Packbeasts", in = ["Maybeboard"] },
+  # Captain America, Wings of Freedom (own 2): flying first strike, pumps other Heroes. Only Daredevil is a Hero here.
+  { name = "Captain America, Wings of Freedom", in = ["Maybeboard"] },
+  # Quicksilver, Brash Blur (own 2): free from the opening hand, haste. A 1/1 that only matters in the opener.
+  { name = "Quicksilver, Brash Blur", in = ["Maybeboard"] },
+
+  # Tempo
+  # The Naked Time (own 4): haste for the turn-3 Raph & Leo (two combats the turn it lands), chapter III is mana-neutral. Costs a card in a grindy deck.
+  { name = "The Naked Time", in = ["Maybeboard"] },
+
+  # Removal
+  # Harsh Annotation (own 2): 2-mana instant, destroy any creature. Replaces Get Lost at rotation.
+  { name = "Harsh Annotation", in = ["Maybeboard"] },
+  # Prophesied End (own 1): 2-mana instant destroy; they draw if it wasn't attacking. Worse than Harsh Annotation on our turn.
+  { name = "Prophesied End", in = ["Maybeboard"] },
+  # Lightning Helix (own 4, R): 3 damage + 3 life at instant speed. Good; rotates (MKM).
+  { name = "Lightning Helix", in = ["Maybeboard"] },
+  # Burst Lightning (own 5): 1-mana 2 damage, 4 kicked. Too small for midrange threats.
+  { name = "Burst Lightning", in = ["Maybeboard"] },
+  # Molten Note (uncommon): X damage + untap all, but a sorcery, so the untap never makes a combat.
+  { name = "Molten Note", in = ["Maybeboard"] },
+
+  # Delirium (decided against, see research)
+  # Fear of Missing Out (own 4, R): extra combat with delirium. Boros reaches delirium on turn 4-5 at best, with weak enablers.
+  { name = "Fear of Missing Out", in = ["Maybeboard"] },
+  # Cool but Rude (own 4): loot per combat, 2 damage per discard at level 2. A delirium enabler; without delirium it's a rummager, not card advantage.
+  { name = "Cool but Rude", in = ["Maybeboard"] },
+  # Inti (rare, not owned, R): discard on attack for counters. Delirium enabler.
+  { name = "Inti, Seneschal of the Sun", in = ["Maybeboard"] },
+  # Great Train Heist (rare, not owned, R): instant untap-all + combat. Not owned.
+  { name = "Great Train Heist", in = ["Maybeboard"] },
+
+  # Lands
+  # Temple of Triumph (own 4): scry tapland. Tapped lands cost the turn-2 Kinscaer/Voice; untapped duals first.
+  { name = "Temple of Triumph", in = ["Maybeboard"] },
 ]
 
 [categories]
@@ -47,6 +153,7 @@ cards = [
 Land = {}
 Protection = {}
 Removal = {}
+Maybeboard = { type = "maybeboard" }
 Sideboard = { type = "sideboard" }
 Threat = {}
 Vigilance = {}
