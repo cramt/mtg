@@ -233,6 +233,8 @@ to rebuild around:
 
 ## Already owned on Arena (Rhystic Tracker, 2026-12-19, lower bound)
 
+Superseded 2026-12-23 by `arena-collection.toml`, the exact collection read from client memory.
+
 Rhystic only sees cards from submitted decks and draws, so absence ≠ not owned.
 Wildcards at the time: 0 rare, 5 mythic, 123 uncommon, 325 common.
 
