@@ -2,6 +2,7 @@ name = "Boros Extra Combats"
 description = "Raph & Leo's second combat on a vigilant board of per-combat triggers. Rares/mythics from arena-collection.toml (exact, 2026-12-23), commons/uncommons are free. Agrus Kos, Aurelia and Get Lost rotate 2027-02-02. Design in research/boros-extra-combats.md."
 cards = [
   { name = "Raph & Leo, Sibling Rivals", qty = 4, in = ["Extra Combat"] },
+  { name = "Lightstall Inquisitor", qty = 2, in = ["Vigilance", "Attack Trigger"] },
   { name = "Swiftblade Vindicator", qty = 4, in = ["Vigilance", "Threat"] },
   { name = "Kinscaer Sentry", qty = 4, in = ["Attack Trigger", "Threat"] },
   { name = "Voice of Victory", qty = 4, in = ["Attack Trigger", "Protection"] },
@@ -13,8 +14,7 @@ cards = [
   { name = "Aurelia, the Law Above", qty = 4, in = ["Vigilance", "Card Advantage", "Threat"] },
   { name = "Get Lost", qty = 3, in = ["Removal"] },
   { name = "Sear", qty = 2, in = ["Removal"] },
-  { name = "Seam Rip", qty = 2, in = ["Removal"] },
-  { name = "Boros Charm", in = ["Removal", "Protection"] },
+  { name = "Seam Rip", in = ["Removal"] },
   { name = "Sacred Foundry", qty = 4, in = ["Land"] },
   { name = "Sunbillow Verge", qty = 4, in = ["Land"] },
   { name = "Sundown Pass", qty = 2, in = ["Land"] },

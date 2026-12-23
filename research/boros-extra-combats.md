@@ -301,3 +301,8 @@ Playtesting (2026-12-23): Stormbeacon Blade triggered once. Equip {2} plus three
 only lines up on turns that were already winning. −3 Blade, +2 Voice of Victory (all four
 main: mobilize bodies every combat, and no counterspells or instant-speed removal on our
 turn), +1 Aurelia, the Law Above (fourth copy) as the card-draw slot.
+
++2 Lightstall Inquisitor ({W} 2/1 vigilance, owned) for −1 Boros Charm −1 Seam Rip. A
+vigilant one-drop attacks in both combats and turns on Aurelia's and Kinscaer's attacker
+counts by turn 3. It was in the owned-rares list at the rebuild and got skipped because
+that pass looked at two-drops and up.
