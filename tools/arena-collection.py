@@ -51,6 +51,7 @@ def main(coll_path, db_path):
         print(f"warning: {missing} grpIds not in the card database", file=sys.stderr)
 
     out = ["# Arena collection, read from client memory by tools/arena-collection.py. Do not edit by hand.",
+           "# qty sums every printing (styles and reprints included), so it can exceed 4; a deck can use min(qty, 4).",
            "cards = ["]
     for name in sorted(by_name, key=str.lower):
         e = by_name[name]

@@ -1,4 +1,5 @@
 # Arena collection, read from client memory by tools/arena-collection.py. Do not edit by hand.
+# qty sums every printing (styles and reprints included), so it can exceed 4; a deck can use min(qty, 4).
 cards = [
   { name = "+2 Mace", qty = 3, rarity = "common", sets = ["AFR"] },
   { name = "70,000 Light-Years from Home", qty = 2, rarity = "uncommon", sets = ["TRK"] },
