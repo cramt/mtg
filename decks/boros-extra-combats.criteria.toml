@@ -40,5 +40,5 @@ turn = 0
 query = "t:land"
 
 [[criterion]]
-name = "a team-untap/vigilance card (Stoneglider, Rustler, Dromedary) by turn 5"
+name = "a team-untap/vigilance card (Stoneglider, Rustler, Aurelia) by turn 5"
 require = [{ turn = 5, query = 'cat:"Vigilance"', min = 1 }]

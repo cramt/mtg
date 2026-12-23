@@ -238,6 +238,7 @@ Wildcards at the time: 0 rare, 5 mythic, 123 uncommon, 325 common.
 
 On-plan and rotation-proof:
 
+- **Aurelia, the Law Above** (owned, missed by Rhystic; rotates)
 - **The Naked Time ×4**
 - **Lightning, Army of One ×3** ({1}{R}{W} 3/2 first strike, trample, lifelink).
   Stagger: after it deals combat damage to a player, damage to that player and
@@ -277,3 +278,7 @@ permanent that doesn't attack, half its text is blank here, and its vigilance do
 attackers this deck makes the most of: Voice's mobilize tokens and Kinscaer's cheated
 creatures enter tapped and attacking anyway. Vigilance belongs on bodies that swing, and
 Stoneglider is the best Stormbeacon Blade carrier available.
+
+Aurelia, the Law Above is owned (Rhystic missed it). −2 Summoned Dromedary −1 Kirk,
++3 Aurelia: vigilant, hasty flier that draws per combat with 3+ *declared* attackers, so two
+cards a turn with Raph & Leo. Rotates 2027-02-02; Aurelia, the Warleader is the replacement.

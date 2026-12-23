@@ -1,15 +1,16 @@
 name = "Boros Extra Combats"
-description = "Raph & Leo's second combat on a board of per-combat triggers. Owned on Arena (Rhystic 2026-12-19) + 4 rare WC for Raph & Leo + free uncommon/common crafts. Rotation-proof past Nauctis except Rustler Rampage. Design in research/boros-extra-combats.md."
+description = "Raph & Leo's second combat on a board of per-combat triggers. Owned on Arena (Rhystic 2026-12-19) + 4 rare WC for Raph & Leo + free uncommon/common crafts. Rotation-proof past Nauctis except Rustler Rampage and Aurelia, the Law Above. Design in research/boros-extra-combats.md."
 cards = [
   { name = "Raph & Leo, Sibling Rivals", qty = 4, in = ["Extra Combat"] },
   { name = "Kinscaer Sentry", qty = 4, in = ["Attack Trigger", "Threat"] },
   { name = "Voice of Victory", qty = 4, in = ["Attack Trigger", "Protection"] },
   { name = "Lightning, Army of One", qty = 3, in = ["Threat"] },
-  { name = "Kirk, Commanding Officer", qty = 3, in = ["Attack Trigger", "Card Advantage"] },
-  { name = "Summoned Dromedary", qty = 2, in = ["Vigilance", "Threat"] },
+  { name = "Kirk, Commanding Officer", qty = 2, in = ["Attack Trigger", "Card Advantage"] },
+  # MKM, rotates 2027-02-02; Aurelia, the Warleader (mythic, FDN) is the replacement.
+  { name = "Aurelia, the Law Above", qty = 3, in = ["Vigilance", "Card Advantage", "Threat"] },
   { name = "Stormbeacon Blade", qty = 4, in = ["Card Advantage"] },
   { name = "Soaring Stoneglider", qty = 2, in = ["Vigilance", "Threat"] },
-  # Rotates 2027-02-02 (OTJ); replace with a 3rd Stoneglider or Dromedary then.
+  # Rotates 2027-02-02 (OTJ); replace with a 3rd Stoneglider then.
   { name = "Rustler Rampage", qty = 2, in = ["Vigilance", "Protection"] },
   { name = "Tactical Officer", qty = 2, in = ["Attack Trigger"] },
   { name = "Sear", qty = 2, in = ["Removal"] },
