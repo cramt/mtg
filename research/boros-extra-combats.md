@@ -270,3 +270,10 @@ two creatures it untaps. Fixed with **Alacrian Armory** ×2 (static team vigilan
 rotation), **Rustler Rampage** ×2 (instant: untap the whole team after combat 1, OTJ so it
 rotates) and **Summoned Dromedary** ×2. Stormbeacon Blade up to 4; Harsh Annotation (2-mana
 instant hard removal, SOS) over Perilous Snare/Burst Lightning; Naked Time and Packbeasts out.
+
+Alacrian Armory out again (same day) for **Soaring Stoneglider** ×2 ({2}{W} 4/3 flying,
+vigilance; extra cost: exile two cards from your graveyard or pay {1}{W}). Armory is a 4-mana
+permanent that doesn't attack, half its text is blank here, and its vigilance doesn't touch the
+attackers this deck makes the most of: Voice's mobilize tokens and Kinscaer's cheated
+creatures enter tapped and attacking anyway. Vigilance belongs on bodies that swing, and
+Stoneglider is the best Stormbeacon Blade carrier available.

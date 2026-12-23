@@ -8,8 +8,8 @@ cards = [
   { name = "Kirk, Commanding Officer", qty = 3, in = ["Attack Trigger", "Card Advantage"] },
   { name = "Summoned Dromedary", qty = 2, in = ["Vigilance", "Threat"] },
   { name = "Stormbeacon Blade", qty = 4, in = ["Card Advantage"] },
-  { name = "Alacrian Armory", qty = 2, in = ["Vigilance"] },
-  # Rotates 2027-02-02 (OTJ); replace with a 3rd Armory or Dromedary then.
+  { name = "Soaring Stoneglider", qty = 2, in = ["Vigilance", "Threat"] },
+  # Rotates 2027-02-02 (OTJ); replace with a 3rd Stoneglider or Dromedary then.
   { name = "Rustler Rampage", qty = 2, in = ["Vigilance", "Protection"] },
   { name = "Tactical Officer", qty = 2, in = ["Attack Trigger"] },
   { name = "Sear", qty = 2, in = ["Removal"] },
