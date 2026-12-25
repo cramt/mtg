@@ -305,7 +305,7 @@ cards = [
   { printing = "ths/38", at = "stables" },  # Annul
   { printing = "ktk/57", qty = 2, at = "stables" },  # Taigam's Scheming
   { printing = "ktk/59", at = "stables" },  # Treasure Cruise
-  { printing = "sos/47", at = "blue bulk" },  # Essence Scatter
+  { printing = "sos/47", qty = 2, at = "blue bulk" },  # Essence Scatter
   { printing = "m19/47", qty = 2, at = "blue bulk" },  # Bone to Ash
   { printing = "thb/47", qty = 8, at = "stables" },  # Deny the Divine
   { printing = "rix/47", at = "blue bulk" },  # River Darter
@@ -369,7 +369,7 @@ cards = [
   { printing = "kld/36", at = "blue bulk" },  # Aether Meltdown
   { printing = "thb/46", at = "blue bulk" },  # Chain to Memory
   { printing = "m10/70", at = "stables" },  # Serpent of the Endless Sea
-  { printing = "sos/66", at = "blue bulk" },  # Run Behind
+  { printing = "sos/66", qty = 2, at = "blue bulk" },  # Run Behind
   { printing = "sos/64", at = "blue bulk" },  # Procrastinate
   { printing = "sos/51", at = "blue bulk" },  # Fractalize
   { printing = "hob/51", qty = 2, at = "stables" },  # Plunder the Trollshaws
@@ -1167,6 +1167,14 @@ cards = [
   { printing = "msh/7", at = "white bulk" },  # Borough Backup
   { printing = "msh/40", at = "white bulk" },  # Wakandan Drone Flock
   { printing = "msh/1", at = "stables" },  # Agent 13, Sharon Carter
+  { printing = "ecl/53", at = "blue bulk" },  # Gravelgill Scoundrel
+  { printing = "sos/61", at = "blue bulk" },  # Muse's Encouragement
+  { printing = "sos/40", at = "blue bulk" },  # Campus Composer // Aqueous Aria
+  { printing = "sos/38", at = "blue bulk" },  # Banishing Betrayal
+  { printing = "fin/68", at = "blue bulk" },  # Retrieve the Esper
+  { printing = "hob/35", at = "blue bulk" },  # Confusticate and Bebother
+  { printing = "msh/46", at = "blue bulk" },  # Atlantis Attacks
+  { printing = "msh/54", at = "blue bulk" },  # Frozen in Ice
 ]
 
 [places]
