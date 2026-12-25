@@ -1143,6 +1143,7 @@ cards = [
   { printing = "fin/234", at = "bulk multicolor" },  # Locke Cole
   { printing = "hob/120", at = "stables" },  # Beorn's Hospitality
   { printing = "msh/59", at = "stables" },  # Iron Lad, Diverging Destiny
+  { printing = "msh/98", at = "stables" },  # Grim Reaper, Lethal Legionnaire
 ]
 
 [places]
