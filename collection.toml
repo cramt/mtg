@@ -505,7 +505,7 @@ cards = [
   { printing = "grn/22", at = "white bulk" },  # Parhelion Patrol
   { printing = "mbs/2", at = "stables" },  # Ardent Recruit
   { printing = "sos/28", at = "stables" },  # Rapier Wit
-  { printing = "sos/11", at = "white bulk" },  # Eager Glyphmage
+  { printing = "sos/11", qty = 2, at = "white bulk" },  # Eager Glyphmage
   { printing = "sos/10", at = "stables" },  # Dig Site Inventory
   { printing = "sos/36", at = "white bulk" },  # Stone Docent
   { printing = "sos/14", at = "stables" },  # Ennis, Debate Moderator
@@ -1158,6 +1158,9 @@ cards = [
   { printing = "sos/347", at = "sleaved stables" },  # Cauldron of Essence
   { printing = "sos/354", at = "stables" },  # Nita, Forum Conciliator
   { printing = "ecl/38", at = "white bulk" },  # Thoughtweft Imbuer
+  { printing = "ecl/40", at = "white bulk" },  # Tributary Vaulter
+  { printing = "sos/22", at = "white bulk" },  # Interjection
+  { printing = "sos/28", at = "white bulk" },  # Rapier Wit
 ]
 
 [places]
