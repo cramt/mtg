@@ -1106,6 +1106,9 @@ cards = [
   { printing = "sos/151", at = "green bulk" },  # Hungry Graffalon
   { printing = "fin/202", at = "green bulk" },  # Summon: Fat Chocobo
   { printing = "hob/125", at = "green bulk" },  # Galion, Elvenking's Butler
+  { printing = "msh/189", at = "green bulk" },  # Super Strength
+  { printing = "msh/176", at = "green bulk" },  # Mister Hyde, Monster Within
+  { printing = "hob/128", at = "green bulk" },  # Little Bear
 ]
 
 [places]
