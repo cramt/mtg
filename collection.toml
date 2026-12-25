@@ -129,7 +129,7 @@ cards = [
   { printing = "m20/237", qty = 2, at = "colorless bulk" },  # Salvager of Ruin
   { printing = "grn/234", qty = 2, at = "colorless bulk" },  # Dimir Locket
   { printing = "aer/156", at = "colorless bulk" },  # Implement of Examination
-  { printing = "sos/250", at = "colorless bulk" },  # Page, Loose Leaf
+  { printing = "sos/250", qty = 2, at = "colorless bulk" },  # Page, Loose Leaf
   { printing = "sos/249", at = "colorless bulk" },  # Mage Tower Referee
   { printing = "sos/3", at = "colorless bulk" },  # Sundering Archaic
   { printing = "ktk/225", at = "colorless bulk" },  # Sultai Banner
@@ -1155,7 +1155,6 @@ cards = [
   { printing = "sos/114", at = "red bulk" },  # Expressive Firedancer
   { printing = "sos/161", at = "stables" },  # Snarl Song
   { printing = "sos/167", at = "green bulk" },  # Wild Hypothesis
-  { printing = "sos/250", at = "stables" },  # Page, Loose Leaf
 ]
 
 [places]
