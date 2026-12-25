@@ -1121,6 +1121,8 @@ cards = [
   { printing = "sos/23" },  # Joined Researchers // Secret Rendezvous
   { printing = "soc/57" },  # Turbulent Springs
   { printing = "sos/264" },  # Sundown Pass
+  { printing = "soa/5" },  # Helping Hand
+  { printing = "sos/234" },  # Stirring Honormancer
 ]
 
 [places]
