@@ -1153,6 +1153,7 @@ cards = [
   { printing = "soa/24", at = "sleaved stables" },  # Stock Up
   { printing = "sos/108", at = "red bulk" },  # Artistic Process
   { printing = "sos/114", at = "red bulk" },  # Expressive Firedancer
+  { printing = "sos/161", at = "stables" },  # Snarl Song
 ]
 
 [places]
