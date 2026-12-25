@@ -1113,7 +1113,9 @@ cards = [
   { printing = "ecl/244", at = "sleaved stables" },  # Sygg's Command
   { printing = "ecl/83", at = "stables" },  # Wanderwine Farewell
   { printing = "ecl/194", at = "stables" },  # Shimmerwilds Growth
-  { printing = "soa/8" },  # Repel Calamity
+  { printing = "soa/8", at = "white bulk" },  # Repel Calamity
+  { printing = "sos/111" },  # Choreographed Sparks
+  { printing = "sos/239" },  # Traumatic Critique
 ]
 
 [places]
