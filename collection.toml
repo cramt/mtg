@@ -1123,7 +1123,8 @@ cards = [
   { printing = "sos/234", at = "bulk multicolor" },  # Stirring Honormancer
   { printing = "soa/184", at = "sleaved stables" },  # Knockout Maneuver
   { printing = "sos/198", at = "bulk multicolor" },  # Kirol, History Buff // Pack a Punch
-  { printing = "sos/188" },  # Fix What's Broken
+  { printing = "soa/125", at = "sleaved stables" },  # Veil of Summer
+  { printing = "sos/188", at = "sleaved stables" },  # Fix What's Broken
 ]
 
 [places]
