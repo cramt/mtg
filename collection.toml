@@ -255,7 +255,7 @@ cards = [
   { printing = "hob/179", at = "stables" },  # Thrór's Map
   { printing = "hob/215", at = "stables" },  # Bofur, Reliable Guardian // Concerted Care
   { printing = "hob/166", at = "stables" },  # Thranduil, Sindarin Liege // Silvan Rally
-  { printing = "hob/87", at = "stables" },  # Balin, Loremaster
+  { printing = "hob/87", qty = 2, at = "stables" },  # Balin, Loremaster
   { printing = "hob/104", at = "stables" },  # The Misty Mountains Cold
   { printing = "hob/164", at = "sleaved stables" },  # Smaug, Wicked Worm
   { printing = "clb/30", at = "sleaved stables" },  # Lae'zel's Acrobatics
@@ -295,7 +295,7 @@ cards = [
   { printing = "clb/88", at = "blue bulk" },  # Pseudodragon Familiar
   { printing = "tdm/36", at = "blue bulk" },  # Agent of Kotis
   { printing = "tdm/53", at = "blue bulk" },  # Ringing Strike Mastery
-  { printing = "hob/50", at = "stables" },  # Old Fat Spider Can't See Me
+  { printing = "hob/50", qty = 2, at = "stables" },  # Old Fat Spider Can't See Me
   { printing = "clb/381", at = "stables" },  # Alora, Merry Thief
   { printing = "clb/92", at = "stables" },  # Run Away Together
   { printing = "clb/80", at = "stables" },  # Kenku Artificer
@@ -1136,10 +1136,13 @@ cards = [
   { printing = "sos/105", at = "sleaved stables" },  # Withering Curse
   { printing = "soa/87", at = "sleaved stables" },  # Sleight of Hand
   { printing = "soa/31", at = "stables" },  # Locust Spray
-  { printing = "sos/51" },  # Fractalize
-  { printing = "sos/16" },  # Graduation Day
-  { printing = "sos/89" },  # Masterful Flourish
-  { printing = "fin/1" },  # Summon: Bahamut
+  { printing = "sos/51", at = "stables" },  # Fractalize
+  { printing = "sos/16", at = "stables" },  # Graduation Day
+  { printing = "sos/89", at = "stables" },  # Masterful Flourish
+  { printing = "fin/1", at = "sleaved stables" },  # Summon: Bahamut
+  { printing = "fin/234", at = "bulk multicolor" },  # Locke Cole
+  { printing = "hob/120", at = "stables" },  # Beorn's Hospitality
+  { printing = "msh/59", at = "stables" },  # Iron Lad, Diverging Destiny
 ]
 
 [places]
