@@ -1137,6 +1137,7 @@ cards = [
   { printing = "sos/13" },  # Emeritus of Truce // Swords to Plowshares
   { printing = "sos/105" },  # Withering Curse
   { printing = "soa/87" },  # Sleight of Hand
+  { printing = "soa/31" },  # Locust Spray
 ]
 
 [places]
