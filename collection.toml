@@ -1150,7 +1150,7 @@ cards = [
   { printing = "sos/175", at = "stables" },  # Berta, Wise Extrapolator
   { printing = "sos/183", at = "stables" },  # Cuboid Colony
   { printing = "soa/16", at = "stables" },  # Deduce
-  { printing = "soa/24", at = "stables" },  # Stock Up
+  { printing = "soa/24", at = "sleaved stables" },  # Stock Up
 ]
 
 [places]
