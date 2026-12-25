@@ -1093,6 +1093,7 @@ cards = [
   { printing = "msh/120", at = "black bulk" },  # Visions of Villainy
   { printing = "msh/108", at = "black bulk" },  # Ninja of the Hand
   { printing = "hob/73", at = "black bulk" },  # Great Fierce Bee
+  { printing = "ecl/142", at = "red bulk" },  # Goatnap
 ]
 
 [places]
