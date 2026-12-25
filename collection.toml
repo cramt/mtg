@@ -781,7 +781,7 @@ cards = [
   { printing = "hob/107", qty = 2, at = "red bulk" },  # Pinecone Strike
   { printing = "hob/115", qty = 2, at = "red bulk" },  # Tidings of War
   { printing = "hob/109", qty = 2, at = "red bulk" },  # Smaug, the Great Calamity // Spew Flame
-  { printing = "hob/100", at = "red bulk" },  # Goblin-town Flunkies
+  { printing = "hob/100", qty = 2, at = "red bulk" },  # Goblin-town Flunkies
   { printing = "hob/94", at = "red bulk" },  # Dori, Bearer of Friends
   { printing = "hob/106", at = "red bulk" },  # Óin the Brave
   { printing = "hob/108", at = "red bulk" },  # Ragged Short Spear
@@ -793,12 +793,12 @@ cards = [
   { printing = "tdm/102", at = "red bulk" },  # Channeled Dragonfire
   { printing = "tdm/112", at = "red bulk" },  # Meticulous Artisan
   { printing = "tdm/110", at = "red bulk" },  # Jeskai Devotee
-  { printing = "sos/117", at = "red bulk" },  # Goblin Glasswright // Craft with Pride
+  { printing = "sos/117", qty = 2, at = "red bulk" },  # Goblin Glasswright // Craft with Pride
   { printing = "sos/134", at = "stables" },  # Thunderdrum Soloist
   { printing = "sos/126", at = "stables" },  # Pigment Wrangler // Striking Palette
   { printing = "sos/110", at = "stables" },  # Charging Strifeknight
   { printing = "soa/41", at = "stables" },  # Burst Lightning
-  { printing = "sos/135", at = "red bulk" },  # Tome Blast
+  { printing = "sos/135", qty = 2, at = "red bulk" },  # Tome Blast
   { printing = "sos/128", at = "red bulk" },  # Rubble Rouser
   { printing = "sos/133", qty = 2, at = "red bulk" },  # Tackle Artist
   { printing = "xln/160", qty = 3, at = "red bulk" },  # Rummaging Goblin
@@ -1094,6 +1094,12 @@ cards = [
   { printing = "msh/108", at = "black bulk" },  # Ninja of the Hand
   { printing = "hob/73", at = "black bulk" },  # Great Fierce Bee
   { printing = "ecl/142", at = "red bulk" },  # Goatnap
+  { printing = "ecl/135", at = "red bulk" },  # Enraged Flamecaster
+  { printing = "sos/127", at = "red bulk" },  # Rearing Embermare
+  { printing = "fin/129", at = "red bulk" },  # Barret Wallace
+  { printing = "fin/131", at = "red bulk" },  # Call the Mountain Chocobo
+  { printing = "msh/141", at = "red bulk" },  # Kree Sentinel
+  { printing = "hob/111", at = "red bulk" },  # Smaug's Fury
 ]
 
 [places]
