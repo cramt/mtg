@@ -1155,6 +1155,7 @@ cards = [
   { printing = "sos/114", at = "red bulk" },  # Expressive Firedancer
   { printing = "sos/161", at = "stables" },  # Snarl Song
   { printing = "sos/167", at = "green bulk" },  # Wild Hypothesis
+  { printing = "sos/250", at = "stables" },  # Page, Loose Leaf
 ]
 
 [places]
