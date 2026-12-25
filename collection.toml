@@ -1136,6 +1136,7 @@ cards = [
   { printing = "sos/105", at = "sleaved stables" },  # Withering Curse
   { printing = "soa/87", at = "sleaved stables" },  # Sleight of Hand
   { printing = "soa/31", at = "stables" },  # Locust Spray
+  { printing = "sos/51" },  # Fractalize
 ]
 
 [places]
