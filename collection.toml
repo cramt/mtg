@@ -1161,6 +1161,12 @@ cards = [
   { printing = "ecl/40", at = "white bulk" },  # Tributary Vaulter
   { printing = "sos/22", at = "white bulk" },  # Interjection
   { printing = "sos/28", at = "white bulk" },  # Rapier Wit
+  { printing = "fin/21", at = "white bulk" },  # G'raha Tia
+  { printing = "fin/5", at = "white bulk" },  # Aerith Rescue Mission
+  { printing = "hob/10", at = "white bulk" },  # Dwarven Shortsword
+  { printing = "msh/7", at = "white bulk" },  # Borough Backup
+  { printing = "msh/40", at = "white bulk" },  # Wakandan Drone Flock
+  { printing = "msh/1", at = "stables" },  # Agent 13, Sharon Carter
 ]
 
 [places]
