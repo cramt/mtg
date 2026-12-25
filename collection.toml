@@ -406,7 +406,7 @@ cards = [
   { printing = "ths/96", at = "black bulk" },  # March of the Returned
   { printing = "isd/93", at = "black bulk" },  # Corpse Lunge
   { printing = "inr/109", at = "stables" },  # Falkenrath Torturer
-  { printing = "sos/96", at = "stables" },  # Rabid Attack
+  { printing = "sos/96", qty = 2, at = "stables" },  # Rabid Attack
   { printing = "sos/76", at = "stables" },  # Cheerful Osteomancer // Raise Dead
   { printing = "ktk/77", at = "black bulk" },  # Krumar Bond-Kin
   { printing = "m20/88", qty = 3, at = "black bulk" },  # Blood Burglar
@@ -1086,8 +1086,7 @@ cards = [
   { printing = "soc/332", at = "Solve for X" },  # Tanazir Quandrix
   { printing = "soc/270", at = "Solve for X" },  # Goldvein Hydra
   { printing = "ecl/99", at = "black bulk" },  # Dawnhand Eulogist
-  { printing = "ecl/100", at = "black bulk" },  # Dose of Dawnglow
-  { printing = "sos/96", at = "black bulk" },  # Rabid Attack
+  { printing = "ecl/100", at = "stables" },  # Dose of Dawnglow
 ]
 
 [places]
