@@ -1087,6 +1087,9 @@ cards = [
   { printing = "soc/270", at = "Solve for X" },  # Goldvein Hydra
   { printing = "ecl/99", at = "black bulk" },  # Dawnhand Eulogist
   { printing = "ecl/100", at = "stables" },  # Dose of Dawnglow
+  { printing = "sos/82", at = "black bulk" },  # Eternal Student
+  { printing = "fin/87", at = "black bulk" },  # Ahriman
+  { printing = "fin/123", at = "black bulk" },  # Undercity Dire Rat
 ]
 
 [places]
