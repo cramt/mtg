@@ -139,7 +139,7 @@ cards = [
   { printing = "soc/5", at = "stables" },  # Muddle, the Ever-Changing
   { printing = "stx/189", at = "sleaved stables" },  # Galazeth Prismari
   { printing = "soc/295", at = "stables" },  # Balefire Liege
-  { printing = "soc/49", at = "stables" },  # Lorehold Archivist // Restore Relic
+  { printing = "soc/49", qty = 2, at = "stables" },  # Lorehold Archivist // Restore Relic
   { printing = "stx/186", at = "stables" },  # Expressive Iteration
   { printing = "soc/329", at = "stables" },  # Rootha, Mercurial Artist
   { printing = "lcc/279", at = "stables" },  # Prismari Command
@@ -677,7 +677,7 @@ cards = [
   { printing = "sos/148", at = "stables" },  # Follow the Lumarets
   { printing = "sos/152", at = "green bulk" },  # Infirmary Healer // Stream of Life
   { printing = "sos/163", qty = 2, at = "green bulk" },  # Tenured Concocter
-  { printing = "sos/146", at = "stables" },  # Emil, Vastlands Roamer
+  { printing = "sos/146", qty = 2, at = "stables" },  # Emil, Vastlands Roamer
   { printing = "sos/157", at = "green bulk" },  # Pestbrood Sloth
   { printing = "sos/144", at = "green bulk" },  # Efflorescence
   { printing = "m19/195", at = "green bulk" },  # Rabid Bite
@@ -1125,19 +1125,17 @@ cards = [
   { printing = "sos/198", at = "bulk multicolor" },  # Kirol, History Buff // Pack a Punch
   { printing = "soa/125", at = "sleaved stables" },  # Veil of Summer
   { printing = "sos/188", at = "sleaved stables" },  # Fix What's Broken
-  { printing = "sos/146" },  # Emil, Vastlands Roamer
-  { printing = "soc/49" },  # Lorehold Archivist // Restore Relic
-  { printing = "sos/253" },  # Deathcap Glade
-  { printing = "soa/26" },  # Bitter Triumph
-  { printing = "soa/17" },  # Disdainful Stroke
-  { printing = "sos/9" },  # Daydream
-  { printing = "sos/84" },  # Forum Necroscribe
-  { printing = "soa/61" },  # Bring to Light
-  { printing = "soc/41" },  # Nev, the Practical Dean
-  { printing = "sos/13" },  # Emeritus of Truce // Swords to Plowshares
-  { printing = "sos/105" },  # Withering Curse
-  { printing = "soa/87" },  # Sleight of Hand
-  { printing = "soa/31" },  # Locust Spray
+  { printing = "sos/253", at = "sleaved stables" },  # Deathcap Glade
+  { printing = "soa/26", at = "sleaved stables" },  # Bitter Triumph
+  { printing = "soa/17", at = "stables" },  # Disdainful Stroke
+  { printing = "sos/9", at = "sleaved stables" },  # Daydream
+  { printing = "sos/84", at = "stables" },  # Forum Necroscribe
+  { printing = "soa/61", at = "sleaved stables" },  # Bring to Light
+  { printing = "soc/41", at = "sleaved stables" },  # Nev, the Practical Dean
+  { printing = "sos/13", at = "sleaved stables" },  # Emeritus of Truce // Swords to Plowshares
+  { printing = "sos/105", at = "sleaved stables" },  # Withering Curse
+  { printing = "soa/87", at = "sleaved stables" },  # Sleight of Hand
+  { printing = "soa/31", at = "stables" },  # Locust Spray
 ]
 
 [places]
