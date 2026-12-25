@@ -1155,7 +1155,7 @@ cards = [
   { printing = "sos/114", at = "red bulk" },  # Expressive Firedancer
   { printing = "sos/161", at = "stables" },  # Snarl Song
   { printing = "sos/167", at = "green bulk" },  # Wild Hypothesis
-  { printing = "sos/347", at = "stables" },  # Cauldron of Essence
+  { printing = "sos/347", at = "sleaved stables" },  # Cauldron of Essence
   { printing = "sos/354", at = "stables" },  # Nita, Forum Conciliator
 ]
 
