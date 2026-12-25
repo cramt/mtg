@@ -1137,6 +1137,7 @@ cards = [
   { printing = "soa/87", at = "sleaved stables" },  # Sleight of Hand
   { printing = "soa/31", at = "stables" },  # Locust Spray
   { printing = "sos/51" },  # Fractalize
+  { printing = "sos/16" },  # Graduation Day
 ]
 
 [places]
