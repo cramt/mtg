@@ -1130,6 +1130,7 @@ cards = [
   { printing = "sos/253" },  # Deathcap Glade
   { printing = "soa/26" },  # Bitter Triumph
   { printing = "soa/17" },  # Disdainful Stroke
+  { printing = "sos/9" },  # Daydream
 ]
 
 [places]
