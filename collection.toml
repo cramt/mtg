@@ -1132,6 +1132,7 @@ cards = [
   { printing = "soa/17" },  # Disdainful Stroke
   { printing = "sos/9" },  # Daydream
   { printing = "sos/84" },  # Forum Necroscribe
+  { printing = "soa/61" },  # Bring to Light
 ]
 
 [places]
