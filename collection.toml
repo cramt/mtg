@@ -1178,6 +1178,9 @@ cards = [
   { printing = "sos/220", at = "bulk multicolor" },  # Render Speechless
   { printing = "hob/148", at = "bulk multicolor" },  # Bolg of the North
   { printing = "hob/160", at = "bulk multicolor" },  # Mirkwood Nurturer
+  { printing = "sos/256", at = "useful non-basic lands" },  # Forum of Amity
+  { printing = "fin/273", at = "useful non-basic lands" },  # Baron, Airship Kingdom
+  { printing = "fin/276", at = "useful non-basic lands" },  # Crossroads Village
 ]
 
 [places]
