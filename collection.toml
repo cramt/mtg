@@ -1138,6 +1138,7 @@ cards = [
   { printing = "soa/31", at = "stables" },  # Locust Spray
   { printing = "sos/51" },  # Fractalize
   { printing = "sos/16" },  # Graduation Day
+  { printing = "sos/89" },  # Masterful Flourish
 ]
 
 [places]
