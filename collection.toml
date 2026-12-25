@@ -422,7 +422,7 @@ cards = [
   { printing = "clb/127", at = "black bulk" },  # Ghastly Death Tyrant
   { printing = "hob/79", at = "black bulk" },  # Rage into the Valley
   { printing = "hob/84", qty = 2, at = "black bulk" },  # Stir Up Trouble
-  { printing = "hob/81", qty = 2, at = "black bulk" },  # Reverent Howl
+  { printing = "hob/81", qty = 3, at = "black bulk" },  # Reverent Howl
   { printing = "hob/74", at = "black bulk" },  # Great Ugly-Looking Goblin // Clap! Snap!
   { printing = "hob/66", qty = 2, at = "black bulk" },  # Dreaded Bat-Cloud
   { printing = "hob/69", at = "stables" },  # Gnashing of Teeth
