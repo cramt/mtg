@@ -1175,6 +1175,9 @@ cards = [
   { printing = "hob/35", at = "blue bulk" },  # Confusticate and Bebother
   { printing = "msh/46", at = "blue bulk" },  # Atlantis Attacks
   { printing = "msh/54", at = "blue bulk" },  # Frozen in Ice
+  { printing = "sos/220", at = "bulk multicolor" },  # Render Speechless
+  { printing = "hob/148", at = "bulk multicolor" },  # Bolg of the North
+  { printing = "hob/160", at = "bulk multicolor" },  # Mirkwood Nurturer
 ]
 
 [places]
