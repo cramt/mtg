@@ -1157,6 +1157,7 @@ cards = [
   { printing = "sos/167", at = "green bulk" },  # Wild Hypothesis
   { printing = "sos/347", at = "sleaved stables" },  # Cauldron of Essence
   { printing = "sos/354", at = "stables" },  # Nita, Forum Conciliator
+  { printing = "ecl/38", at = "white bulk" },  # Thoughtweft Imbuer
 ]
 
 [places]
