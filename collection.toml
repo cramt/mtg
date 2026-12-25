@@ -1118,6 +1118,7 @@ cards = [
   { printing = "sos/239", at = "sleaved stables" },  # Traumatic Critique
   { printing = "sos/242", at = "stables" },  # Visionary's Dance
   { printing = "soa/130" },  # Fracture
+  { printing = "sos/23" },  # Joined Researchers // Secret Rendezvous
 ]
 
 [places]
