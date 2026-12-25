@@ -1117,6 +1117,7 @@ cards = [
   { printing = "sos/111", qty = 2, at = "sleaved stables" },  # Choreographed Sparks
   { printing = "sos/239", at = "sleaved stables" },  # Traumatic Critique
   { printing = "sos/242", at = "stables" },  # Visionary's Dance
+  { printing = "soa/130" },  # Fracture
 ]
 
 [places]
