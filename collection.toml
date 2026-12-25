@@ -228,11 +228,11 @@ cards = [
   { printing = "soa/60", at = "sleaved stables" },  # Veil of Summer
   { printing = "sos/259", at = "stables" },  # Petrified Hamlet
   { printing = "jou/122", at = "sleaved stables" },  # Eidolon of Blossoms
-  { printing = "sos/264", at = "sleaved stables" },  # Sundown Pass
+  { printing = "sos/264", qty = 2, at = "sleaved stables" },  # Sundown Pass
   { printing = "frf/43★", at = "sleaved stables" },  # Monastery Siege
   { printing = "sos/115", at = "sleaved stables" },  # Flashback
   { printing = "m21/36", at = "stables" },  # Selfless Savior
-  { printing = "sos/23", at = "stables" },  # Joined Researchers // Secret Rendezvous
+  { printing = "sos/23", qty = 2, at = "stables" },  # Joined Researchers // Secret Rendezvous
   { printing = "jou/123", at = "stables" },  # Font of Fertility
   { printing = "arb/19", at = "stables" },  # Deny Reality
   { printing = "m21/88", at = "stables" },  # Archfiend's Vessel
@@ -1117,12 +1117,10 @@ cards = [
   { printing = "sos/111", qty = 2, at = "sleaved stables" },  # Choreographed Sparks
   { printing = "sos/239", at = "sleaved stables" },  # Traumatic Critique
   { printing = "sos/242", at = "stables" },  # Visionary's Dance
-  { printing = "soa/130" },  # Fracture
-  { printing = "sos/23" },  # Joined Researchers // Secret Rendezvous
-  { printing = "soc/57" },  # Turbulent Springs
-  { printing = "sos/264" },  # Sundown Pass
-  { printing = "soa/5" },  # Helping Hand
-  { printing = "sos/234" },  # Stirring Honormancer
+  { printing = "soa/130", at = "sleaved stables" },  # Fracture
+  { printing = "soc/57", at = "sleaved stables" },  # Turbulent Springs
+  { printing = "soa/5", at = "stables" },  # Helping Hand
+  { printing = "sos/234", at = "bulk multicolor" },  # Stirring Honormancer
 ]
 
 [places]
