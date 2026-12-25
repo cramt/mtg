@@ -1139,6 +1139,7 @@ cards = [
   { printing = "sos/51" },  # Fractalize
   { printing = "sos/16" },  # Graduation Day
   { printing = "sos/89" },  # Masterful Flourish
+  { printing = "fin/1" },  # Summon: Bahamut
 ]
 
 [places]
