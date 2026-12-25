@@ -1090,6 +1090,9 @@ cards = [
   { printing = "sos/82", at = "black bulk" },  # Eternal Student
   { printing = "fin/87", at = "black bulk" },  # Ahriman
   { printing = "fin/123", at = "black bulk" },  # Undercity Dire Rat
+  { printing = "msh/120", at = "black bulk" },  # Visions of Villainy
+  { printing = "msh/108", at = "black bulk" },  # Ninja of the Hand
+  { printing = "hob/73", at = "black bulk" },  # Great Fierce Bee
 ]
 
 [places]
