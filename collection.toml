@@ -1104,6 +1104,8 @@ cards = [
   { printing = "ecl/174", at = "green bulk" },  # Dawn's Light Archer
   { printing = "sos/148", at = "green bulk" },  # Follow the Lumarets
   { printing = "sos/151", at = "green bulk" },  # Hungry Graffalon
+  { printing = "fin/202", at = "green bulk" },  # Summon: Fat Chocobo
+  { printing = "hob/125", at = "green bulk" },  # Galion, Elvenking's Butler
 ]
 
 [places]
