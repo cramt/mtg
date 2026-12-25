@@ -774,7 +774,7 @@ cards = [
   { printing = "soc/121", at = "stables" },  # Chain Reaction
   { printing = "soc/122", at = "sleaved stables" },  # Determined Iteration
   { printing = "soc/123", at = "sleaved stables" },  # Harmonic Prodigy
-  { printing = "soc/32", at = "stables" },  # Furygale Flocking
+  { printing = "soc/32", qty = 2, at = "stables" },  # Furygale Flocking
   { printing = "soc/34", at = "stables" },  # Prismari Pianist
   { printing = "soc/36", at = "stables" },  # Renegade Bull
   { printing = "hob/102", qty = 3, at = "red bulk" },  # Iron Hills Stalwart
@@ -1147,6 +1147,9 @@ cards = [
   { printing = "msh/74", at = "stables" },  # S.H.I.E.L.D. Flying Car
   { printing = "soa/2", at = "stables" },  # Angel's Grace
   { printing = "sos/55", at = "stables" },  # Jadzi, Steward of Fate // Oracle's Gift
+  { printing = "sos/175", at = "stables" },  # Berta, Wise Extrapolator
+  { printing = "sos/183", at = "stables" },  # Cuboid Colony
+  { printing = "soa/16", at = "stables" },  # Deduce
 ]
 
 [places]
