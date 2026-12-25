@@ -1151,6 +1151,8 @@ cards = [
   { printing = "sos/183", at = "stables" },  # Cuboid Colony
   { printing = "soa/16", at = "stables" },  # Deduce
   { printing = "soa/24", at = "sleaved stables" },  # Stock Up
+  { printing = "sos/108", at = "red bulk" },  # Artistic Process
+  { printing = "sos/114", at = "red bulk" },  # Expressive Firedancer
 ]
 
 [places]
