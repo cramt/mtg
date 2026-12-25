@@ -1085,6 +1085,7 @@ cards = [
   { printing = "soc/197", at = "Solve for X" },  # Perplexing Test
   { printing = "soc/332", at = "Solve for X" },  # Tanazir Quandrix
   { printing = "soc/270", at = "Solve for X" },  # Goldvein Hydra
+  { printing = "ecl/99", at = "black bulk" },  # Dawnhand Eulogist
 ]
 
 [places]
