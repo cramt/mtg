@@ -1111,7 +1111,8 @@ cards = [
   { printing = "hob/128", at = "green bulk" },  # Little Bear
   { printing = "sos/294", at = "sleaved stables" },  # Improvisation Capstone
   { printing = "ecl/244", at = "sleaved stables" },  # Sygg's Command
-  { printing = "ecl/83" },  # Wanderwine Farewell
+  { printing = "ecl/83", at = "stables" },  # Wanderwine Farewell
+  { printing = "ecl/194", at = "stables" },  # Shimmerwilds Growth
 ]
 
 [places]
