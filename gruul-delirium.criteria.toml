@@ -1,0 +1,46 @@
+# Mana/curve checks for the Gruul delirium candidates. Graveyard/delirium speed lives in sim/delirium.py
+# because gauntlet can't see the yard. Compare lists against each other; absolute figures are floors.
+[mulligan]
+keep = [{ query = "t:land", min = 2, max = 5 }]
+down_to = 6
+bottom = ['t:land', 'mv>=3']
+
+[assume]
+untapped = ['name:"Starting Town"']
+
+[[criterion]]
+name = "GG (Curator) castable on turn 2"
+at_least = 0.70
+require = [{ turn = 2, can_cast = "{G}{G}" }]
+
+[[criterion]]
+name = "RG castable on turn 2"
+at_least = 0.70
+require = [{ turn = 2, can_cast = "{R}{G}" }]
+
+[[criterion]]
+name = "1RG (Hit It!) castable on turn 3"
+at_least = 0.75
+require = [{ turn = 3, can_cast = "{1}{R}{G}" }]
+
+[[criterion]]
+name = "a 2-drop creature in hand by turn 2"
+at_least = 0.80
+require = [{ turn = 2, query = "t:creature mv=2", min = 1 }]
+
+[[criterion]]
+name = "a 1-drop by turn 1"
+require = [{ turn = 1, query = "mv=1 -t:land", min = 1 }]
+
+[[criterion]]
+name = "an interaction spell by turn 3"
+require = [{ turn = 3, query = 'cat:"Removal" or cat:"Graveyard Hate"', min = 1 }]
+
+[[criterion]]
+name = "a value card (cat:Value or Hit It) by turn 4"
+require = [{ turn = 4, query = 'cat:"Value"', min = 1 }]
+
+[[expect]]
+name = "lands in opener"
+turn = 0
+query = "t:land"

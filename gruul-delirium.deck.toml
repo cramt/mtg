@@ -1,0 +1,56 @@
+name = "Gruul Delirium"
+description = "Buildable now on Arena (owned + 3 mythic WC + common/uncommon WC). Delirium speed measured with tools/delirium-sim.py, mana with gruul-delirium.criteria.toml."
+cards = [
+  { name = "Patchwork Beastie", qty = 4, in = ["Delirium Payoff", "Self-Mill"] },
+  { name = "Soul-Guide Lantern", in = ["Graveyard Hate", "Self-Mill"] },
+  { name = "Balustrade Wurm", in = ["Threat", "Uncounterable"] },
+  { name = "Fear of Missing Out", qty = 4, in = ["Delirium Payoff", "Discard Outlet", "Extra Combat"] },
+  { name = "Keen-Eyed Curator", qty = 4, in = ["Graveyard Hate", "Threat"] },
+  { name = "Tarmogoyf", qty = 2, in = ["Threat"] },
+  { name = "Wildfire Wickerfolk", qty = 2, in = ["Threat"] },
+  { name = "Surrak, Elusive Hunter", qty = 2, in = ["Threat", "Uncounterable", "Value"] },
+  { name = "Captain James T. Kirk", qty = 2, in = ["Discard Outlet", "Threat", "Value"] },
+  { name = "Tersa Lightshatter", in = ["Discard Outlet", "Value"] },
+  { name = "Rapid Rescue", qty = 2, in = ["Self-Mill", "Value"] },
+  { name = "Hit It!", qty = 4, in = ["Self-Mill", "Land Search", "Haste", "Value"] },
+  { name = "Beastie Beatdown", in = ["Removal"] },
+  { name = "Dr. Leonard \"Bones\" McCoy", in = ["Value", "Protection"] },
+  { name = "Take Out the Trash", qty = 2, in = ["Removal"] },
+  { name = "Kraven's Last Hunt", qty = 2, in = ["Removal", "Self-Mill", "Value"] },
+  { name = "Break Out", qty = 3, in = ["Creature Dig"] },
+  { name = "Forest", qty = 5, in = ["Land"] },
+  { name = "Mountain", qty = 3, in = ["Land"] },
+  { name = "Fabled Passage", qty = 2, in = ["Land"] },
+  { name = "Stomping Ground", qty = 4, in = ["Land"] },
+  { name = "Thornspire Verge", qty = 4, in = ["Land"] },
+  { name = "Ba Sing Se", qty = 2, in = ["Land"] },
+  { name = "Starting Town", in = ["Land"] },
+  { name = "Commercial District", in = ["Land"] },
+  { name = "Fire Magic", qty = 2, in = ["Sideboard"] },
+  { name = "Torch the Tower", qty = 2, in = ["Sideboard"] },
+  { name = "Royal Treatment", in = ["Sideboard"] },
+  { name = "Soul-Guide Lantern", in = ["Sideboard"] },
+  { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
+  { name = "Obliterating Bolt", in = ["Sideboard"] },
+  { name = "Heritage Reclamation", qty = 2, in = ["Sideboard"] },
+  { name = "Mindsparker", qty = 2, in = ["Sideboard"] },
+  { name = "Hexing Squelcher", qty = 2, in = ["Sideboard"] },
+]
+
+[categories]
+Counters = {}
+"Creature Dig" = {}
+"Delirium Payoff" = {}
+"Discard Outlet" = {}
+"Extra Combat" = {}
+"Graveyard Hate" = {}
+Haste = {}
+Land = {}
+"Land Search" = {}
+Protection = {}
+Removal = {}
+Self-Mill = {}
+Sideboard = { type = "sideboard" }
+Threat = {}
+Uncounterable = {}
+Value = {}
