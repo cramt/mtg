@@ -2,93 +2,93 @@ name = "The Unluckiest Planeswalker"
 description = "Mono-red Rulebreaker: five-colour Auras on basics. Talents on the walker, land-Aura ramp, Arcanum Wings swapping goad/theft Auras onto opponents creatures at instant speed, Silent Arbiter so only goaded creatures attack. Proxied."
 
 cards = [
-  { name = "The Unluckiest Planeswalker", in = ["Commander"] },
-  { name = "Elspeth's Talent", in = ["Talent"] },
-  { name = "Liliana's Talent", in = ["Talent"] },
-  { name = "Rowan's Talent", in = ["Talent"] },
-  { name = "Teferi's Talent", in = ["Talent"] },
-  { name = "Vivien's Talent", in = ["Talent"] },
-  { name = "Kaya's Ghostform", in = ["Walker Protection"] },
-  { name = "Silent Arbiter", in = ["Walker Protection"] },
-  { name = "Crawlspace", in = ["Walker Protection"] },
-  { name = "The Chain Veil", in = ["Loyalty Engine"] },
-  { name = "Repeated Reverberation", in = ["Loyalty Engine"] },
-  { name = "Way of the Pyromancer", in = ["Loyalty Engine", "Jace"] },
-  { name = "Way of the Warlord", in = ["Loyalty Engine", "Jace", "Removal"] },
-  { name = "No Admittance", in = ["Jace", "Removal", "Sorcery"] },
-  { name = "Karn, Scion of Urza", in = ["Planeswalker", "Draw"] },
-  { name = "Karn, Living Legacy", in = ["Planeswalker", "Draw"] },
-  { name = "Utopia Sprawl", in = ["Ramp", "Mana Aura"] },
-  { name = "Wild Growth", in = ["Ramp", "Mana Aura"] },
-  { name = "Abundant Growth", in = ["Ramp", "Mana Aura"] },
-  { name = "Unbridled Growth", in = ["Ramp", "Mana Aura"] },
-  { name = "Fertile Ground", in = ["Ramp", "Mana Aura"] },
-  { name = "Urban Utopia", in = ["Ramp", "Mana Aura"] },
-  { name = "Trace of Abundance", in = ["Ramp", "Mana Aura"] },
-  { name = "Overgrowth", in = ["Ramp", "Mana Aura"] },
-  { name = "Weirding Wood", in = ["Ramp", "Mana Aura"] },
-  { name = "Market Festival", in = ["Ramp", "Mana Aura"] },
-  { name = "Dawn's Reflection", in = ["Ramp", "Mana Aura"] },
-  { name = "Elemental Resonance", in = ["Ramp", "Mana Aura"] },
-  { name = "Chromatic Lantern", in = ["Ramp"] },
-  { name = "Arcanum Wings", in = ["Goad"] },
-  { name = "Shiny Impetus", in = ["Goad", "Goad Aura"] },
-  { name = "Psychic Impetus", in = ["Goad", "Goad Aura"] },
-  { name = "Coercive Impetus", in = ["Goad", "Goad Aura", "Draw"] },
-  { name = "Parasitic Impetus", in = ["Goad", "Goad Aura"] },
-  { name = "Ghoulish Impetus", in = ["Goad", "Goad Aura"] },
-  { name = "Incriminating Impetus", in = ["Goad", "Goad Aura"] },
-  { name = "The Sound of Drums", in = ["Goad", "Goad Aura"] },
-  { name = "Eye of Nidhogg", in = ["Goad", "Goad Aura"] },
-  { name = "Bothersome Quasit", in = ["Goad"] },
-  { name = "Disrupt Decorum", in = ["Goad", "Sorcery"] },
-  { name = "Coronation of Chaos", in = ["Goad", "Sorcery"] },
-  { name = "Fealty to the Realm", in = ["Goad", "Draw"] },
-  { name = "Curse of Opulence", in = ["Curse"] },
-  { name = "Curse of Verbosity", in = ["Curse", "Draw"] },
-  { name = "Darksteel Mutation", in = ["Removal", "Removal Aura"] },
-  { name = "Kenrith's Transformation", in = ["Removal", "Removal Aura"] },
-  { name = "Song of the Dryads", in = ["Removal", "Removal Aura"] },
-  { name = "Imprisoned in the Moon", in = ["Removal", "Removal Aura"] },
-  { name = "Chained to the Rocks", in = ["Removal", "Removal Aura"] },
-  { name = "Buried in the Garden", in = ["Removal", "Ramp", "Mana Aura"] },
-  { name = "Control Magic", in = ["Removal", "Removal Aura"] },
-  { name = "Dream Leash", in = ["Removal", "Removal Aura"] },
-  { name = "Animate Dead", in = ["Reanimation"] },
-  { name = "Dance of the Dead", in = ["Reanimation"] },
-  { name = "Spellweaver Volute", in = ["Volute"] },
-  { name = "Vandalblast", in = ["Removal", "Sorcery"] },
-  { name = "Gamble", in = ["Tutor", "Sorcery"] },
-  { name = "Fervent Mastery", in = ["Tutor", "Sorcery"] },
-  { name = "Curse-Marred Demon", in = ["Tutor"] },
-  { name = "Shrine Steward", in = ["Tutor"] },
-  { name = "Besmirch", in = ["Goad", "Sorcery"] },
-  { name = "Spectacular Showdown", in = ["Goad", "Sorcery"] },
-  { name = "Wrenn's Resolve", in = ["Draw", "Sorcery"] },
-  { name = "Reckless Impulse", in = ["Draw", "Sorcery"] },
-  { name = "Wooded Foothills", in = ["Land"] },
-  { name = "Bloodstained Mire", in = ["Land"] },
-  { name = "Scalding Tarn", in = ["Land"] },
-  { name = "Arid Mesa", in = ["Land"] },
-  { name = "Windswept Heath", in = ["Land"] },
-  { name = "Flooded Strand", in = ["Land"] },
-  { name = "Polluted Delta", in = ["Land"] },
-  { name = "Verdant Catacombs", in = ["Land"] },
-  { name = "Misty Rainforest", in = ["Land"] },
-  { name = "Marsh Flats", in = ["Land"] },
-  { name = "Prismatic Vista", in = ["Land"] },
-  { name = "Mana Confluence", in = ["Land"] },
-  { name = "City of Brass", in = ["Land"] },
-  { name = "Gemstone Mine", in = ["Land"] },
-  { name = "Forbidden Orchard", in = ["Land"] },
-  { name = "Tarnished Citadel", in = ["Land"] },
-  { name = "Karn's Bastion", in = ["Land"] },
-  { name = "Forge of Heroes", in = ["Land"] },
-  { name = "Mountain", qty = 7, in = ["Land"] },
-  { name = "Forest", qty = 5, in = ["Land"] },
-  { name = "Island", qty = 3, in = ["Land"] },
-  { name = "Swamp", qty = 2, in = ["Land"] },
-  { name = "Plains", in = ["Land"] },
+  { printing = "mbc/26", in = ["Commander"] },  # The Unluckiest Planeswalker
+  { printing = "moc/72", in = ["Talent"] },  # Elspeth's Talent
+  { printing = "moc/76", in = ["Talent"] },  # Liliana's Talent
+  { printing = "moc/77", in = ["Talent"] },  # Rowan's Talent
+  { printing = "moc/74", in = ["Talent"] },  # Teferi's Talent
+  { printing = "moc/78", in = ["Talent"] },  # Vivien's Talent
+  { printing = "plst/WAR-94", in = ["Walker Protection"] },  # Kaya's Ghostform
+  { printing = "cmm/972", in = ["Walker Protection"] },  # Silent Arbiter
+  { printing = "dmr/217", in = ["Walker Protection"] },  # Crawlspace
+  { printing = "cmm/943", in = ["Loyalty Engine"] },  # The Chain Veil
+  { printing = "cmm/879", in = ["Loyalty Engine"] },  # Repeated Reverberation
+  { printing = "fra/254", in = ["Loyalty Engine", "Jace"] },  # Way of the Pyromancer
+  { printing = "fra/255", in = ["Loyalty Engine", "Jace", "Removal"] },  # Way of the Warlord
+  { printing = "fra/89", in = ["Jace", "Removal", "Sorcery"] },  # No Admittance
+  { printing = "sld/1419", in = ["Planeswalker", "Draw"] },  # Karn, Scion of Urza
+  { printing = "dmu/1", in = ["Planeswalker", "Draw"] },  # Karn, Living Legacy
+  { printing = "sld/2693", in = ["Ramp", "Mana Aura"] },  # Utopia Sprawl
+  { printing = "pmei/2026-2", in = ["Ramp", "Mana Aura"] },  # Wild Growth
+  { printing = "ecc/97", in = ["Ramp", "Mana Aura"] },  # Abundant Growth
+  { printing = "aer/126", in = ["Ramp", "Mana Aura"] },  # Unbridled Growth
+  { printing = "ecc/106", in = ["Ramp", "Mana Aura"] },  # Fertile Ground
+  { printing = "grn/146", in = ["Ramp", "Mana Aura"] },  # Urban Utopia
+  { printing = "sld/1849", in = ["Ramp", "Mana Aura"] },  # Trace of Abundance
+  { printing = "plst/9ED-262", in = ["Ramp", "Mana Aura"] },  # Overgrowth
+  { printing = "moc/315", in = ["Ramp", "Mana Aura"] },  # Weirding Wood
+  { printing = "jou/130", in = ["Ramp", "Mana Aura"] },  # Market Festival
+  { printing = "plst/C18-139", in = ["Ramp", "Mana Aura"] },  # Dawn's Reflection
+  { printing = "dis/83", in = ["Ramp", "Mana Aura"] },  # Elemental Resonance
+  { printing = "frc/54", in = ["Ramp"] },  # Chromatic Lantern
+  { printing = "fut/48", in = ["Goad"] },  # Arcanum Wings
+  { printing = "plst/TDC-231", in = ["Goad", "Goad Aura"] },  # Shiny Impetus
+  { printing = "clu/92", in = ["Goad", "Goad Aura"] },  # Psychic Impetus
+  { printing = "soc/24", in = ["Goad", "Goad Aura", "Draw"] },  # Coercive Impetus
+  { printing = "plst/CLU-118", in = ["Goad", "Goad Aura"] },  # Parasitic Impetus
+  { printing = "plst/CMM-732", in = ["Goad", "Goad Aura"] },  # Ghoulish Impetus
+  { printing = "clu/35", in = ["Goad", "Goad Aura"] },  # Incriminating Impetus
+  { printing = "who/97", in = ["Goad", "Goad Aura"] },  # The Sound of Drums
+  { printing = "fic/44", in = ["Goad", "Goad Aura"] },  # Eye of Nidhogg
+  { printing = "plst/CLB-674", in = ["Goad"] },  # Bothersome Quasit
+  { printing = "mkc/151", in = ["Goad", "Sorcery"] },  # Disrupt Decorum
+  { printing = "plst/CLB-168", in = ["Goad", "Sorcery"] },  # Coronation of Chaos
+  { printing = "ltc/21", in = ["Goad", "Draw"] },  # Fealty to the Realm
+  { printing = "tdc/209", in = ["Curse"] },  # Curse of Opulence
+  { printing = "plst/C17-9", in = ["Curse", "Draw"] },  # Curse of Verbosity
+  { printing = "soc/142", in = ["Removal", "Removal Aura"] },  # Darksteel Mutation
+  { printing = "fdc/212", in = ["Removal", "Removal Aura"] },  # Kenrith's Transformation
+  { printing = "sld/2027", in = ["Removal", "Removal Aura"] },  # Song of the Dryads
+  { printing = "plst/INR-69", in = ["Removal", "Removal Aura"] },  # Imprisoned in the Moon
+  { printing = "ths/4", in = ["Removal", "Removal Aura"] },  # Chained to the Rocks
+  { printing = "plst/MKM-191", in = ["Removal", "Ramp", "Mana Aura"] },  # Buried in the Garden
+  { printing = "cma/34", in = ["Removal", "Removal Aura"] },  # Control Magic
+  { printing = "rav/45", in = ["Removal", "Removal Aura"] },  # Dream Leash
+  { printing = "soc/207", in = ["Reanimation"] },  # Animate Dead
+  { printing = "ice/118", in = ["Reanimation"] },  # Dance of the Dead
+  { printing = "plst/FUT-59", in = ["Volute"] },  # Spellweaver Volute
+  { printing = "sld/2426", in = ["Removal", "Sorcery"] },  # Vandalblast
+  { printing = "spg/24", in = ["Tutor", "Sorcery"] },  # Gamble
+  { printing = "pstx/101p", in = ["Tutor", "Sorcery"] },  # Fervent Mastery
+  { printing = "fra/79", in = ["Tutor"] },  # Curse-Marred Demon
+  { printing = "neo/259", in = ["Tutor"] },  # Shrine Steward
+  { printing = "plst/CN2-49", in = ["Goad", "Sorcery"] },  # Besmirch
+  { printing = "mkc/162", in = ["Goad", "Sorcery"] },  # Spectacular Showdown
+  { printing = "plst/MOM-173", in = ["Draw", "Sorcery"] },  # Wrenn's Resolve
+  { printing = "j25/589", in = ["Draw", "Sorcery"] },  # Reckless Impulse
+  { printing = "mh3/236", in = ["Land"] },  # Wooded Foothills
+  { printing = "mh3/216", in = ["Land"] },  # Bloodstained Mire
+  { printing = "spg/112", in = ["Land"] },  # Scalding Tarn
+  { printing = "spg/109", in = ["Land"] },  # Arid Mesa
+  { printing = "mh3/235", in = ["Land"] },  # Windswept Heath
+  { printing = "mh3/220", in = ["Land"] },  # Flooded Strand
+  { printing = "mh3/224", in = ["Land"] },  # Polluted Delta
+  { printing = "spg/113", in = ["Land"] },  # Verdant Catacombs
+  { printing = "spg/111", in = ["Land"] },  # Misty Rainforest
+  { printing = "spg/110", in = ["Land"] },  # Marsh Flats
+  { printing = "spg/38", in = ["Land"] },  # Prismatic Vista
+  { printing = "eos/25", in = ["Land"] },  # Mana Confluence
+  { printing = "2x2/321", in = ["Land"] },  # City of Brass
+  { printing = "dmr/247", in = ["Land"] },  # Gemstone Mine
+  { printing = "plst/CHK-276", in = ["Land"] },  # Forbidden Orchard
+  { printing = "mb2/112", in = ["Land"] },  # Tarnished Citadel
+  { printing = "eoc/163", in = ["Land"] },  # Karn's Bastion
+  { printing = "cmm/995", in = ["Land"] },  # Forge of Heroes
+  { printing = "fra/391", qty = 7, in = ["Land"] },  # Mountain
+  { printing = "fra/394", qty = 5, in = ["Land"] },  # Forest
+  { printing = "fra/385", qty = 3, in = ["Land"] },  # Island
+  { printing = "fra/388", qty = 2, in = ["Land"] },  # Swamp
+  { printing = "fra/382", in = ["Land"] },  # Plains
 ]
 
 [categories]
