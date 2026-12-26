@@ -16,11 +16,8 @@ cards = [
   { name = "Way of the Pyromancer", in = ["Loyalty Engine", "Jace"] },
   { name = "Way of the Warlord", in = ["Loyalty Engine", "Jace", "Removal"] },
   { name = "No Admittance", in = ["Jace", "Removal", "Sorcery"] },
-  { name = "Oath of Chandra", in = ["Removal"] },
-  { name = "Chandra, Torch of Defiance", in = ["Planeswalker"] },
   { name = "Karn, Scion of Urza", in = ["Planeswalker", "Draw"] },
   { name = "Karn, Living Legacy", in = ["Planeswalker", "Draw"] },
-  { name = "Ugin, the Ineffable", in = ["Planeswalker", "Removal"] },
   { name = "Utopia Sprawl", in = ["Ramp", "Mana Aura"] },
   { name = "Wild Growth", in = ["Ramp", "Mana Aura"] },
   { name = "Abundant Growth", in = ["Ramp", "Mana Aura"] },
@@ -47,7 +44,6 @@ cards = [
   { name = "Disrupt Decorum", in = ["Goad", "Sorcery"] },
   { name = "Coronation of Chaos", in = ["Goad", "Sorcery"] },
   { name = "Fealty to the Realm", in = ["Goad", "Draw"] },
-  { name = "Curiosity", in = ["Draw"] },
   { name = "Curse of Opulence", in = ["Curse"] },
   { name = "Curse of Verbosity", in = ["Curse", "Draw"] },
   { name = "Darksteel Mutation", in = ["Removal", "Removal Aura"] },
@@ -61,10 +57,14 @@ cards = [
   { name = "Animate Dead", in = ["Reanimation"] },
   { name = "Dance of the Dead", in = ["Reanimation"] },
   { name = "Spellweaver Volute", in = ["Volute"] },
-  { name = "Chaos Warp", in = ["Removal"] },
-  { name = "Abrade", in = ["Removal"] },
   { name = "Vandalblast", in = ["Removal", "Sorcery"] },
-  { name = "Blasphemous Act", in = ["Wipe", "Sorcery"] },
+  { name = "Gamble", in = ["Tutor", "Sorcery"] },
+  { name = "Fervent Mastery", in = ["Tutor", "Sorcery"] },
+  { name = "Curse-Marred Demon", in = ["Tutor"] },
+  { name = "Shrine Steward", in = ["Tutor"] },
+  { name = "Besmirch", in = ["Goad", "Sorcery"] },
+  { name = "Spectacular Showdown", in = ["Goad", "Sorcery"] },
+  { name = "Wrenn's Resolve", in = ["Draw", "Sorcery"] },
   { name = "Reckless Impulse", in = ["Draw", "Sorcery"] },
   { name = "Wooded Foothills", in = ["Land"] },
   { name = "Bloodstained Mire", in = ["Land"] },
@@ -108,6 +108,7 @@ Removal = {}
 "Removal Aura" = {}
 Sorcery = {}
 Talent = {}
+Tutor = {}
 Volute = {}
 "Walker Protection" = {}
 Wipe = {}
