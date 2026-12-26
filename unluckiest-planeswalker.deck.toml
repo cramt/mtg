@@ -10,7 +10,7 @@ cards = [
   { printing = "moc/78", in = ["Talent"] },  # Vivien's Talent
   { printing = "plst/WAR-94", in = ["Walker Protection"] },  # Kaya's Ghostform
   { printing = "cmm/972", in = ["Walker Protection"] },  # Silent Arbiter
-  { printing = "dmr/217", in = ["Walker Protection"] },  # Crawlspace
+  { name = "Kazuul, Tyrant of the Cliffs", in = ["Walker Protection"] },
   { printing = "cmm/943", in = ["Loyalty Engine"] },  # The Chain Veil
   { printing = "cmm/879", in = ["Loyalty Engine"] },  # Repeated Reverberation
   { printing = "fra/254", in = ["Loyalty Engine", "Jace"] },  # Way of the Pyromancer
