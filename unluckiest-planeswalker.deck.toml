@@ -84,11 +84,11 @@ cards = [
   { printing = "fra/385", qty = 3, in = ["Land"] },  # Island
   { printing = "fra/388", qty = 2, in = ["Land"] },  # Swamp
   { printing = "fra/382", in = ["Land"] },  # Plains
-  { name = "Sheltered by Ghosts", in = ["Removal", "Removal Aura"] },
-  { name = "Chains of Custody", in = ["Removal", "Removal Aura"] },
-  { name = "Twisted Embrace", in = ["Removal", "Removal Aura"] },
-  { name = "Flame Sweep", in = ["Wipe", "Removal"] },
-  { name = "Fiery Confluence", in = ["Wipe", "Removal", "Sorcery"] },
+  { printing = "plst/DSK-30", in = ["Removal", "Removal Aura"] },  # Sheltered by Ghosts
+  { printing = "soc/139", in = ["Removal", "Removal Aura"] },  # Chains of Custody
+  { printing = "neo/125", in = ["Removal", "Removal Aura"] },  # Twisted Embrace
+  { printing = "m20/139", in = ["Wipe", "Removal"] },  # Flame Sweep
+  { printing = "lcc/226", in = ["Wipe", "Removal", "Sorcery"] },  # Fiery Confluence
 ]
 
 [categories]
