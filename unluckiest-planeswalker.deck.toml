@@ -10,12 +10,12 @@ cards = [
   { printing = "moc/78", in = ["Talent"] },  # Vivien's Talent
   { printing = "plst/WAR-94", in = ["Walker Protection"] },  # Kaya's Ghostform
   { printing = "cmm/972", in = ["Walker Protection"] },  # Silent Arbiter
-  { name = "Toxic Iguanar", in = ["Walker Protection", "Blocker"] },
-  { name = "Ogre Battlecaster", in = ["Walker Protection", "Blocker"] },
-  { name = "Tokka & Rahzar, Unsupervised", in = ["Walker Protection", "Blocker"] },
-  { name = "Hawkeye, Trick Shot", in = ["Walker Protection", "Blocker"] },
-  { name = "Rune of Mortality", in = ["Walker Protection", "Draw"] },
-  { name = "Kazuul, Tyrant of the Cliffs", in = ["Walker Protection"] },
+  { printing = "plst/CON-72", in = ["Walker Protection", "Blocker"] },  # Toxic Iguanar
+  { printing = "j22/36", in = ["Walker Protection", "Blocker"] },  # Ogre Battlecaster
+  { printing = "tmc/28", in = ["Walker Protection", "Blocker"] },  # Tokka & Rahzar, Unsupervised
+  { printing = "msc/506", in = ["Walker Protection", "Blocker"] },  # Hawkeye, Trick Shot
+  { printing = "khm/108", in = ["Walker Protection", "Draw"] },  # Rune of Mortality
+  { printing = "mkc/157", in = ["Walker Protection"] },  # Kazuul, Tyrant of the Cliffs
   { printing = "cmm/943", in = ["Loyalty Engine"] },  # The Chain Veil
   { printing = "fra/254", in = ["Loyalty Engine", "Jace"] },  # Way of the Pyromancer
   { printing = "fra/255", in = ["Loyalty Engine", "Jace", "Removal"] },  # Way of the Warlord
