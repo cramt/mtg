@@ -10,13 +10,16 @@ cards = [
   { printing = "moc/78", in = ["Talent"] },  # Vivien's Talent
   { printing = "plst/WAR-94", in = ["Walker Protection"] },  # Kaya's Ghostform
   { printing = "cmm/972", in = ["Walker Protection"] },  # Silent Arbiter
+  { name = "Toxic Iguanar", in = ["Walker Protection", "Blocker"] },
+  { name = "Ogre Battlecaster", in = ["Walker Protection", "Blocker"] },
+  { name = "Tokka & Rahzar, Unsupervised", in = ["Walker Protection", "Blocker"] },
+  { name = "Hawkeye, Trick Shot", in = ["Walker Protection", "Blocker"] },
+  { name = "Rune of Mortality", in = ["Walker Protection", "Draw"] },
   { name = "Kazuul, Tyrant of the Cliffs", in = ["Walker Protection"] },
   { printing = "cmm/943", in = ["Loyalty Engine"] },  # The Chain Veil
-  { printing = "cmm/879", in = ["Loyalty Engine"] },  # Repeated Reverberation
   { printing = "fra/254", in = ["Loyalty Engine", "Jace"] },  # Way of the Pyromancer
   { printing = "fra/255", in = ["Loyalty Engine", "Jace", "Removal"] },  # Way of the Warlord
   { printing = "fra/89", in = ["Jace", "Removal", "Sorcery"] },  # No Admittance
-  { printing = "sld/1419", in = ["Planeswalker", "Draw"] },  # Karn, Scion of Urza
   { printing = "dmu/1", in = ["Planeswalker", "Draw"] },  # Karn, Living Legacy
   { printing = "sld/2693", in = ["Ramp", "Mana Aura"] },  # Utopia Sprawl
   { printing = "pmei/2026-2", in = ["Ramp", "Mana Aura"] },  # Wild Growth
@@ -43,13 +46,11 @@ cards = [
   { printing = "plst/CLB-674", in = ["Goad"] },  # Bothersome Quasit
   { printing = "mkc/151", in = ["Goad", "Sorcery"] },  # Disrupt Decorum
   { printing = "plst/CLB-168", in = ["Goad", "Sorcery"] },  # Coronation of Chaos
-  { printing = "ltc/21", in = ["Goad", "Draw"] },  # Fealty to the Realm
   { printing = "tdc/209", in = ["Curse"] },  # Curse of Opulence
   { printing = "plst/C17-9", in = ["Curse", "Draw"] },  # Curse of Verbosity
   { printing = "soc/142", in = ["Removal", "Removal Aura"] },  # Darksteel Mutation
   { printing = "fdc/212", in = ["Removal", "Removal Aura"] },  # Kenrith's Transformation
   { printing = "sld/2027", in = ["Removal", "Removal Aura"] },  # Song of the Dryads
-  { printing = "plst/INR-69", in = ["Removal", "Removal Aura"] },  # Imprisoned in the Moon
   { printing = "ths/4", in = ["Removal", "Removal Aura"] },  # Chained to the Rocks
   { printing = "plst/MKM-191", in = ["Removal", "Ramp", "Mana Aura"] },  # Buried in the Garden
   { printing = "cma/34", in = ["Removal", "Removal Aura"] },  # Control Magic
@@ -65,7 +66,6 @@ cards = [
   { printing = "plst/CN2-49", in = ["Goad", "Sorcery"] },  # Besmirch
   { printing = "mkc/162", in = ["Goad", "Sorcery"] },  # Spectacular Showdown
   { printing = "plst/MOM-173", in = ["Draw", "Sorcery"] },  # Wrenn's Resolve
-  { printing = "j25/589", in = ["Draw", "Sorcery"] },  # Reckless Impulse
   { printing = "mh3/236", in = ["Land"] },  # Wooded Foothills
   { printing = "mh3/216", in = ["Land"] },  # Bloodstained Mire
   { printing = "spg/112", in = ["Land"] },  # Scalding Tarn
@@ -93,6 +93,7 @@ cards = [
 
 [categories]
 Commander = { type = "commander" }
+Blocker = {}
 Curse = {}
 Draw = {}
 Goad = {}
