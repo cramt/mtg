@@ -1,4 +1,4 @@
-name = "The Unluckiest Planeswalker"
+name = "Aura Farming"
 description = "Mono-red Rulebreaker: five-colour Auras on basics. Talents on the walker, land-Aura ramp, Arcanum Wings swapping goad/theft Auras onto opponents creatures at instant speed, Silent Arbiter so only goaded creatures attack. Proxied."
 
 cards = [
