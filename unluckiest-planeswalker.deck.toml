@@ -45,13 +45,9 @@ cards = [
   { printing = "fic/44", in = ["Goad", "Goad Aura"] },  # Eye of Nidhogg
   { printing = "plst/CLB-674", in = ["Goad"] },  # Bothersome Quasit
   { printing = "mkc/151", in = ["Goad", "Sorcery"] },  # Disrupt Decorum
-  { printing = "plst/CLB-168", in = ["Goad", "Sorcery"] },  # Coronation of Chaos
   { printing = "tdc/209", in = ["Curse"] },  # Curse of Opulence
   { printing = "plst/C17-9", in = ["Curse", "Draw"] },  # Curse of Verbosity
-  { printing = "soc/142", in = ["Removal", "Removal Aura"] },  # Darksteel Mutation
-  { printing = "fdc/212", in = ["Removal", "Removal Aura"] },  # Kenrith's Transformation
   { printing = "sld/2027", in = ["Removal", "Removal Aura"] },  # Song of the Dryads
-  { printing = "ths/4", in = ["Removal", "Removal Aura"] },  # Chained to the Rocks
   { printing = "plst/MKM-191", in = ["Removal", "Ramp", "Mana Aura"] },  # Buried in the Garden
   { printing = "cma/34", in = ["Removal", "Removal Aura"] },  # Control Magic
   { printing = "rav/45", in = ["Removal", "Removal Aura"] },  # Dream Leash
@@ -62,7 +58,6 @@ cards = [
   { printing = "spg/24", in = ["Tutor", "Sorcery"] },  # Gamble
   { printing = "pstx/101p", in = ["Tutor", "Sorcery"] },  # Fervent Mastery
   { printing = "fra/79", in = ["Tutor"] },  # Curse-Marred Demon
-  { printing = "neo/259", in = ["Tutor"] },  # Shrine Steward
   { printing = "plst/CN2-49", in = ["Goad", "Sorcery"] },  # Besmirch
   { printing = "mkc/162", in = ["Goad", "Sorcery"] },  # Spectacular Showdown
   { printing = "plst/MOM-173", in = ["Draw", "Sorcery"] },  # Wrenn's Resolve
@@ -89,6 +84,11 @@ cards = [
   { printing = "fra/385", qty = 3, in = ["Land"] },  # Island
   { printing = "fra/388", qty = 2, in = ["Land"] },  # Swamp
   { printing = "fra/382", in = ["Land"] },  # Plains
+  { name = "Sheltered by Ghosts", in = ["Removal", "Removal Aura"] },
+  { name = "Chains of Custody", in = ["Removal", "Removal Aura"] },
+  { name = "Twisted Embrace", in = ["Removal", "Removal Aura"] },
+  { name = "Flame Sweep", in = ["Wipe", "Removal"] },
+  { name = "Fiery Confluence", in = ["Wipe", "Removal", "Sorcery"] },
 ]
 
 [categories]
