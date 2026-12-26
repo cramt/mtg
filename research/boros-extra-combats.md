@@ -261,7 +261,7 @@ On-plan and rotation-proof:
   library, the top 7 has no hit 29–41% of the time and one hit about 42% of the time,
   so it's mostly 4 mana for one 2-mana card. It also takes a creature slot from Kinscaer Sentry.
 
-Raph & Leo ×4 crafted 2026-12-23; list in `decks/boros-extra-combats.deck.toml`.
+Raph & Leo ×4 crafted 2026-12-23; list on the `decks/boros-extra-combats/main` branch.
 Still to craft at the time: Raph & Leo ×4 (rare, the blocker), plus uncommons (Stormbeacon Blade,
 Kirk, Commanding Officer, La'An) and Tactical Officer (common).
 
