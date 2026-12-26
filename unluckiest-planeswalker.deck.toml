@@ -11,9 +11,9 @@ cards = [
   { printing = "plst/WAR-94", in = ["Walker Protection"] },  # Kaya's Ghostform
   { printing = "cmm/972", in = ["Walker Protection"] },  # Silent Arbiter
   { printing = "plst/CON-72", in = ["Walker Protection", "Blocker"] },  # Toxic Iguanar
-  { name = "Vengeful Ancestor", in = ["Walker Protection", "Blocker"] },
-  { name = "Baeloth Barrityl, Entertainer", in = ["Walker Protection", "Blocker"] },
-  { name = "Brood Keeper", in = ["Walker Protection", "Blocker"] },
+  { printing = "tdc/242", in = ["Walker Protection", "Blocker"] },  # Vengeful Ancestor
+  { printing = "plst/CLB-655", in = ["Walker Protection", "Blocker"] },  # Baeloth Barrityl, Entertainer
+  { printing = "m15/132", in = ["Walker Protection", "Blocker"] },  # Brood Keeper
   { printing = "khm/108", in = ["Walker Protection", "Draw"] },  # Rune of Mortality
   { printing = "mkc/157", in = ["Walker Protection"] },  # Kazuul, Tyrant of the Cliffs
   { printing = "cmm/943", in = ["Loyalty Engine"] },  # The Chain Veil
