@@ -19,18 +19,18 @@ cards = [
   { printing = "dsc/269", qty = 2, in = ["Land"] },  # Darkmoss Bridge
   { printing = "tdm/258", in = ["Land"] },  # Jungle Hollow
   # Aggro (Mono Red Madness, Boros): enchantments that kill and still make a Rat when they hit the yard.
-  { name = "Dead Weight", qty = 3, in = ["Sideboard"] },
+  { printing = "plst/GRN-67", qty = 3, in = ["Sideboard"] },  # Dead Weight
   # Enchantment creature: reach vs Faeries/Terror fliers, life vs red, and its death triggers Tabby.
-  { name = "Grasping Longneck", qty = 2, in = ["Sideboard"] },
+  { printing = "dsk/180", qty = 2, in = ["Sideboard"] },  # Grasping Longneck
   # Faeries, Terror, Storm, Spy: strip the counterspell or the combo piece.
-  { name = "Duress", qty = 3, in = ["Sideboard"] },
-  { name = "Defile", in = ["Sideboard"] },
+  { printing = "fdn/606", qty = 3, in = ["Sideboard"] },  # Duress
+  { printing = "mh1/86", in = ["Sideboard"] },  # Defile
   # Bogles and Terror: hexproof and protected threats.
-  { name = "Chainer's Edict", qty = 2, in = ["Sideboard"] },
+  { printing = "plst/DMR-78", qty = 2, in = ["Sideboard"] },  # Chainer's Edict
   # Affinity, Bogles, Gardens: bargain a spare Rat to exile an artifact or aura.
-  { name = "Troublemaker Ouphe", qty = 2, in = ["Sideboard"] },
+  { printing = "woe/194", qty = 2, in = ["Sideboard"] },  # Troublemaker Ouphe
   # Spy Combo, Inside Out, Gurmag decks.
-  { name = "Nihil Spellbomb", qty = 2, in = ["Sideboard"] },
+  { printing = "plst/SOM-187", qty = 2, in = ["Sideboard"] },  # Nihil Spellbomb
 ]
 
 [categories]
