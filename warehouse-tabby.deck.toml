@@ -2,22 +2,22 @@ name = "Warehouse Tabby Rat Loop"
 format = "pauper"
 description = "Pauper Golgari. Warehouse Tabby + Reins of the Vinesteed on a Rat + a free sac outlet loops forever: Rat dies, Reins hits the yard, Tabby makes a Rat, Reins returns to it."
 cards = [
-  { name = "Warehouse Tabby", qty = 4, in = ["Combo", "Enchantment Payoff"] },
-  { name = "Reins of the Vinesteed", qty = 4, in = ["Combo", "Enchantment"] },
-  { name = "Carrion Feeder", qty = 4, in = ["Combo", "Sac Outlet"] },
-  { name = "Viscera Seer", qty = 3, in = ["Combo", "Sac Outlet"] },
-  { name = "Wicked Visitor", qty = 4, in = ["Drain", "Enchantment Payoff"] },
-  { name = "Grim Guardian", qty = 2, in = ["Drain", "Enchantment Payoff"] },
-  { name = "Rancor", qty = 4, in = ["Enchantment", "Recurring Enchantment"] },
-  { name = "Hopeless Nightmare", qty = 4, in = ["Enchantment", "Self-Sacrificing Enchantment"] },
-  { name = "Mogis's Favor", qty = 3, in = ["Enchantment", "Removal", "Recurring Enchantment"] },
-  { name = "Unbridled Growth", qty = 4, in = ["Enchantment", "Self-Sacrificing Enchantment", "Fixing"] },
-  { name = "Okiba Reckoner Raid // Nezumi Road Captain", qty = 2, in = ["Enchantment", "Drain", "Rat"] },
-  { name = "Candy Grapple", qty = 4, in = ["Removal", "Bargain"] },
-  { name = "Swamp", qty = 9, in = ["Land"] },
-  { name = "Forest", qty = 6, in = ["Land"] },
-  { name = "Darkmoss Bridge", qty = 2, in = ["Land"] },
-  { name = "Jungle Hollow", in = ["Land"] },
+  { printing = "woe/117", qty = 4, in = ["Combo", "Enchantment Payoff"] },  # Warehouse Tabby
+  { printing = "mor/134", qty = 4, in = ["Combo", "Enchantment"] },  # Reins of the Vinesteed
+  { printing = "fdc/88", qty = 4, in = ["Combo", "Sac Outlet"] },  # Carrion Feeder
+  { printing = "soc/229", qty = 3, in = ["Combo", "Sac Outlet"] },  # Viscera Seer
+  { printing = "woe/118", qty = 4, in = ["Drain", "Enchantment Payoff"] },  # Wicked Visitor
+  { printing = "jou/73", qty = 2, in = ["Drain", "Enchantment Payoff"] },  # Grim Guardian
+  { printing = "2x2/156", qty = 4, in = ["Enchantment", "Recurring Enchantment"] },  # Rancor
+  { printing = "plst/WOE-95", qty = 4, in = ["Enchantment", "Self-Sacrificing Enchantment"] },  # Hopeless Nightmare
+  { printing = "plst/THB-107", qty = 3, in = ["Enchantment", "Removal", "Recurring Enchantment"] },  # Mogis's Favor
+  { printing = "aer/126", qty = 4, in = ["Enchantment", "Self-Sacrificing Enchantment", "Fixing"] },  # Unbridled Growth
+  { printing = "neo/117", qty = 2, in = ["Enchantment", "Drain", "Rat"] },  # Okiba Reckoner Raid // Nezumi Road Captain
+  { printing = "woe/83", qty = 4, in = ["Removal", "Bargain"] },  # Candy Grapple
+  { printing = "fra/388", qty = 9, in = ["Land"] },  # Swamp
+  { printing = "fra/394", qty = 6, in = ["Land"] },  # Forest
+  { printing = "dsc/269", qty = 2, in = ["Land"] },  # Darkmoss Bridge
+  { printing = "tdm/258", in = ["Land"] },  # Jungle Hollow
 ]
 
 [categories]
