@@ -1,0 +1,52 @@
+[mulligan]
+keep = [{ query = "t:land", min = 2, max = 5 }]
+down_to = 6
+bottom = ['mv>=4', 'name:"Not Dead After All"']
+
+[[criterion]]
+name = "full combo in hand/play by turn 5 (Tabby + Reins + sac outlet)"
+at_least = 0.15
+require = [
+  { turn = 5, query = 'name:"Warehouse Tabby"', min = 1 },
+  { turn = 5, query = 'name:"Reins of the Vinesteed"', min = 1 },
+  { turn = 5, query = 'cat:"Sac Outlet"', min = 1 },
+  
+]
+
+[[criterion]]
+name = "full combo by turn 7"
+at_least = 0.24
+require = [
+  { turn = 7, query = 'name:"Warehouse Tabby"', min = 1 },
+  { turn = 7, query = 'name:"Reins of the Vinesteed"', min = 1 },
+  { turn = 7, query = 'cat:"Sac Outlet"', min = 1 },
+  
+]
+
+[[criterion]]
+name = "Tabby plus an enchantment to kill by turn 3 (fair rat engine)"
+at_least = 0.40
+require = [
+  { turn = 3, query = 'name:"Warehouse Tabby"', min = 1 },
+  { turn = 3, query = 'cat:"Self-Sacrificing Enchantment" or cat:"Recurring Enchantment"', min = 1 },
+]
+
+[[criterion]]
+name = "Reins castable turn 4 ({3}{G})"
+at_least = 0.38
+require = [{ turn = 4, can_cast = "{3}{G}" }]
+
+[[criterion]]
+name = "black on turn 1"
+at_least = 0.75
+require = [{ turn = 1, can_cast = "{B}" }]
+
+[[criterion]]
+name = "green by turn 2"
+at_least = 0.80
+require = [{ turn = 2, can_cast = "{G}" }]
+
+[[expect]]
+name = "lands in opener"
+turn = 0
+query = "t:land"

@@ -1,0 +1,34 @@
+name = "Warehouse Tabby Rat Loop"
+description = "Pauper Golgari. Warehouse Tabby + Reins of the Vinesteed on a Rat + a free sac outlet loops forever: Rat dies, Reins hits the yard, Tabby makes a Rat, Reins returns to it."
+cards = [
+  { name = "Warehouse Tabby", qty = 4, in = ["Combo", "Enchantment Payoff"] },
+  { name = "Reins of the Vinesteed", qty = 4, in = ["Combo", "Enchantment"] },
+  { name = "Carrion Feeder", qty = 4, in = ["Combo", "Sac Outlet"] },
+  { name = "Viscera Seer", qty = 3, in = ["Combo", "Sac Outlet"] },
+  { name = "Wicked Visitor", qty = 4, in = ["Drain", "Enchantment Payoff"] },
+  { name = "Grim Guardian", qty = 2, in = ["Drain", "Enchantment Payoff"] },
+  { name = "Rancor", qty = 4, in = ["Enchantment", "Recurring Enchantment"] },
+  { name = "Hopeless Nightmare", qty = 4, in = ["Enchantment", "Self-Sacrificing Enchantment"] },
+  { name = "Mogis's Favor", qty = 3, in = ["Enchantment", "Removal", "Recurring Enchantment"] },
+  { name = "Unbridled Growth", qty = 4, in = ["Enchantment", "Self-Sacrificing Enchantment", "Fixing"] },
+  { name = "Okiba Reckoner Raid // Nezumi Road Captain", qty = 2, in = ["Enchantment", "Drain", "Rat"] },
+  { name = "Candy Grapple", qty = 4, in = ["Removal", "Bargain"] },
+  { name = "Swamp", qty = 9, in = ["Land"] },
+  { name = "Forest", qty = 6, in = ["Land"] },
+  { name = "Darkmoss Bridge", qty = 2, in = ["Land"] },
+  { name = "Jungle Hollow", in = ["Land"] },
+]
+
+[categories]
+Bargain = {}
+Combo = {}
+Drain = {}
+Enchantment = {}
+"Enchantment Payoff" = {}
+Fixing = {}
+Land = {}
+Rat = {}
+"Recurring Enchantment" = {}
+Removal = {}
+"Sac Outlet" = {}
+"Self-Sacrificing Enchantment" = {}
