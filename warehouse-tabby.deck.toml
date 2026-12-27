@@ -1,4 +1,5 @@
 name = "Warehouse Tabby Rat Loop"
+format = "pauper"
 description = "Pauper Golgari. Warehouse Tabby + Reins of the Vinesteed on a Rat + a free sac outlet loops forever: Rat dies, Reins hits the yard, Tabby makes a Rat, Reins returns to it."
 cards = [
   { name = "Warehouse Tabby", qty = 4, in = ["Combo", "Enchantment Payoff"] },
