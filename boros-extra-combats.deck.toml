@@ -9,18 +9,21 @@ cards = [
   { name = "Stadium Headliner", qty = 2, in = ["Attack Trigger", "Removal", "One-Drop"] },
   { name = "Swiftblade Vindicator", qty = 2, in = ["Vigilance", "Threat"] },
   # Vigilant, so it surveils once per combat: two looks a turn with Raph & Leo.
-  { name = "Fear of Surveillance", qty = 2, in = ["Vigilance", "Attack Trigger", "Card Selection"] },
+  { name = "Fear of Surveillance", in = ["Vigilance", "Attack Trigger", "Card Selection"] },
   { name = "Kinscaer Sentry", qty = 4, in = ["Attack Trigger", "Threat"] },
   { name = "Voice of Victory", qty = 4, in = ["Attack Trigger", "Protection"] },
   { name = "Lightning, Army of One", qty = 2, in = ["Threat"] },
   # MKM: Agrus Kos, Aurelia and Get Lost (LCI) rotate 2027-02-02. Replacements then:
   # Soaring Stoneglider, Kirk, Commanding Officer, Harsh Annotation, Aurelia, the Warleader.
   { name = "Agrus Kos, Spirit of Justice", qty = 3, in = ["Vigilance", "Removal", "Attack Trigger"] },
-  { name = "Daredevil, Man Without Fear", qty = 2, in = ["Vigilance", "Card Advantage", "Attack Trigger"] },
-  { name = "Aurelia, the Law Above", qty = 3, in = ["Vigilance", "Card Advantage", "Threat"] },
+  { name = "Daredevil, Man Without Fear", in = ["Vigilance", "Card Advantage", "Attack Trigger"] },
+  { name = "Aurelia, the Law Above", qty = 2, in = ["Vigilance", "Card Advantage", "Threat"] },
+  # Blade's "if" is not intervening (CR 603.4): it's checked on resolution. Stack it first and let Encampment/Voice/Headliner
+  # tokens resolve above it, so one equipped attacker + a token source draws, in both of Raph & Leo's combats.
+  { name = "Stormbeacon Blade", qty = 2, in = ["Card Advantage"] },
   { name = "Get Lost", qty = 3, in = ["Removal"] },
   { name = "Sear", in = ["Removal"] },
-  { name = "Seam Rip", in = ["Removal"] },
+  { name = "Seam Rip", qty = 2, in = ["Removal"] },
   { name = "Sacred Foundry", qty = 4, in = ["Land"] },
   { name = "Sunbillow Verge", qty = 4, in = ["Land"] },
   { name = "Sundown Pass", qty = 2, in = ["Land"] },
@@ -75,8 +78,6 @@ cards = [
   { name = "Dog Walker", in = ["Maybeboard"] },
 
   # Per-combat card advantage
-  # Stormbeacon Blade (own 4): draws when 3+ attack. Was main; triggered once in play. Equip {2} plus three attackers only lines up on turns already won.
-  { name = "Stormbeacon Blade", in = ["Maybeboard"] },
   # Kirk, Commanding Officer (own 3): impulse at 8+ power, but "play it this turn" with no main phase between combats. Kept as the sideboard artifact/enchantment answer.
   { name = "Kirk, Commanding Officer", in = ["Maybeboard"] },
   # Painter's Studio (uncommon, R): two cards until end of next turn (dodges the timing trap) + attackers +1/+0 per combat. Real card advantage, rotates.

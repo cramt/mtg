@@ -66,3 +66,12 @@ require = [{ turn = 2, query = "mv=1 -t:land", min = 1 }]
 name = "card-selection pieces by turn 4"
 turn = 4
 query = 'cat:"Card Selection"'
+
+[[criterion]]
+# Blade draws on resolution, so a token source (Voice, Encampment, Headliner) plus the carrier and one more body turns it on.
+name = "Blade + token source + 2 creatures by turn 4"
+require = [
+  { turn = 4, query = 'name:"Stormbeacon Blade"', min = 1 },
+  { turn = 4, query = 'name:"Voice of Victory" or name:"Dalkovan Encampment" or name:"Stadium Headliner"', min = 1 },
+  { turn = 4, query = "t:creature", min = 2 },
+]
