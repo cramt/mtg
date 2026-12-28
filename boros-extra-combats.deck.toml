@@ -47,8 +47,9 @@ cards = [
   { name = "Cathar Commando", qty = 2, in = ["Sideboard"] },
   # Black/green fatties: Overlord of the Balemurk, Superior Spider-Man, Ouroboroid.
   { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
-  # Anything big, incl. Nova Hellkite (4/5) that Sear and Abrade don't kill.
-  { name = "Fiery Annihilation", qty = 2, in = ["Sideboard"] },
+  # Anything big (Nova Hellkite 4/5, Overlord, Superior Spider-Man) that Sear and Abrade don't kill, and Pinnacle Starcage.
+  # 2 mana at instant speed; the 2/2 Ox is the price. Replaced Fiery Annihilation, which never got boarded in (2 crafted 2026-12-28).
+  { name = "Bovine Intervention", qty = 2, in = ["Sideboard"] },
   # Day of Judgment: indestructible mode costs no sacrifice (Duty Beyond Death needs a creature, and tokens only exist on our turn).
   { name = "Boros Charm", qty = 2, in = ["Sideboard"] },
   # Catch-all: The Theorist, Starcage, Authority.
@@ -57,8 +58,8 @@ cards = [
   { name = "Soul-Guide Lantern", in = ["Sideboard"] },
   { name = "Rest in Peace", in = ["Sideboard"] },
   # Plans (in / out):
-  #   UW/Esper control: +2 Squelcher +2 Charm +2 Commando +1 Snare / −2 Seam Rip −1 Sear −2 Blade −2 Headliner
-  #   Boros fliers:     +2 Fiery +2 Abrade / −2 Blade −1 Fear −1 Swiftblade (x/1, dies to Hellkite)
+  #   UW/Esper control: +2 Squelcher +2 Charm +2 Commando +1 Snare / −2 Seam Rip −1 Sear −2 Blade −2 Headliner (Bovine if Starcage)
+  #   Boros fliers:     +2 Bovine +2 Abrade / −2 Blade −1 Fear −1 Swiftblade (x/1, dies to Hellkite)
   #   Green / Ouroboroid: +2 Essence Burn +2 Abrade / −1 Lightning −1 Fear −1 Aurelia −1 Seam Rip
   #   WB / graveyard:   +1 RiP +1 Lantern +2 Essence Burn / −1 Lightning −1 Fear −1 Sear −1 Seam Rip
   #   Authority:        +2 Commando +1 Snare / −2 Headliner (its tokens feed their lifegain) −1 Sear
@@ -66,6 +67,8 @@ cards = [
   # the artifact/enchantment job at 2 mana with flash), extra Perilous Snare, Seam Rip (2 are main).
   { name = "Mindsparker", in = ["Maybeboard"] },
   { name = "Stasis Snare", in = ["Maybeboard"] },
+  # 3-mana 5 damage; never boarded in. Bovine Intervention does the job for 2 and also hits artifacts.
+  { name = "Fiery Annihilation", in = ["Maybeboard"] },
   # ── Maybeboard: everything considered, and why it isn't in. ──
   # (R) = rotates 2027-02-02 (WOE/LCI/MKM/OTJ/BIG/BLB/DSK). Owned counts from arena-collection.toml;
   # commons/uncommons are free to craft, unowned rares/mythics cost wildcards we don't have.
