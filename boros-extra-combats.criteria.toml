@@ -75,3 +75,11 @@ require = [
   { turn = 4, query = 'name:"Voice of Victory" or name:"Dalkovan Encampment" or name:"Stadium Headliner"', min = 1 },
   { turn = 4, query = "t:creature", min = 2 },
 ]
+
+[[criterion]]
+# Delney doubles Raph & Leo's trigger: three combats a turn.
+name = "Raph & Leo + Delney by turn 5"
+require = [
+  { turn = 5, query = 'cat:"Extra Combat"', min = 1 },
+  { turn = 5, query = 'cat:"Trigger Doubler"', min = 1 },
+]

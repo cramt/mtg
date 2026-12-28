@@ -12,14 +12,19 @@ cards = [
   { name = "Fear of Surveillance", in = ["Vigilance", "Attack Trigger", "Card Selection"] },
   { name = "Kinscaer Sentry", qty = 4, in = ["Attack Trigger", "Threat"] },
   { name = "Voice of Victory", qty = 4, in = ["Attack Trigger", "Protection"] },
-  { name = "Lightning, Army of One", qty = 2, in = ["Threat"] },
+  { name = "Lightning, Army of One", in = ["Threat"] },
   # MKM: Agrus Kos, Aurelia and Get Lost (LCI) rotate 2027-02-02. Replacements then:
   # Soaring Stoneglider, Kirk, Commanding Officer, Harsh Annotation, Aurelia, the Warleader.
   { name = "Agrus Kos, Spirit of Justice", qty = 3, in = ["Vigilance", "Removal", "Attack Trigger"] },
-  { name = "Daredevil, Man Without Fear", in = ["Vigilance", "Card Advantage", "Attack Trigger"] },
+  # Delney (MKM, rotates 2027-02-02; 2 crafted with mythic wildcards 2026-12-28): triggers of power-≤2 creatures fire twice.
+  # Raph & Leo is a 2/4, so its trigger goes twice: both resolve in combat one (CR 603.4) and add two combats (CR 500.8).
+  # Also doubles Voice/Headliner mobilize, Kinscaer, Agrus (suspect + exile in one attack), Fear's surveil, Lightstall's ETB.
+  # Not doubled: Blade's and Encampment's triggers (Equipment / delayed, CR 603.2d).
+  { name = "Delney, Streetwise Lookout", qty = 2, in = ["Trigger Doubler"] },
   { name = "Aurelia, the Law Above", qty = 2, in = ["Vigilance", "Card Advantage", "Threat"] },
   # Blade's "if" is not intervening (CR 603.4): it's checked on resolution. Stack it first and let Encampment/Voice/Headliner
   # tokens resolve above it, so one equipped attacker + a token source draws, in both of Raph & Leo's combats.
+  # With Delney out, +3/+0 takes the carrier past power 2 and un-doubles its triggers: equip Swiftblade or Aurelia, never Agrus/Voice/R&L.
   { name = "Stormbeacon Blade", qty = 2, in = ["Card Advantage"] },
   { name = "Get Lost", qty = 3, in = ["Removal"] },
   { name = "Sear", in = ["Removal"] },
@@ -53,9 +58,9 @@ cards = [
   { name = "Rest in Peace", in = ["Sideboard"] },
   # Plans (in / out):
   #   UW/Esper control: +2 Squelcher +2 Charm +2 Commando +1 Snare / −2 Seam Rip −1 Sear −2 Blade −2 Headliner
-  #   Boros fliers:     +2 Fiery +2 Abrade / −2 Blade −1 Daredevil −1 Fear
-  #   Green / Ouroboroid: +2 Essence Burn +2 Abrade / −1 Daredevil −1 Fear −1 Aurelia −1 Seam Rip
-  #   WB / graveyard:   +1 RiP +1 Lantern +2 Essence Burn / −1 Daredevil −1 Fear −1 Sear −1 Seam Rip
+  #   Boros fliers:     +2 Fiery +2 Abrade / −2 Blade −1 Fear −1 Swiftblade (x/1, dies to Hellkite)
+  #   Green / Ouroboroid: +2 Essence Burn +2 Abrade / −1 Lightning −1 Fear −1 Aurelia −1 Seam Rip
+  #   WB / graveyard:   +1 RiP +1 Lantern +2 Essence Burn / −1 Lightning −1 Fear −1 Sear −1 Seam Rip
   #   Authority:        +2 Commando +1 Snare / −2 Headliner (its tokens feed their lifegain) −1 Sear
   # Cut from the old sideboard: Mindsparker (3/2 that does nothing to sorcery sweepers), Stasis Snare, Kirk (Commando does
   # the artifact/enchantment job at 2 mana with flash), extra Perilous Snare, Seam Rip (2 are main).
@@ -136,6 +141,9 @@ cards = [
   # Quicksilver, Brash Blur (own 2): free from the opening hand, haste. A 1/1 that only matters in the opener.
   { name = "Quicksilver, Brash Blur", in = ["Maybeboard"] },
 
+  # Daredevil, Man Without Fear (own 2): cut for Delney 2026-12-28. Power 3, so Delney does not double its impulse; weakest 4-drop.
+  { name = "Daredevil, Man Without Fear", in = ["Maybeboard"] },
+
   # Tempo
   # The Naked Time (own 4): haste for the turn-3 Raph & Leo (two combats the turn it lands), chapter III is mana-neutral. Costs a card in a grindy deck.
   { name = "The Naked Time", in = ["Maybeboard"] },
@@ -185,6 +193,7 @@ cards = [
 "Attack Trigger" = {}
 "Card Advantage" = {}
 "Extra Combat" = {}
+"Trigger Doubler" = {}
 Land = {}
 "One-Drop" = {}
 "Card Selection" = {}
