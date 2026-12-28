@@ -48,3 +48,21 @@ require = [{ turn = 4, query = 'cat:"Vigilance"', min = 1 }]
 name = "2RW (Agrus/Daredevil) castable on turn 4"
 at_least = 0.55
 require = [{ turn = 4, can_cast = "{2}{R}{W}" }]
+
+[[criterion]]
+# Kinscaer Sentry attacking alone (X = 1) can only put a one-drop into play, so these also keep turn-3 Kinscaer live.
+name = "a one-mana creature in hand by turn 1"
+require = [{ turn = 1, query = "t:creature mv=1", min = 1 }]
+
+[[criterion]]
+name = "W castable on turn 1 (Lightstall)"
+require = [{ turn = 1, can_cast = "{W}" }]
+
+[[criterion]]
+name = "a one-mana card (creature or Seam Rip) by turn 2"
+require = [{ turn = 2, query = "mv=1 -t:land", min = 1 }]
+
+[[expect]]
+name = "card-selection pieces by turn 4"
+turn = 4
+query = 'cat:"Card Selection"'

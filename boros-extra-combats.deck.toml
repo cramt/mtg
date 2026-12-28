@@ -2,20 +2,25 @@ name = "Boros Extra Combats"
 description = "Raph & Leo's second combat on a vigilant board of per-combat triggers. Rares/mythics from arena-collection.toml (exact, 2026-12-23), commons/uncommons are free. Agrus Kos, Aurelia and Get Lost rotate 2027-02-02. Design in research/boros-extra-combats.md."
 cards = [
   { name = "Raph & Leo, Sibling Rivals", qty = 4, in = ["Extra Combat"] },
-  { name = "Lightstall Inquisitor", qty = 2, in = ["Vigilance", "Attack Trigger"] },
-  { name = "Swiftblade Vindicator", qty = 4, in = ["Vigilance", "Threat"] },
+  # One-drops: Kinscaer attacking alone (X = 1) can only cheat in a one-drop, and Lightstall's ETB still fires that way.
+  # Lightstall 3-4 are the last 2 rare wildcards (2026-12-28).
+  { name = "Lightstall Inquisitor", qty = 4, in = ["Vigilance", "One-Drop"] },
+  # Mobilize every combat; the sacrifice is instant-speed removal that counts the mobilize tokens, so it scales between combats.
+  { name = "Stadium Headliner", qty = 2, in = ["Attack Trigger", "Removal", "One-Drop"] },
+  { name = "Swiftblade Vindicator", qty = 2, in = ["Vigilance", "Threat"] },
+  # Vigilant, so it surveils once per combat: two looks a turn with Raph & Leo.
+  { name = "Fear of Surveillance", qty = 2, in = ["Vigilance", "Attack Trigger", "Card Selection"] },
   { name = "Kinscaer Sentry", qty = 4, in = ["Attack Trigger", "Threat"] },
   { name = "Voice of Victory", qty = 4, in = ["Attack Trigger", "Protection"] },
-  { name = "Lightning, Army of One", qty = 3, in = ["Threat"] },
+  { name = "Lightning, Army of One", qty = 2, in = ["Threat"] },
   # MKM: Agrus Kos, Aurelia and Get Lost (LCI) rotate 2027-02-02. Replacements then:
   # Soaring Stoneglider, Kirk, Commanding Officer, Harsh Annotation, Aurelia, the Warleader.
-  { name = "Agrus Kos, Spirit of Justice", qty = 4, in = ["Vigilance", "Removal", "Attack Trigger"] },
+  { name = "Agrus Kos, Spirit of Justice", qty = 3, in = ["Vigilance", "Removal", "Attack Trigger"] },
   { name = "Daredevil, Man Without Fear", qty = 2, in = ["Vigilance", "Card Advantage", "Attack Trigger"] },
   { name = "Aurelia, the Law Above", qty = 3, in = ["Vigilance", "Card Advantage", "Threat"] },
   { name = "Get Lost", qty = 3, in = ["Removal"] },
   { name = "Sear", in = ["Removal"] },
-  { name = "Seam Rip", qty = 2, in = ["Removal"] },
-  { name = "Stormbeacon Blade", in = ["Card Advantage"] },
+  { name = "Seam Rip", in = ["Removal"] },
   { name = "Sacred Foundry", qty = 4, in = ["Land"] },
   { name = "Sunbillow Verge", qty = 4, in = ["Land"] },
   { name = "Sundown Pass", qty = 2, in = ["Land"] },
@@ -32,7 +37,7 @@ cards = [
   { name = "Stasis Snare", in = ["Sideboard"] },
   { name = "Perilous Snare", qty = 2, in = ["Sideboard"] },
   # Go-wide aggro.
-  { name = "Seam Rip", in = ["Sideboard"] },
+  { name = "Seam Rip", qty = 2, in = ["Sideboard"] },
   # Sweepers: indestructible mode.
   { name = "Boros Charm", in = ["Sideboard"] },
   # Graveyard decks.
@@ -145,6 +150,20 @@ cards = [
   # Lands
   # Temple of Triumph (own 4): scry tapland. Tapped lands cost the turn-2 Kinscaer/Voice; untapped duals first.
   { name = "Temple of Triumph", in = ["Maybeboard"] },
+  # Quark's Bar (own 2) / Federation Outpost (own 1): surveil 1 lands, but tapped on turns 1-2, which costs the turn-1 Lightstall.
+  { name = "Quark's Bar", in = ["Maybeboard"] },
+  { name = "Federation Outpost", in = ["Maybeboard"] },
+
+  # One-drops and card selection considered 2026-12-28
+  # Descendant of Storms (own 2): 2/1, pays {1}{W} per attack to endure. A mana sink per combat, but not vigilant and eats the post-combat mana.
+  { name = "Descendant of Storms", in = ["Maybeboard"] },
+  # Miner's Guidewing (own 4): 1/1 flying vigilance, explores on death. Chump-blocks fliers; too little power.
+  { name = "Miner's Guidewing", in = ["Maybeboard"] },
+  # Seasoned Warrenguard (uncommon, not owned): +2/+0 attacking with a token. Only from the second combat on, since mobilize tokens arrive after its trigger.
+  # Heroes' Hangout (own 2): 1-mana impulse-or-first-strike sorcery. Selection that doesn't attack.
+  { name = "Heroes' Hangout", in = ["Maybeboard"] },
+  # Starfighter Pilot (own 3): surveil when tapped. Fear of Surveillance does the same with vigilance.
+  { name = "Starfighter Pilot", in = ["Maybeboard"] },
 ]
 
 [categories]
@@ -152,6 +171,8 @@ cards = [
 "Card Advantage" = {}
 "Extra Combat" = {}
 Land = {}
+"One-Drop" = {}
+"Card Selection" = {}
 Protection = {}
 Removal = {}
 Maybeboard = { type = "maybeboard" }
