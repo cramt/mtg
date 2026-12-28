@@ -37,7 +37,7 @@ cards = [
   { name = "Stasis Snare", in = ["Sideboard"] },
   { name = "Perilous Snare", qty = 2, in = ["Sideboard"] },
   # Go-wide aggro.
-  { name = "Seam Rip", qty = 2, in = ["Sideboard"] },
+  { name = "Seam Rip", in = ["Sideboard"] },
   # Sweepers: indestructible mode.
   { name = "Boros Charm", in = ["Sideboard"] },
   # Graveyard decks.
