@@ -31,22 +31,36 @@ cards = [
   { name = "Starting Town", in = ["Land"] },
   { name = "Mountain", qty = 5, in = ["Land"] },
   { name = "Plains", qty = 5, in = ["Land"] },
-  # Counters / UW spells: Squelcher makes our spells uncounterable, Mindsparker taxes W/U spells. (All 4 Voice are main.)
+  # ── Sideboard (2026-12-28, from Rhystic meta: Starcage 7, Day of Judgment 9, Authority 9, Theorist 10, Overlord 8 matches) ──
+  # Counters (No More Lies, Spell Snare, Three Steps Ahead): Voice only covers our turn while it lives; Squelcher covers
+  # every spell after it, and its "ward—pay 2 life" taxes The Theorist's −2.
   { name = "Hexing Squelcher", qty = 2, in = ["Sideboard"] },
-  { name = "Mindsparker", qty = 2, in = ["Sideboard"] },
-  # Big black/green creatures and anything removal can't shrink.
+  # Pinnacle Starcage exiles every MV≤2 creature (17 of ours) and Blade. Abrade kills it (exiled cards return) or 3 to a small flier.
+  { name = "Abrade", qty = 2, in = ["Sideboard"] },
+  # Flash; sacrifice in response to Starcage's ETB and nothing is exiled (CR 610.3b). Also Authority of the Consuls,
+  # Sheltered by Ghosts, Weapons Manufacturing. MV 2, so cast it after Starcage's trigger is on the stack, not before.
+  { name = "Cathar Commando", qty = 2, in = ["Sideboard"] },
+  # Black/green fatties: Overlord of the Balemurk, Superior Spider-Man, Ouroboroid.
   { name = "Essence Burn", qty = 2, in = ["Sideboard"] },
+  # Anything big, incl. Nova Hellkite (4/5) that Sear and Abrade don't kill.
   { name = "Fiery Annihilation", qty = 2, in = ["Sideboard"] },
-  { name = "Stasis Snare", in = ["Sideboard"] },
-  { name = "Perilous Snare", qty = 2, in = ["Sideboard"] },
-  # Go-wide aggro.
-  { name = "Seam Rip", in = ["Sideboard"] },
-  # Sweepers: indestructible mode.
-  { name = "Boros Charm", in = ["Sideboard"] },
-  # Graveyard decks.
+  # Day of Judgment: indestructible mode costs no sacrifice (Duty Beyond Death needs a creature, and tokens only exist on our turn).
+  { name = "Boros Charm", qty = 2, in = ["Sideboard"] },
+  # Catch-all: The Theorist, Starcage, Authority.
+  { name = "Perilous Snare", in = ["Sideboard"] },
+  # Graveyard: Overlord, Raise the Past, Superior Spider-Man copying from graveyards. RiP is BIG, rotates 2027-02-02.
   { name = "Soul-Guide Lantern", in = ["Sideboard"] },
-  # Artifact/enchantment decks: a body that sacrifices to destroy one.
-  { name = "Kirk, Commanding Officer", in = ["Sideboard"] },
+  { name = "Rest in Peace", in = ["Sideboard"] },
+  # Plans (in / out):
+  #   UW/Esper control: +2 Squelcher +2 Charm +2 Commando +1 Snare / −2 Seam Rip −1 Sear −2 Blade −2 Headliner
+  #   Boros fliers:     +2 Fiery +2 Abrade / −2 Blade −1 Daredevil −1 Fear
+  #   Green / Ouroboroid: +2 Essence Burn +2 Abrade / −1 Daredevil −1 Fear −1 Aurelia −1 Seam Rip
+  #   WB / graveyard:   +1 RiP +1 Lantern +2 Essence Burn / −1 Daredevil −1 Fear −1 Sear −1 Seam Rip
+  #   Authority:        +2 Commando +1 Snare / −2 Headliner (its tokens feed their lifegain) −1 Sear
+  # Cut from the old sideboard: Mindsparker (3/2 that does nothing to sorcery sweepers), Stasis Snare, Kirk (Commando does
+  # the artifact/enchantment job at 2 mana with flash), extra Perilous Snare, Seam Rip (2 are main).
+  { name = "Mindsparker", in = ["Maybeboard"] },
+  { name = "Stasis Snare", in = ["Maybeboard"] },
   # ── Maybeboard: everything considered, and why it isn't in. ──
   # (R) = rotates 2027-02-02 (WOE/LCI/MKM/OTJ/BIG/BLB/DSK). Owned counts from arena-collection.toml;
   # commons/uncommons are free to craft, unowned rares/mythics cost wildcards we don't have.
