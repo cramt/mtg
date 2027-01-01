@@ -3,7 +3,7 @@ format = "commander"
 description = """
 Varolz gives every creature card in the graveyard scavenge and is a free sac outlet, so one creature can be sacrificed, then exiled from the graveyard as a scavenge cost, then brought back. Normally that's a card used up. Here the squees make it a lap: Mister Immortal ({2}{G} from graveyard or exile), Eternal Scourge and Khan, Vengeful Heart (cast from exile).
 
-Self-mill is how the squees show up, since a milled squee is still live: Grave-Troll, Stinkweed Imp, Hermit Druid, Buried Alive. Every lap trips the leaves-your-graveyard payoffs (Tormod, Teval's Judgment, Insidious Roots, Syr Konrad, Fang, Amzu), and Food Chain / City of Shadows / Altar of Bhaal exile straight off the battlefield.
+Self-mill is how the squees show up, since a milled squee is still live: Grave-Troll, Stinkweed Imp, Hermit Druid, Buried Alive. Every lap trips the leaves-your-graveyard payoffs (Tormod, Teval's Judgment, Insidious Roots, Syr Konrad, Fang, Amzu), and Helvault / City of Shadows / Altar of Bhaal exile straight off the battlefield. No Food Chain: with a squee it's a two-card infinite.
 
 Half the deck ends up in the yard, so the graveyard is a second hand: flashback, escape and aftermath (Increasing Savagery for ten counters, Visions of Dominance at {5}{G}{G} thanks to Varolz's mana value, Polukranos, Never // Return, Chainer's Edict). Every graveyard cast is a card leaving the graveyard, and escape costs can exile the squees you're about to recast.
 
@@ -41,7 +41,7 @@ cards = [
   { printing = "clu/24", in = ["Leaves Graveyard Payoff", "Evasive Body"] },  # Amzu, Swarm's Hunger
   { printing = "j25/658", in = ["Graveyard Exile Outlet"] },  # Fungal Plots
   { printing = "eoe/210", in = ["Draw"] },  # Terrasymbiosis
-  { printing = "2x2/147", in = ["Battlefield Exile Outlet"] },  # Food Chain
+  { name = "Helvault", in = ["Battlefield Exile Outlet"] },
   { printing = "plst/THB-87", in = ["Graveyard Exile Outlet", "Graveyard Cast"] },  # Cling to Dust
   { printing = "soc/229", in = ["Sac Outlet"] },  # Viscera Seer
   { printing = "khm/92", in = ["Scavenge Ammo", "Graveyard Exile Outlet", "Draw"] },  # Egon, God of Death // Throne of Death
