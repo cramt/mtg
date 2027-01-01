@@ -23,7 +23,9 @@ Payoffs, i.e. the "oops":
 - Pointing Torgaar at an opponent at 40 makes them lose 20. Bloodletter of Aclazotz doubles that on my turn, so anyone at 40 or more dies. Wound Reflection and Archfiend of Despair make them lose the 20 again at end step.
 - Tree of Perdition sets an opponent to exactly 13, and on my upkeep Triskaidekaphobia makes anyone at exactly 13 lose the game.
 
-Finish with Gray Merchant, more slug, or just swing a 7/6 into a table at 4 life."""
+Finish with Gray Merchant, more slug, or just swing a 7/6 into a table at 4 life.
+
+Bracket 4 (High-Power) since the December 2026 update: three Game Changers (Ad Nauseam, Bolas's Citadel, Necropotence, none of them fast mana), but the "oops" payoffs are intended two-card kills. Torgaar with Bloodletter, Wound Reflection or Archfiend kills anyone at 40 or more, and Tree of Perdition with Triskaidekaphobia kills too. Bracket 3 no longer allows a two-card combo at any turn. Cutting Bloodletter, Wound Reflection, Archfiend and Triskaidekaphobia gets it back to 3."""
 
 cards = [
   { printing = "gn2/35", in = ["Commander"] },  # Torgaar, Famine Incarnate
