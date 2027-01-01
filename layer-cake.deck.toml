@@ -13,7 +13,7 @@ The kill: Summon: Primal Odin's chapter II gives Mimeoplasm "whenever this creat
 
 Nog and Surge Engine are pseudo-levelers whose stages pile up. Do Nog first, because a type change you already made (layer 4) beats the type the new copy gives (layer 1), and Nog's "if Nog is a Rogue" check would fail. Training Grounds and Biomancer's Familiar make each switch cost {1}. If Mimeoplasm dies, its exiled cards are gone for good, which is what Swiftfoot Boots, Heroic Intervention and Ripples of Potential are for.
 
-Bracket 3: no Game Changers, no two-card infinites. Lighthouse Chronologist is out on purpose: on Mimeoplasm it's an extra turn every opponent's turn, which is looped extra turns and bracket 4. Frodo, Sauron's Bane would be the best pseudo-leveler here but it's white. Scavenging Ooze is out because it eats the deck's own graveyard."""
+Bracket 3: one Game Changer (Entomb, on the list since December 2026), no two-card combos. Lighthouse Chronologist is out on purpose: on Mimeoplasm it's an extra turn every opponent's turn, far past the one extra turn bracket 3 allows. Frodo, Sauron's Bane would be the best pseudo-leveler here but it's white. Scavenging Ooze is out because it eats the deck's own graveyard."""
 
 cards = [
   { printing = "dft/214", in = ["Commander"] },  # Mimeoplasm, Revered One
