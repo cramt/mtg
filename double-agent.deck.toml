@@ -3,7 +3,7 @@ format = "commander"
 description = """
 Yes Man, Personal Securitron plants a spy. Tutor up Spy Kit, equip it to Yes Man, then tap Yes Man to hand it to an opponent and draw two. You keep control of the Kit (CR 301.5d), so it stays on Yes Man, and Yes Man now has the name of every nonlegendary creature card. Two objects with one name in common "have the same name" (CR 201.2a), so the opponent's whole nonlegendary board now shares a name with your spy.
 
-That turns the opponent-side "same name" removal into one-sided wipes. Declaration in Stone takes that player's board, Banishment takes every opponent's, and Winnow kills anything for 2 and draws. Yes Man goes with them to the command zone, and paying 2 more for another draw-two-and-wipe is fine. Eye of Singularity destroys every nonlegendary creature on the battlefield while Mithril Coat keeps Yes Man alive, and Cornered Market stops anyone casting nonlegendary creatures while the spy is out. That includes you, so it's a late-game lock.
+That turns the opponent-side "same name" removal into one-sided wipes. Declaration in Stone takes that player's board, Banishment takes every opponent's, and Winnow kills anything for 2 and draws. Yes Man goes with them to the command zone, and paying 2 more for another draw-two-and-wipe is fine. Eye of Singularity destroys every nonlegendary creature on the battlefield while Mithril Coat keeps Yes Man alive.
 
 Assault Suit keeps the donated Yes Man from being sacrificed or attacking you with your own commander damage. Stoneforge, Stonehewer Giant, Taj-Nar, Captain America, Cloud and the rest find Spy Kit, Assault Suit, or Kaldra Compleat and Batterskull to close. The artifact rocks pay for equip costs and commander tax, and Foundry Inspector discounts Yes Man itself. When Yes Man dies instead of being exiled, it stays in the graveyard for Battle of Hoover Dam, Pre-War Formalwear, Sun Titan and Recommission. Wild Card's Soldiers feed Skullclamp and Mentor of the Meek.
 
@@ -35,7 +35,7 @@ cards = [
   { printing = "clb/8", in = ["Same-Name Removal"] },  # Banishment
   { printing = "inv/45", in = ["Same-Name Removal", "Draw"] },  # Winnow
   { printing = "vis/4", in = ["Same-Name Removal", "Wipe"] },  # Eye of Singularity
-  { printing = "mmq/14", in = ["Same-Name Removal", "Stax"] },  # Cornered Market
+  { name = "Idyllic Tutor", in = ["Removal Tutor"] },
   { printing = "fdc/53", in = ["Removal"] },  # Swords to Plowshares
   { printing = "frc/30", in = ["Removal"] },  # Path to Exile
   { printing = "lcc/128", in = ["Removal"] },  # Generous Gift
@@ -96,8 +96,8 @@ Finisher = {}
 Land = {}
 Ramp = {}
 Removal = {}
+"Removal Tutor" = {}
 "Same-Name Removal" = {}
 "Spy Kit" = {}
 "Spy Protection" = {}
-Stax = {}
 Wipe = {}

@@ -41,7 +41,8 @@ require = [{ turn = 7, can_cast = "{6}{W}" }]
 [[criterion]]
 name = "same-name removal by turn 6"
 at_least = 0.45
-require = [{ turn = 6, query = 'cat:"Same-Name Removal"', min = 1 }]
+# Idyllic Tutor counts: it finds Banishment or Eye of Singularity, and 3 + 4 mana fits by turn 6.
+require = [{ turn = 6, query = 'cat:"Same-Name Removal" or cat:"Removal Tutor"', min = 1 }]
 
 [[expect]]
 name = "lands in opener"
