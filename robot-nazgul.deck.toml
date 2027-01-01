@@ -111,11 +111,11 @@ cards = [
   { printing = "ltc/58", in = ["Ring Tempt", "Win Condition"] },  # In the Darkness Bind Them
   { printing = "trk/90", in = ["Cast From Top", "Topdeck Look"] },  # Zefram Cochrane, Warp Pioneer
   { printing = "blc/204", in = ["Haste"] },  # Thopter Engineer
-  { name = "Goblin Welder", in = ["Recursion"] },
-  { name = "Goblin Engineer", in = ["Recursion", "Tutor"] },
-  { name = "Emry, Lurker of the Loch", in = ["Recursion", "Cast From Top"] },
-  { name = "Academy Ruins", in = ["Land", "Recursion", "Topdeck Setup"] },
-  { name = "Bilbo, Thief in the Night", in = ["Cost Reduction", "Recursion"] },
+  { printing = "cm2/101", in = ["Recursion"] },  # Goblin Welder
+  { printing = "sld/2103", in = ["Recursion", "Tutor"] },  # Goblin Engineer
+  { printing = "eoc/71", in = ["Recursion", "Cast From Top"] },  # Emry, Lurker of the Loch
+  { printing = "drc/58", in = ["Land", "Recursion", "Topdeck Setup"] },  # Academy Ruins
+  { printing = "hob/33", in = ["Cost Reduction", "Recursion"] },  # Bilbo, Thief in the Night
 ]
 
 [categories]
