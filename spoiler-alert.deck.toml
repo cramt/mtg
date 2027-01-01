@@ -60,7 +60,7 @@ cards = [
   { printing = "eoc/183", in = ["Land - Fixing"] },  # Spire of Industry
   { printing = "ddf/39", in = ["Tutor Package"] },  # Tezzeret the Seeker
   { printing = "bbd/64", in = ["Topdeck Value"] },  # Stolen Strategy
-  { name = "Arcane Denial", in = ["Interaction"] },
+  { printing = "soc/187", in = ["Interaction"] },  # Arcane Denial
   { printing = "msc/29", in = ["Topdeck Value"] },  # Extract Power
   { printing = "2ed/213", in = ["Lantern - Sculpt"] },  # Natural Selection
   { printing = "hob/59", in = ["Commander Support"] },  # Wizard's Staff
@@ -85,7 +85,7 @@ cards = [
   { printing = "leg/55", in = ["Lantern - Vision"] },  # Field of Dreams
   { printing = "ddu/41", in = ["Tutor Package"] },  # Trinket Mage
   { printing = "paer/49p", in = ["Tutor Package"] },  # Whir of Invention
-  { name = "Everflowing Chalice", in = ["Artifact Count"] },
+  { printing = "eoc/137", in = ["Artifact Count"] },  # Everflowing Chalice
   { printing = "ddl/69", in = ["Interaction"] },  # Beast Within
   { printing = "md1/21", in = ["Graveyard Police"] },  # Relic of Progenitus
   { printing = "peld/43p", in = ["Recursion"] },  # Emry, Lurker of the Loch
